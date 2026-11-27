@@ -79,10 +79,9 @@ For more information on the Shopify Dev MCP please read [the documentation](http
 
 ### Application Storage
 
-This template uses [Prisma](https://www.prisma.io/) to store session data, by default using an [SQLite](https://www.sqlite.org/index.html) database.
+This app uses [Prisma](https://www.prisma.io/) with PostgreSQL to store sessions, shop billing state, referrals, and analytics. Set `DATABASE_URL` to your PostgreSQL connection string. You can also set `DIRECT_URL` to use a separate direct connection for migrations while keeping a pooled connection at runtime.
 The database is defined as a Prisma schema in `prisma/schema.prisma`.
 
-This use of SQLite works in production if your app runs as a single instance.
 The database that works best for you depends on the data your app needs and how it is queried.
 Here’s a short list of databases providers that provide a free tier to get started:
 
@@ -118,6 +117,8 @@ pnpm run build
 ```
 
 ## Hosting
+
+For this app's Render and Neon configuration, see [Deploying to Render with Neon](docs/render-neon.md).
 
 When you're ready to set up your app in production, you can follow [our deployment documentation](https://shopify.dev/docs/apps/launch/deployment) to host it externally. From there, you have a few options:
 
