@@ -150,7 +150,7 @@ function sliderMain(products) {
       <div class="shv-slide-meta"><a href="#">${p.title}</a></div>
       <div class="shv-slide-title"><span class="price-span">${p.price}</span></div>
       <div class="buttons">
-        <button type="button" class="shv-add-to-cart-btn"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
+        <button type="button" class="shv-add-to-cart-btn" aria-label="Add to cart"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
       </div>
     </div>
   </article>`
@@ -207,7 +207,7 @@ function sliderModern(products) {
         <span class="price-span">${p.price}</span>
       </div>
       <div class="buttons">
-        <button type="button" class="shv-add-to-cart-btn"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
+        <button type="button" class="shv-add-to-cart-btn" aria-label="Add to cart"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
       </div>
     </div>
   </article>`

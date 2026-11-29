@@ -129,6 +129,10 @@
   box-shadow: 0 2px 7px rgba(0, 0, 0, 0.035);
 }
 
+.library-toolbar__theme {
+  grid-column: 1 / -1;
+}
+
 .category-list {
   display: flex;
   gap: 8px;

@@ -289,14 +289,32 @@ export const loader = async ({ request }) => {
   };
 };
 
-function createThemeEditorLink({ shop, apiKey, blockHandle, template }) {
+function getThemeId(value) {
+  const input = value.trim();
+  if (!input) return "current";
+  if (/^\d+$/.test(input)) return input;
+
+  try {
+    const url = new URL(input);
+    if (url.protocol !== "https:") return null;
+    const adminPath = url.hostname === "admin.shopify.com"
+      ? /^\/store\/[^/]+\/themes\/(\d+)\/editor\/?$/
+      : /^\/admin\/themes\/(\d+)\/editor\/?$/;
+    if (url.hostname !== "admin.shopify.com" && !url.hostname.endsWith(".myshopify.com")) return null;
+    return url.pathname.match(adminPath)?.[1] || null;
+  } catch {
+    return null;
+  }
+}
+
+function createThemeEditorLink({ shop, apiKey, blockHandle, template, themeId }) {
   const params = new URLSearchParams({
     template,
     addAppBlockId: `${apiKey}/${blockHandle}`,
     target: "newAppsSection",
   });
 
-  return `https://${shop}/admin/themes/current/editor?${params.toString()}`;
+  return `https://${shop}/admin/themes/${themeId}/editor?${params.toString()}`;
 }
 
 function ComponentPreview({ component }) {
@@ -375,15 +393,16 @@ function PreviewModal({ component, onAfterHide }) {
   );
 }
 
-function ComponentCard({ component, template, shop, apiKey, isPro, onPreview }) {
+function ComponentCard({ component, template, themeId, shop, apiKey, isPro, onPreview }) {
   const supported = component.templates.includes(template);
   const locked = component.access === "Pro" && !isPro;
   const guidance = componentGuidance[component.handle];
-  const editorUrl = createThemeEditorLink({
+  const editorUrl = themeId && createThemeEditorLink({
     shop,
     apiKey,
     blockHandle: liveBlockHandles[component.handle] || component.handle,
     template,
+    themeId,
   });
 
   return (
@@ -431,9 +450,9 @@ function ComponentCard({ component, template, shop, apiKey, isPro, onPreview }) 
           </s-button>
           <s-button
             variant="primary"
-            href={locked ? "/app/pricing" : editorUrl}
+            href={locked ? "/app/pricing" : editorUrl || undefined}
             target="_top"
-            disabled={!supported || !apiKey}
+            disabled={!supported || (!locked && (!apiKey || !themeId))}
           >
             {locked ? "Upgrade to Pro" : "Add to theme"}
           </s-button>
@@ -448,7 +467,9 @@ export default function Index() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
   const [template, setTemplate] = useState("index");
+  const [themeInput, setThemeInput] = useState("");
   const [preview, setPreview] = useState(null);
+  const themeId = getThemeId(themeInput);
 
   const visibleComponents = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
@@ -556,6 +577,15 @@ export default function Index() {
               ))}
             </s-select>
           </div>
+          <div className="library-toolbar__theme">
+            <s-text-field
+              label="Theme editor link or ID"
+              details="Leave blank for the published theme. For a draft theme, paste its editor link or theme ID."
+              value={themeInput}
+              error={themeId ? undefined : "Enter a Shopify theme editor link or a numeric theme ID."}
+              onInput={(event) => setThemeInput(event.currentTarget.value)}
+            />
+          </div>
         </section>
 
         <div className="category-list" aria-label="Component categories">
@@ -591,6 +621,7 @@ export default function Index() {
                 key={component.handle}
                 component={component}
                 template={template}
+                themeId={themeId}
                 shop={shop}
                 apiKey={apiKey}
                 isPro={isPro}

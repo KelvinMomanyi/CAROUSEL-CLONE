@@ -101,7 +101,7 @@ class ProductSlideshow extends HTMLElement {
 		const index = this.slides.indexOf(trigger.closest("[data-slide]"));
 		if (index >= 0) {
 			this.hovered = index;
-			this.setActive(index === this.active ? -1 : index, true);
+			this.setActive(index === this.active ? -1 : index);
 		}
 	}
 
@@ -110,11 +110,11 @@ class ProductSlideshow extends HTMLElement {
 			this.active < 0
 				? Math.floor(this.slides.length / 2)
 				: this.normalize(this.active + direction);
-		this.setActive(index, true);
+		this.setActive(index);
 	}
 
 	setActive(index) {
-		this.active = index < 0 ? -1 : this.normalize(index);
+		this.active = index;
 		this.render();
 	}
 
@@ -192,9 +192,8 @@ class ProductSlideshow extends HTMLElement {
 	}
 
 	normalize(index) {
-		return (
-			((index % this.slides.length) + this.slides.length) % this.slides.length
-		);
+		const count = this.slides.length;
+		return (index + count) % count;
 	}
 
 	selectThumbnail(button) {
