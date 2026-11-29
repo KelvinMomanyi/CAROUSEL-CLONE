@@ -1,0 +1,139 @@
+[
+  {
+    "kind": "storefront",
+    "name": "Dawn",
+    "expectedId": 177238245679,
+    "width": 1440,
+    "status": 200,
+    "theme": "Dawn",
+    "id": 177238245679,
+    "viewport": 1440,
+    "roots": 18,
+    "missingTranslations": 0,
+    "analytics": true,
+    "main": [
+      {
+        "height": 700,
+        "ready": true
+      },
+      {
+        "height": 700,
+        "ready": true
+      }
+    ],
+    "assets": 27,
+    "navigation": {
+      "nextChangesLast": true,
+      "otherInstanceUnchanged": true
+    },
+    "errors": []
+  },
+  {
+    "kind": "storefront",
+    "name": "Dawn",
+    "expectedId": 177238245679,
+    "width": 390,
+    "status": 200,
+    "theme": "Dawn",
+    "id": 177238245679,
+    "viewport": 390,
+    "roots": 18,
+    "missingTranslations": 0,
+    "analytics": true,
+    "main": [
+      {
+        "height": 700,
+        "ready": true
+      },
+      {
+        "height": 700,
+        "ready": true
+      }
+    ],
+    "assets": 27,
+    "navigation": {
+      "nextChangesLast": true,
+      "otherInstanceUnchanged": true
+    },
+    "errors": []
+  },
+  {
+    "kind": "storefront",
+    "name": "Tinker",
+    "expectedId": 183757930799,
+    "width": 1440,
+    "status": 200,
+    "theme": "Tinker",
+    "id": 183757930799,
+    "viewport": 1440,
+    "roots": 17,
+    "missingTranslations": 0,
+    "analytics": true,
+    "main": [
+      {
+        "height": 700,
+        "ready": true
+      }
+    ],
+    "assets": 27,
+    "navigation": {
+      "nextChangesLast": true,
+      "otherInstanceUnchanged": true
+    },
+    "errors": []
+  },
+  {
+    "kind": "storefront",
+    "name": "Tinker",
+    "expectedId": 183757930799,
+    "width": 390,
+    "status": 200,
+    "theme": "Tinker",
+    "id": 183757930799,
+    "viewport": 390,
+    "roots": 17,
+    "missingTranslations": 0,
+    "analytics": true,
+    "main": [
+      {
+        "height": 700,
+        "ready": true
+      }
+    ],
+    "assets": 27,
+    "navigation": {
+      "nextChangesLast": true,
+      "otherInstanceUnchanged": true
+    },
+    "errors": []
+  },
+  {
+    "kind": "cdn",
+    "count": 27,
+    "ok": 27,
+    "failures": [],
+    "bases": [
+      "https://cdn.shopify.com/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair"
+    ]
+  },
+  {
+    "kind": "proxy",
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "json": {
+      "active": true,
+      "plan": "pro",
+      "limits": {
+        "maxSliders": null,
+        "maxProducts": null,
+        "allowedBlocks": "all"
+      }
+    }
+  },
+  {
+    "kind": "render",
+    "status": 200,
+    "expectedBuild": true,
+    "accessibleCart": true
+  }
+]

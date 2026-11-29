@@ -1,0 +1,672 @@
+[
+  {
+    "kind": "theme-render",
+    "name": "dawn",
+    "width": 1440,
+    "expectedTheme": "177238245679",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/",
+    "theme": {
+      "name": "Dawn",
+      "id": 177238245679,
+      "schema_name": "Dawn",
+      "schema_version": "15.3.0",
+      "theme_store_id": 887,
+      "role": "unpublished",
+      "handle": "null",
+      "style": {
+        "id": null,
+        "handle": null
+      }
+    },
+    "password": false,
+    "pageWidth": 1970,
+    "pageHeight": 150713,
+    "viewport": 1440,
+    "roots": [
+      {
+        "id": "shv-carousel-AaXozQitOenhWVXdVL__carousel_slider_slider_4nTrAm",
+        "layout": "slider-main",
+        "width": 1100,
+        "height": 19597,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh20.14\nChoose options\nAmazing Aluminum Bag Collection10\nKSh25.98\n",
+        "forms": 0
+      },
+      {
+        "id": "shv-carousel-AdVFPVy9qMVlDQmxMZ__audit_0",
+        "layout": "slider-main",
+        "width": 1440,
+        "height": 19597,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh20.14\nChoose options\nAmazing Aluminum Bag Collection10\nKSh25.98\n",
+        "forms": 0
+      },
+      {
+        "id": "slider-11-AL1JVSjdEL2V0R2o2c__audit_1",
+        "layout": "slider-11",
+        "width": 1440,
+        "height": 518,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "animated_hero",
+        "width": 1440,
+        "height": 747,
+        "ready": {},
+        "text": "missing translation: \"t:d\" is not present in any of the [\"en\"] schema locale files\n\nmissing translat",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "infinite_marquee",
+        "width": 1440,
+        "height": 18732,
+        "ready": {},
+        "text": "On repeat\n\nmissing translation: \"t:ev\" is not present in any of the [\"en\"] schema locale files\nSampl",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "testimonials",
+        "width": 1440,
+        "height": 429,
+        "ready": {},
+        "text": "missing translation: \"t:jn\" is not present in any of the [\"en\"] schema locale files\n\n★★★★★\n“missing ",
+        "forms": 0
+      },
+      {
+        "id": "ProductSlideshow-AaGlrK1Bqd1ZScG1we__audit_5",
+        "layout": "product-slideshow",
+        "width": 0,
+        "height": 0,
+        "ready": {},
+        "text": "missing translation: \"t:ff\" is not present in any of the [\"en\"] schema locale files",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "product_coverflow",
+        "width": 1440,
+        "height": 8872,
+        "ready": {},
+        "text": "Sample product 1\n Sample product 2\n Sample product 3\n Sample product 4\n Sample product 5\n Sample pro",
+        "forms": 0
+      },
+      {
+        "id": "slider-03-AMFBoVVlqeVBjT1RzM__audit_7",
+        "layout": "slider-03",
+        "width": 1440,
+        "height": 14919,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh499.44\nChoose options\nAmazing Aluminum Bag Collection1\n\nPrice\n\nK",
+        "forms": 0
+      },
+      {
+        "id": "slider-06-ASy9NSFo3eDJzckk3R__audit_8",
+        "layout": "slider-06",
+        "width": 1440,
+        "height": 6098,
+        "ready": {},
+        "text": "Movies\n\nAmazing Aluminum Bag Collection1\n\nKSh499.44\n\nChoose options ▶ View product\n\nMovies\n\nAmazing ",
+        "forms": 0
+      },
+      {
+        "id": "slider-07-AdXZ0dW9aS21ibWlpK__audit_9",
+        "layout": "slider-07",
+        "width": 1440,
+        "height": 9098,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\n\nKSh499.44\n\nAdd to cart\nChoose options",
+        "forms": 1
+      },
+      {
+        "id": "slider-09-ATVRZZmtUWUk1N28ya__audit_10",
+        "layout": "slider-09",
+        "width": 1440,
+        "height": 3045,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "slider-10-ANmtrbDA1ZkM4ZGNyM__audit_11",
+        "layout": "slider-10",
+        "width": 1440,
+        "height": 5577,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nChoose options View product ›››\nDetails\n\nPrice\n\nKSh20.14\n\nVendor\n\nS",
+        "forms": 0
+      },
+      {
+        "id": "slider-13-AWEpySHJRamZaVHgvR__audit_12",
+        "layout": "slider-13",
+        "width": 1440,
+        "height": 10736,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "shv-modern-AbXA0dTgwL25QRUIrT__audit_13",
+        "layout": "slider-12",
+        "width": 1440,
+        "height": 19597,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99KSh499.44\n+Choose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "product_story",
+        "width": 1440,
+        "height": 8744,
+        "ready": {},
+        "text": "missing translation: \"t:il\" is not present in any of the [\"en\"] schema locale files",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "shoppable_gallery",
+        "width": 1440,
+        "height": 1259,
+        "ready": {},
+        "text": "missing translation: \"t:jc\" is not present in any of the [\"en\"] schema locale files\n\nmissing transla",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "image_reveal",
+        "width": 1440,
+        "height": 771,
+        "ready": {},
+        "text": "missing translation: \"t:ej\" is not present in any of the [\"en\"] schema locale files\n\nmissing transla",
+        "forms": 0
+      }
+    ],
+    "liquidErrors": [],
+    "extensionAssets": [
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js"
+    ],
+    "brokenImages": [],
+    "errors": [],
+    "failed": [
+      {
+        "status": 404,
+        "url": "https://newsliderapp.myshopify.com/favicon.ico"
+      }
+    ]
+  },
+  {
+    "kind": "theme-render",
+    "name": "dawn",
+    "width": 390,
+    "expectedTheme": "177238245679",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/",
+    "theme": {
+      "name": "Dawn",
+      "id": 177238245679,
+      "schema_name": "Dawn",
+      "schema_version": "15.3.0",
+      "theme_store_id": 887,
+      "role": "unpublished",
+      "handle": "null",
+      "style": {
+        "id": null,
+        "handle": null
+      }
+    },
+    "password": false,
+    "pageWidth": 1840,
+    "pageHeight": 124713,
+    "viewport": 390,
+    "roots": [
+      {
+        "id": "shv-carousel-AaXozQitOenhWVXdVL__carousel_slider_slider_4nTrAm",
+        "layout": "slider-main",
+        "width": 360,
+        "height": 19523,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh20.14\nChoose options\nAmazing Aluminum Bag Collection10\nKSh25.98\n",
+        "forms": 0
+      },
+      {
+        "id": "shv-carousel-AdVFPVy9qMVlDQmxMZ__audit_0",
+        "layout": "slider-main",
+        "width": 390,
+        "height": 19523,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh20.14\nChoose options\nAmazing Aluminum Bag Collection10\nKSh25.98\n",
+        "forms": 0
+      },
+      {
+        "id": "slider-11-AL1JVSjdEL2V0R2o2c__audit_1",
+        "layout": "slider-11",
+        "width": 390,
+        "height": 495,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "animated_hero",
+        "width": 390,
+        "height": 460,
+        "ready": {},
+        "text": "missing translation: \"t:d\" is not present in any of the [\"en\"] schema locale files\n\nmissing translat",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "infinite_marquee",
+        "width": 390,
+        "height": 6050,
+        "ready": {},
+        "text": "On repeat\n\nmissing translation: \"t:ev\" is not present in any of the [\"en\"] schema locale files\nSampl",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "testimonials",
+        "width": 390,
+        "height": 591,
+        "ready": {},
+        "text": "missing translation: \"t:jn\" is not present in any of the [\"en\"] schema locale files\n\n★★★★★\n“missing ",
+        "forms": 0
+      },
+      {
+        "id": "ProductSlideshow-AaGlrK1Bqd1ZScG1we__audit_5",
+        "layout": "product-slideshow",
+        "width": 0,
+        "height": 0,
+        "ready": {},
+        "text": "missing translation: \"t:ff\" is not present in any of the [\"en\"] schema locale files",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "product_coverflow",
+        "width": 390,
+        "height": 2550,
+        "ready": {},
+        "text": "Sample product 1\n Sample product 2\n Sample product 3\n Sample product 4\n Sample product 5\n Sample pro",
+        "forms": 0
+      },
+      {
+        "id": "slider-03-AMFBoVVlqeVBjT1RzM__audit_7",
+        "layout": "slider-03",
+        "width": 390,
+        "height": 14505,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh499.44\nChoose options\nAmazing Aluminum Bag Collection1\n\nPrice\n\nK",
+        "forms": 0
+      },
+      {
+        "id": "slider-06-ASy9NSFo3eDJzckk3R__audit_8",
+        "layout": "slider-06",
+        "width": 390,
+        "height": 6082,
+        "ready": {},
+        "text": "Movies\n\nAmazing Aluminum Bag Collection1\n\nKSh499.44\n\nChoose options ▶ View product\n\nMovies\n\nAmazing ",
+        "forms": 0
+      },
+      {
+        "id": "slider-07-AdXZ0dW9aS21ibWlpK__audit_9",
+        "layout": "slider-07",
+        "width": 390,
+        "height": 9878,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\n\nKSh499.44\n\nAdd to cart\nChoose options",
+        "forms": 1
+      },
+      {
+        "id": "slider-09-ATVRZZmtUWUk1N28ya__audit_10",
+        "layout": "slider-09",
+        "width": 390,
+        "height": 2931,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "slider-10-ANmtrbDA1ZkM4ZGNyM__audit_11",
+        "layout": "slider-10",
+        "width": 390,
+        "height": 5443,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nChoose options View product ›››\nDetails\n\nPrice\n\nKSh20.14\n\nVendor\n\nS",
+        "forms": 0
+      },
+      {
+        "id": "slider-13-AWEpySHJRamZaVHgvR__audit_12",
+        "layout": "slider-13",
+        "width": 390,
+        "height": 10597,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "shv-modern-AbXA0dTgwL25QRUIrT__audit_13",
+        "layout": "slider-12",
+        "width": 390,
+        "height": 19523,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99KSh499.44\n+Choose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "product_story",
+        "width": 390,
+        "height": 2457,
+        "ready": {},
+        "text": "missing translation: \"t:il\" is not present in any of the [\"en\"] schema locale files",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "shoppable_gallery",
+        "width": 390,
+        "height": 521,
+        "ready": {},
+        "text": "missing translation: \"t:jc\" is not present in any of the [\"en\"] schema locale files\n\nmissing transla",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "image_reveal",
+        "width": 390,
+        "height": 1124,
+        "ready": {},
+        "text": "missing translation: \"t:ej\" is not present in any of the [\"en\"] schema locale files\n\nmissing transla",
+        "forms": 0
+      }
+    ],
+    "liquidErrors": [],
+    "extensionAssets": [
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js"
+    ],
+    "brokenImages": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "kind": "theme-render",
+    "name": "tinker",
+    "width": 1440,
+    "expectedTheme": "183757930799",
+    "status": 500,
+    "url": "https://newsliderapp.myshopify.com/",
+    "password": false,
+    "pageWidth": 1440,
+    "pageHeight": 1000,
+    "viewport": 1440,
+    "roots": [],
+    "liquidErrors": [],
+    "extensionAssets": [],
+    "brokenImages": [],
+    "errors": [],
+    "failed": [
+      {
+        "status": 500,
+        "url": "https://newsliderapp.myshopify.com/"
+      }
+    ]
+  },
+  {
+    "kind": "theme-render",
+    "name": "tinker",
+    "width": 390,
+    "expectedTheme": "183757930799",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/",
+    "theme": {
+      "name": "Tinker",
+      "id": 183757930799,
+      "schema_name": "Tinker",
+      "schema_version": "3.3.1",
+      "theme_store_id": 3627,
+      "role": "unpublished",
+      "handle": "null",
+      "style": {
+        "id": null,
+        "handle": null
+      }
+    },
+    "password": false,
+    "pageWidth": 390,
+    "pageHeight": 49856,
+    "viewport": 390,
+    "roots": [
+      {
+        "id": "shv-carousel-Ad0E0azRqMkZhTDJkU__audit_0",
+        "layout": "slider-main",
+        "width": 390,
+        "height": 6731,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh20.14\nChoose options\nAmazing Aluminum Bag Collection10\nKSh25.98\n",
+        "forms": 0
+      },
+      {
+        "id": "slider-11-AcVkvakZnSStlQ1FMT__audit_1",
+        "layout": "slider-11",
+        "width": 390,
+        "height": 374,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "animated_hero",
+        "width": 390,
+        "height": 478,
+        "ready": {},
+        "text": "missing translation: \"t:d\" is not present in any of the [\"en\"] schema locale files\n\nmissing translat",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "infinite_marquee",
+        "width": 390,
+        "height": 5890,
+        "ready": {},
+        "text": "On repeat\n\nmissing translation: \"t:ev\" is not present in any of the [\"en\"] schema locale files\nSampl",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "testimonials",
+        "width": 390,
+        "height": 451,
+        "ready": {},
+        "text": "missing translation: \"t:jn\" is not present in any of the [\"en\"] schema locale files\n\n★★★★★\n“missing ",
+        "forms": 0
+      },
+      {
+        "id": "ProductSlideshow-Ad25UTkFUdHU2Z2FPU__audit_5",
+        "layout": "product-slideshow",
+        "width": 0,
+        "height": 0,
+        "ready": {},
+        "text": "missing translation: \"t:ff\" is not present in any of the [\"en\"] schema locale files",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "product_coverflow",
+        "width": 390,
+        "height": 2458,
+        "ready": {},
+        "text": "Sample product 1\nSample product 2\nSample product 3\nSample product 4\nSample product 5\nSample product ",
+        "forms": 0
+      },
+      {
+        "id": "slider-03-AaS9ZSFM4TW9qOFJoO__audit_7",
+        "layout": "slider-03",
+        "width": 390,
+        "height": 4553,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh499.44\nChoose options\nAmazing Aluminum Bag Collection1\n\nPrice\n\nK",
+        "forms": 0
+      },
+      {
+        "id": "slider-06-AN1RuT1JaNGUyWXNUc__audit_8",
+        "layout": "slider-06",
+        "width": 390,
+        "height": 1739,
+        "ready": {},
+        "text": "Movies\n\nAmazing Aluminum Bag Collection1\n\nKSh499.44\n\nChoose options ▶ View product\n\nMovies\n\nAmazing ",
+        "forms": 0
+      },
+      {
+        "id": "slider-07-ARWNRQ1VwaVBpMjJVe__audit_9",
+        "layout": "slider-07",
+        "width": 390,
+        "height": 4506,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\n\nKSh499.44\n\nAdd to cart\nChoose options",
+        "forms": 1
+      },
+      {
+        "id": "slider-09-ASzV0Wkh4ZU1YcXRBU__audit_10",
+        "layout": "slider-09",
+        "width": 390,
+        "height": 1440,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "slider-10-Aa0Zpc2l4QllodVpja__audit_11",
+        "layout": "slider-10",
+        "width": 390,
+        "height": 2310,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nChoose options View product ›››\nDetails\n\nPrice\n\nKSh20.14\n\nVendor\n\nS",
+        "forms": 0
+      },
+      {
+        "id": "slider-13-AVjJRZk9vL3hWUFZuZ__audit_12",
+        "layout": "slider-13",
+        "width": 390,
+        "height": 4327,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99 KSh499.44\nChoose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "shv-modern-AT1FjNktmQzI0NGYyS__audit_13",
+        "layout": "slider-12",
+        "width": 390,
+        "height": 6731,
+        "ready": {},
+        "text": "Amazing Aluminum Bag Collection1\nKSh883.99KSh499.44\n+Choose options\nAmazing Aluminum Bag Collection1",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "product_story",
+        "width": 390,
+        "height": 2393,
+        "ready": {},
+        "text": "missing translation: \"t:il\" is not present in any of the [\"en\"] schema locale files",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "shoppable_gallery",
+        "width": 390,
+        "height": 553,
+        "ready": {},
+        "text": "missing translation: \"t:jc\" is not present in any of the [\"en\"] schema locale files\n\nmissing transla",
+        "forms": 0
+      },
+      {
+        "id": "",
+        "layout": "image_reveal",
+        "width": 390,
+        "height": 1148,
+        "ready": {},
+        "text": "missing translation: \"t:ej\" is not present in any of the [\"en\"] schema locale files\n\nmissing transla",
+        "forms": 0
+      }
+    ],
+    "liquidErrors": [],
+    "extensionAssets": [
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js"
+    ],
+    "brokenImages": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "kind": "billing-proxy",
+    "status": 500,
+    "url": "https://newsliderapp.myshopify.com/apps/carousel/billing-status",
+    "type": "text/html; charset=utf-8",
+    "body": "<!doctype html>\n<html\n  \n  lang=\"en\"\n>\n  <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),nn=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let T=Object.getOwnPropertyDescriptor(m,d);if(T)return T}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(nn(y,d).get),J=(y,d)=>i(nn(y,d).set);var rn=i(String.prototype.endsWith),xr=i(String.prototype.slice),I=i(RegExp.prototype.exec),Or=/^_(self|top|parent)$/i,kr=/(^|\\s)noreferrer(\\s|$)/i,sn=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,Cr=/^(never|default|always|origin-when-crossorigin)$/i,cn=/^(no-referrer|same-origin|never)$/i,Ir=/\\s(musical_ly|trill)_|\\sBytedanceWebview\\//,on=y=>rn(y,\".\")?xr(y,0,-1):y,ln=y=>{let d=on(y),m=`.${d}`;return T=>{let N=on(T);return N===d||rn(N,m)}},an=(y,d,m)=>y!==void 0&&(y.protocol===\"https:\"||y.protocol===\"http:\")&&y.origin!==d&&!m(y.hostname),Bt=(y,d,m)=>y!==null&&I(kr,y)!==null?!0:d!==null&&I(sn,d)!==null?I(cn,d)!==null:m,pn=(y,d)=>I(sn,y)!==null||I(Cr,y)!==null?I(cn,y)!==null:d,Q=(y,{metaKey:d,ctrlKey:m,shiftKey:T,button:N})=>y&&I(Or,y)===null?y:d||m||T||N===1?\"_blank\":\"\",un=y=>I(Ir,y)!==null;var fn=\"http://www.w3.org/1999/xhtml\",Mr=\"http://www.w3.org/2000/svg\",Dr=\"http://www.w3.org/1999/xlink\",zt=[\"rel\",\"referrerpolicy\",\"download\",\"ping\",\"hreflang\",\"type\"],it=Object.freeze({__proto__:null,metaKey:!1,ctrlKey:!1,shiftKey:!1,button:0}),Lr=Object.freeze({__proto"
+  }
+]

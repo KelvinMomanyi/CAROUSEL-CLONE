@@ -1,0 +1,28 @@
+{
+  "reconnect": {
+    "kind": "element-reconnect",
+    "handle": "product_coverflow",
+    "before": {
+      "initialRotation": -7.531200021629346,
+      "rotation": -58.48987792900534,
+      "aborted": false
+    },
+    "reconnected": {
+      "ready": "true",
+      "aborted": true
+    },
+    "rotationBeforeKey": -58.48987792900534,
+    "rotationAfterKey": -58.48987792900534
+  },
+  "consent": {
+    "kind": "analytics-consent",
+    "environment": "isolated VM; network stubbed",
+    "analyticsProcessingAllowed": false,
+    "requests": [
+      {
+        "url": "/apps/carousel/analytics",
+        "eventCount": 1
+      }
+    ]
+  }
+}

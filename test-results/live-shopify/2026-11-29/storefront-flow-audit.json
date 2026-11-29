@@ -1,0 +1,568 @@
+[
+  {
+    "kind": "asset-inventory",
+    "theme": "Dawn",
+    "uniqueAssets": [
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-depth-story.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-hover-accordion.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.js",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.css",
+      "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+      "https://cdn.shopify.com/extensions/01a1e3ac-c422-7ae0-b2f8-58b1a8531cd1/ai-agent-21-90/assets/aovboost-sdk.js"
+    ],
+    "originalSection": "shopify-section-template--24415520358703__1757215525f72dc504",
+    "translationMessages": [
+      "missing translation: \"t:d\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:f\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:h\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:j\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:m\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:ev\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:jn\" is not present in any of the [\"en\"] schema locale files",
+      "“missing translation: \"t:jq\" is not present in any of the [\"en\"] schema locale files”",
+      "missing translation: \"t:js\" is not present in any of the [\"en\"] schema locale files",
+      "“missing translation: \"t:ju\" is not present in any of the [\"en\"] schema locale files”",
+      "missing translation: \"t:jv\" is not present in any of the [\"en\"] schema locale files",
+      "“missing translation: \"t:jx\" is not present in any of the [\"en\"] schema locale files”",
+      "missing translation: \"t:jy\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:ff\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:il\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:jc\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:jd\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:je\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:ej\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:ek\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:el\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:kb\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:kc\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:kf\" is not present in any of the [\"en\"] schema locale files",
+      "missing translation: \"t:ki\" is not present in any of the [\"en\"] schema locale files"
+    ],
+    "analyticsLoaded": false,
+    "mainInitialized": [
+      false,
+      false
+    ]
+  },
+  {
+    "kind": "extension-asset-responses",
+    "assets": [
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-depth-story.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-hover-accordion.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.css",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+        "status": 404,
+        "type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a1e3ac-c422-7ae0-b2f8-58b1a8531cd1/ai-agent-21-90/assets/aovboost-sdk.js",
+        "status": 200,
+        "type": "text/javascript"
+      }
+    ],
+    "resourceFailures": [
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-depth-story.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-hover-accordion.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-depth-story.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-hover-accordion.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.css",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/product-slideshow.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-hover-accordion.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-helix.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-06.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-10.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-11-cards.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-sections.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/motion-depth-story.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-12.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-09.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-07.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-13.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-03-aerphone.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/slider-main.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      },
+      {
+        "url": "https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/carousel-analytics.js",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      }
+    ]
+  },
+  {
+    "kind": "original-section-isolation",
+    "status": 200,
+    "roots": 1,
+    "slides": 8,
+    "includesAudit": false,
+    "text": "\n\nAmazing Aluminum Bag Collection1KSh20.14\nChoose options\n\n\n\nAmazing Aluminum Bag Collection10KSh25.98\nChoose options\n\n\n"
+  },
+  {
+    "kind": "native-add-to-cart",
+    "expectedVariant": "54200156684591",
+    "beforeCount": 0,
+    "afterCount": 1,
+    "url": "https://newsliderapp.myshopify.com/cart",
+    "variantPresent": true
+  },
+  {
+    "kind": "cart-cleanup",
+    "count": 0
+  },
+  {
+    "kind": "desktop-recheck",
+    "name": "dawn",
+    "status": 200,
+    "theme": "Dawn",
+    "rootCount": 18,
+    "bodyText": "e files  03missing translation: \"t:kf\" is not present in any of the [\"en\"] schema locale files  04missing translation: \"t:ki\" is not present in any of the [\"en\"] schema locale files  05missing translation: \"t:kl\" is not present in any of the [\"en\"] schema locale files\nSubscribe to our emails\nEmail\nCountry/region\nKenya | KES KSh\nPayment methods\n© 2026, NewSliderApp Powered by Shopify\nPrivacy policy"
+  },
+  {
+    "kind": "desktop-recheck",
+    "name": "tinker",
+    "status": 200,
+    "theme": "Tinker",
+    "rootCount": 17,
+    "bodyText": "hema locale files \n03missing translation: \"t:kf\" is not present in any of the [\"en\"] schema locale files \n04missing translation: \"t:ki\" is not present in any of the [\"en\"] schema locale files \n05missing translation: \"t:kl\" is not present in any of the [\"en\"] schema locale files\n\nJoin our Newsletter — Get Updates, Offers and Invites.\n\nEmail\n© 2026 NewSliderApp, Powered by Shopify\nTerms and Policies"
+  },
+  {
+    "kind": "billing-proxy-recheck",
+    "status": 500,
+    "type": "text/html; charset=utf-8",
+    "body": "tion10\n    \n  \n  \n      \n      \n\n\n\n  \n    Amazing Aluminum Bag Collection10\n\n    \n      \n  \n    \n    \n      \n        Regular price \n        KSh252.20\n      \n    \n\n    \n      \n        Sale price \n        KSh167.81\n      \n    \n\n    \n  \n\n    \n  \n\n\n        \n      \n        \n          \n\n  \n    \n      Amazing Aluminum Bag Collection11\n    \n  \n  \n      \n      \n\n\n\n  \n    Amazing Aluminum Bag Collection11\n\n    \n      \n  \n    \n    \n      \n        Regular price \n        KSh12.18\n      \n    \n\n    \n      \n        Sale price \n        KSh8.66\n      \n    \n\n    \n  \n\n    \n  \n\n\n        \n      \n        \n          \n\n  \n    \n      Amazing Aluminum Bag Collection12\n    \n  \n  \n      \n      \n\n\n\n  \n    Amazing Aluminum Bag Collection12\n\n    \n      \n  \n    \n    \n      \n        Regular price \n        KSh220.15\n      \n    \n\n    \n      \n        Sale price \n        KSh119.87\n      \n    \n\n    \n  \n\n    \n  \n\n\n        \n      \n    \n  \n\n\n\n\n        \n      \n    \n  \n\n\n          \n\n          \n            \n              View all"
+  }
+]
