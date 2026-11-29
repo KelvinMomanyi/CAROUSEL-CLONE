@@ -1,6 +1,8 @@
 "use strict";
 
 class ProductSlideshow extends HTMLElement {
+	pendingForms = new WeakSet();
+
 	connectedCallback() {
 		if (this.ready) return;
 		this.section = this.querySelector(".pss__section");
@@ -249,51 +251,29 @@ class ProductSlideshow extends HTMLElement {
 
 	async onSubmit(event) {
 		const form = event.target.closest("[data-product-form]");
-		if (!form) return;
+		if (!form || !this.dataset.cartScript) return;
 		event.preventDefault();
 		const button = form.querySelector("[data-add-button]");
-		const label = form.querySelector("[data-button-label]");
-		const message = form
-			.closest("[data-slide]")
-			?.querySelector("[data-product-message]");
-		if (!button || button.disabled) return;
+		if (!button || button.disabled || this.pendingForms.has(form)) return;
+		this.pendingForms.add(form);
 		button.disabled = true;
-		button.setAttribute("aria-busy", "true");
-		if (label) label.textContent = this.dataset.addingLabel || "Adding…";
+		const body = new FormData(form);
+
+		let cart;
 		try {
-			const root = window.Shopify?.routes?.root || "/";
-			const response = await fetch(`${root}cart/add.js`, {
-				method: "POST",
-				headers: { Accept: "application/json" },
-				body: new FormData(form),
-			});
-			const product = await response.json();
-			if (!response.ok)
-				throw new Error(
-					product.description || product.message || this.dataset.errorLabel,
-				);
-			if (label) label.textContent = this.dataset.addedLabel || "Added";
-			if (message)
-				message.textContent = this.dataset.addedLabel || "Added to cart";
-			this.dispatchEvent(
-				new CustomEvent("cart:refresh", { bubbles: true, detail: { product } }),
-			);
-			setTimeout(() => {
-				button.disabled = false;
-				if (label) label.textContent = button.dataset.defaultLabel;
-			}, 1600);
-		} catch (error) {
-			button.disabled = false;
-			if (label) label.textContent = button.dataset.defaultLabel;
-			if (message)
-				message.textContent =
-					error.message ||
-					this.dataset.errorLabel ||
-					"Unable to add this item.";
+			cart = await import(this.dataset.cartScript);
+		} catch {
+			// Preserve Shopify's native form submission when the optional module fails.
+			HTMLFormElement.prototype.submit.call(form);
+			return;
+		}
+		try {
+			await cart.addProduct(this, form, button, body);
 		} finally {
-			button.removeAttribute("aria-busy");
+			this.pendingForms.delete(form);
 		}
 	}
+
 }
 
 if (!customElements.get("carousel-product-slideshow")) {
