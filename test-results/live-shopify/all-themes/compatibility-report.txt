@@ -1,0 +1,60 @@
+Carousel Slider live theme compatibility
+NewSliderApp | newsliderapp.myshopify.com | November 30, 2026
+
+All 20 original store themes were checked. All 19 themes with a JSON homepage
+passed at both 1440 px and 390 px in Chrome, for 38 passing storefront checks.
+The Vintage Debut homepage loaded at both sizes. Its Liquid homepage does not
+support the Shopify app blocks used by Carousel Slider.
+
+Theme                    Version   Original theme ID   Desktop       Mobile
+Dawn                     15.3.0    177238245679        Pass          Pass
+test-data                 1.0.0    177238278447        Pass          Pass
+debut-vintage-theme      17.1.0    177238311215        Unsupported   Unsupported
+dawn-15-3-0              15.2.0    179788644655        Pass          Pass
+fragrance                 1.0.0    180996407599        Pass          Pass
+fragranceTheme/master     1.1.0    181007581487        Pass          Pass
+Tinker                    3.3.1    183757930799        Pass          Pass
+velour                    1.1.0    184701124911        Pass          Pass
+Horizon                   4.5.0    190543462703        Pass          Pass
+Tinker                    4.5.0    190543495471        Pass          Pass
+Dwell                     4.5.0    190543528239        Pass          Pass
+Savor                     4.5.0    190543561007        Pass          Pass
+Atelier                   4.5.0    190543626543        Pass          Pass
+Publisher                16.2.0    190543659311        Pass          Pass
+Heritage                  4.5.0    190543692079        Pass          Pass
+Colorblock               16.2.0    190543954223        Pass          Pass
+Origin                   16.2.0    190544052527        Pass          Pass
+Ride                     16.2.0    190544085295        Pass          Pass
+Ritual                    4.5.0    190544150831        Pass          Pass
+Refresh                  16.2.0    190544216367        Pass          Pass
+
+Each pass verified the expected theme ID and the live app extension. Slider,
+Product Slideshow, and 3D Coverflow rendered within the viewport. The Slider
+showed product imagery and a product action. Next and Previous worked, including
+keyboard navigation and a real click or tap on Next. Product Slideshow advanced
+and changed the selected variant. 3D Coverflow rotated. No Carousel asset load
+failures were recorded.
+
+Velour was tested on temporary development theme 190545461551. Its Product
+Slideshow quick-add returned HTTP 200, put the selected variant in the test cart,
+and showed the cart page. The test cart was then cleared. The original Velour
+stayed published. All 18 modified draft homepage templates were restored and
+compared with their backups. The temporary Velour preview retains the test blocks.
+
+Page script errors seen in fragrance and Atelier also occurred without the test
+blocks. Other errors on Tinker 4.5.0, Atelier, Publisher and Colorblock did not
+reproduce in the baseline checks. No carousel check was blocked by those errors.
+
+Earlier targeted tests on the same store found three usability issues. A swipe
+did not move the main Slider, Product Slideshow did not advance when autoplay was
+enabled, and a blank or empty collection left the storefront without a carousel.
+These behaviors are outside the 38 checks above.
+
+The tests used saved homepage app-block settings and development-store access
+to Pro. The merchant's Add to theme and Save clicks, other browsers, and regular
+store billing or trial behavior remain unverified.
+
+Browser results are in verified-compatibility.json. The isolated cart check is in
+velour-cart.json and the warning comparison is in warning-baseline-compatibility.json.
+Shopify app block requirements are documented at
+https://shopify.dev/docs/storefronts/themes/architecture/blocks/app-blocks

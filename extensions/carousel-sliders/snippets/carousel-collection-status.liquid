@@ -1,0 +1,37 @@
+{% doc %}
+  Shows the resolved automatic source or an empty-state message in the editor.
+
+  @param {block} block - The carousel app block
+  @param {collection} [collection] - The resolved product source
+  @param {string} source - automatic, selected, or all
+{% enddoc %}
+{%- if request.design_mode -%}
+  {%- liquid
+    assign message = ''
+    assign is_empty = false
+
+    if collection == blank or collection.products_count == 0
+      assign is_empty = true
+      if source == 'selected'
+        if collection == blank
+          assign message = 'carousel.empty.collection' | t
+        else
+          assign message = 'carousel.empty.selected_collection' | t
+        endif
+      else
+        assign message = 'carousel.empty.catalog' | t
+      endif
+    elsif source == 'automatic'
+      if collection.handle == 'all'
+        assign message = 'carousel.source.automatic_catalog' | t
+      else
+        assign message = 'carousel.source.automatic_collection' | t: collection: collection.title
+      endif
+    endif
+  -%}
+  {%- if message != blank -%}
+    <div class="slider-liquid-empty" role="status"{% if is_empty %} {{ block.shopify_attributes }}{% endif %}>
+      {{- message | escape_once -}}
+    </div>
+  {%- endif -%}
+{%- endif -%}

@@ -1,0 +1,346 @@
+[
+  {
+    "name": "test-data",
+    "id": "177238278447",
+    "wrapper": "apps",
+    "width": 1440,
+    "status": 200,
+    "renderedThemeId": 177238278447,
+    "version": "1.0.0",
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "main": {
+      "ready": true,
+      "width": 1340,
+      "height": 700,
+      "fits": true,
+      "nextWorks": true,
+      "prevWorks": true,
+      "keyWorks": true,
+      "slides": 8,
+      "image": true,
+      "cta": "Choose options",
+      "brokenCopy": false,
+      "realInputWorks": true
+    },
+    "slideshow": {
+      "ready": true,
+      "width": 1340,
+      "height": 640,
+      "fits": true,
+      "moves": true,
+      "products": 6,
+      "optionCount": 8,
+      "variantChanged": true,
+      "brokenCopy": false
+    },
+    "coverflow": {
+      "ready": true,
+      "width": 1340,
+      "height": 560,
+      "fits": true,
+      "cards": 6,
+      "moves": true
+    },
+    "errors": [],
+    "assetErrors": []
+  },
+  {
+    "name": "Dawn",
+    "id": "177238245679",
+    "wrapper": "apps",
+    "width": 1440,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "Dawn",
+    "id": "177238245679",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "test-data",
+    "id": "177238278447",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "dawn-15-3-0",
+    "id": "179788644655",
+    "wrapper": "apps",
+    "width": 1440,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "dawn-15-3-0",
+    "id": "179788644655",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Navigation timeout of 30000 ms exceeded"
+  },
+  {
+    "name": "fragrance",
+    "id": "180996407599",
+    "wrapper": "Shopify default",
+    "width": 1440,
+    "error": "Navigation timeout of 30000 ms exceeded"
+  },
+  {
+    "name": "fragrance",
+    "id": "180996407599",
+    "wrapper": "Shopify default",
+    "width": 390,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "fragranceTheme/master",
+    "id": "181007581487",
+    "wrapper": "Shopify default",
+    "width": 1440,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "fragranceTheme/master",
+    "id": "181007581487",
+    "wrapper": "Shopify default",
+    "width": 390,
+    "status": 200,
+    "renderedThemeId": 181007581487,
+    "version": "1.1.0",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "main": {
+      "ready": true,
+      "width": 390,
+      "height": 700,
+      "fits": true,
+      "nextWorks": true,
+      "prevWorks": true,
+      "keyWorks": true,
+      "slides": 8,
+      "image": true,
+      "cta": "Choose options",
+      "brokenCopy": false,
+      "realInputWorks": true
+    },
+    "slideshow": {
+      "ready": true,
+      "width": 390,
+      "height": 640,
+      "fits": true,
+      "moves": true,
+      "products": 6,
+      "optionCount": 8,
+      "variantChanged": true,
+      "brokenCopy": false
+    },
+    "coverflow": {
+      "ready": true,
+      "width": 390,
+      "height": 560,
+      "fits": true,
+      "cards": 6,
+      "moves": true
+    },
+    "errors": [],
+    "assetErrors": []
+  },
+  {
+    "name": "Tinker",
+    "id": "183757930799",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "Tinker",
+    "id": "183757930799",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "Horizon",
+    "id": "190543462703",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Navigation timeout of 45000 ms exceeded"
+  },
+  {
+    "name": "Tinker",
+    "id": "190543495471",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Navigating frame was detached"
+  },
+  {
+    "name": "Dwell",
+    "id": "190543528239",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Navigating frame was detached"
+  },
+  {
+    "name": "Horizon",
+    "id": "190543462703",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Navigating frame was detached"
+  },
+  {
+    "name": "Tinker",
+    "id": "190543495471",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Navigating frame was detached"
+  },
+  {
+    "name": "Dwell",
+    "id": "190543528239",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Savor",
+    "id": "190543561007",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Savor",
+    "id": "190543561007",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Atelier",
+    "id": "190543626543",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Atelier",
+    "id": "190543626543",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Publisher",
+    "id": "190543659311",
+    "wrapper": "apps",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Publisher",
+    "id": "190543659311",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Heritage",
+    "id": "190543692079",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Heritage",
+    "id": "190543692079",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Colorblock",
+    "id": "190543954223",
+    "wrapper": "apps",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Colorblock",
+    "id": "190543954223",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Origin",
+    "id": "190544052527",
+    "wrapper": "apps",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Origin",
+    "id": "190544052527",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Ride",
+    "id": "190544085295",
+    "wrapper": "apps",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Ride",
+    "id": "190544085295",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Ritual",
+    "id": "190544150831",
+    "wrapper": "_blocks",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Ritual",
+    "id": "190544150831",
+    "wrapper": "_blocks",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Refresh",
+    "id": "190544216367",
+    "wrapper": "apps",
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "Refresh",
+    "id": "190544216367",
+    "wrapper": "apps",
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "debut-vintage-theme",
+    "id": "177238311215",
+    "legacy": true,
+    "width": 1440,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  },
+  {
+    "name": "debut-vintage-theme",
+    "id": "177238311215",
+    "legacy": true,
+    "width": 390,
+    "error": "Protocol error (Emulation.setTouchEmulationEnabled): Session closed. Most likely the page has been closed."
+  }
+]

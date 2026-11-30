@@ -38,7 +38,13 @@
       "upgrade_help": "Upgrade the app plan to preview and publish this layout."
     },
     "empty": {
-      "collection": "Choose a product source with at least one available product."
+      "collection": "Choose a collection with products visible on the Online Store or switch to Automatic.",
+      "selected_collection": "This collection has no products visible on the Online Store. Add products or choose another collection.",
+      "catalog": "Add a product that is visible on the Online Store to display this carousel."
+    },
+    "source": {
+      "automatic_collection": "Using {{ collection }} automatically.",
+      "automatic_catalog": "Using All products automatically."
     },
     "actions": {
       "add_to_cart": "Add to cart",

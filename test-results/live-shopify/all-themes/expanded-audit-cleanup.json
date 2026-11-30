@@ -1,0 +1,191 @@
+[
+  {
+    "id": "177238245679",
+    "name": "Dawn",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "177238278447",
+    "name": "test-data",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "177238311215",
+    "name": "debut-vintage-theme",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.liquid",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "179788644655",
+    "name": "dawn-15-3-0",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "180996407599",
+    "name": "fragrance",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "181007581487",
+    "name": "fragranceTheme/master",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "183757930799",
+    "name": "Tinker",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "184701124911",
+    "name": "velour",
+    "role": "MAIN",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543462703",
+    "name": "Horizon",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543495471",
+    "name": "Tinker",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543528239",
+    "name": "Dwell",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543561007",
+    "name": "Savor",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543626543",
+    "name": "Atelier",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543659311",
+    "name": "Publisher",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543692079",
+    "name": "Heritage",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190543954223",
+    "name": "Colorblock",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190544052527",
+    "name": "Origin",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190544085295",
+    "name": "Ride",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190544150831",
+    "name": "Ritual",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190544216367",
+    "name": "Refresh",
+    "role": "UNPUBLISHED",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  },
+  {
+    "id": "190545461551",
+    "name": "carousel-all-themes-20261129",
+    "role": "DEVELOPMENT",
+    "roleMatches": true,
+    "file": "templates/index.json",
+    "byteIdentical": true,
+    "expandedFixtureRemains": false
+  }
+]

@@ -1,16 +1,18 @@
 {%render 'analytics'%}{%-assign s=block.settings-%}{%liquid
 assign id='slider-09-'|append:block.id
-if s.collection_source=='selected'
-assign c=s.selected_collection
-else
-assign c=collections.all
-endif
+assign source = s.collection_source | default: 'automatic'
+capture collection_handle
+  render 'carousel-collection-handle', source: source, selected_collection: s.selected_collection
+endcapture
+assign c = collections[collection_handle]
 assign m=s.products_limit|default:3
 assign d=s.products_display_mode|default:'limited'
 assign n=m
 if d=='all'
 assign n=c.products_count|default:c.products.size|at_most:8
-endif%}{%if app.metafields.billing.pro_access%}{%if c!=blank and c.products_count>0%}<div id="{{id}}" class="slider-09-root{%if s.text_color!=blank%} has-slider-text-color{%endif%}{%if s.text_font_size!=blank%} has-slider-text-size{%endif%}{%if s.button_color!=blank%} has-slider-button-color{%endif%}{%if s.button_text_color!=blank%} has-slider-button-text-color{%endif%}{%if s.button_font_size!=blank%} has-slider-button-size{%endif%}" data-carousel-root data-carousel-layout="slider-09" data-carousel-block-id="{{block.id}}" role="region" aria-roledescription="carousel" aria-label="{{s.accessibility_label|escape}}" style="
+endif%}{%if app.metafields.billing.pro_access%}
+{% render 'carousel-collection-status', block: block, collection: c, source: source %}
+{%if c!=blank and c.products_count>0%}<div id="{{id}}" class="slider-09-root{%if s.text_color!=blank%} has-slider-text-color{%endif%}{%if s.text_font_size!=blank%} has-slider-text-size{%endif%}{%if s.button_color!=blank%} has-slider-button-color{%endif%}{%if s.button_text_color!=blank%} has-slider-button-text-color{%endif%}{%if s.button_font_size!=blank%} has-slider-button-size{%endif%}" data-carousel-root data-carousel-layout="slider-09" data-carousel-block-id="{{block.id}}" role="region" aria-roledescription="carousel" aria-label="{{s.accessibility_label|escape}}" style="
 --s09-height:{{s.section_height|escape}};{%render 'carousel-style-vars',s:s%}
 " {{block.shopify_attributes}}><div class="carousel"><div class="list">{%for p in c.products limit:n%}{%assign v=p.selected_or_first_available_variant%}{%assign mod=forloop.index0|modulo:3%}{%case mod%}{%when 0%}{%assign bg=s.color_1%}{%when 1%}{%assign bg=s.color_2%}{%else%}{%assign bg=s.color_3%}{%endcase%}<div class="item{%if forloop.first%} active{%endif%}"
 data-title="{{p.title|escape}}"
@@ -36,4 +38,4 @@ style="--img-src:{%if p.featured_image%}url('{{p.featured_image|image_url:width:
 <button class="arrows-prev" type="button" aria-label="{{'carousel.controls.previous'|t}}">&#8249;</button>
 <button class="arrows-next" type="button" aria-label="{{'carousel.controls.next'|t}}">&#8250;</button>
 </div><ul class="dots">{%for p in c.products limit:n%}<li{%if forloop.first%} class="active"{%endif%}><button type="button" aria-label="{{p.title|escape}}"></button></li>{%endfor%}
-</ul></div></div>{%elsif request.design_mode%}<div class="slider-liquid-empty" role="status" {{block.shopify_attributes}}>{{'carousel.empty.collection'|t}}</div>{%endif%}{%endif%}{%schema%}{"name":"t:av","target":"section","available_if":"{{app.metafields.billing.pro_access}}","stylesheet":"slider-09.css","javascript":"slider-09.js","disabled_on":{"groups":["header","footer"]},"settings":[{"type":"text","id":"accessibility_label","label":"t:w","default":"Featured products"},{"type":"select","id":"collection_source","label":"t:y","options":[{"value":"all","label":"t:z"},{"value":"selected","label":"t:aa"}],"default":"all"},{"type":"collection","id":"selected_collection","label":"t:ab"},{"type":"select","id":"products_display_mode","label":"t:ac","options":[{"value":"limited","label":"t:ad"},{"value":"all","label":"t:ae"}],"default":"limited"},{"type":"range","id":"products_limit","label":"t:af","min":2,"max":8,"step":1,"default":3},{"type":"text","id":"section_height","label":"t:s","default":"720px"},{"type":"header","content":"t:ai"},{"type":"color","id":"text_color","label":"t:aj"},{"type":"text","id":"text_font_size","label":"t:ak","info":"t:al"},{"type":"color","id":"button_color","label":"t:am"},{"type":"color","id":"button_text_color","label":"t:an"},{"type":"text","id":"button_font_size","label":"t:ao","info":"t:ap"},{"type":"color","id":"color_1","label":"Color 1","default":"#428372"},{"type":"color","id":"color_2","label":"Color 2","default":"#EEAA19"},{"type":"color","id":"color_3","label":"Color 3","default":"#e86c3f"}]}{%endschema%}
+</ul></div></div>{%endif%}{%endif%}{%schema%}{"name":"t:av","target":"section","available_if":"{{app.metafields.billing.pro_access}}","stylesheet":"slider-09.css","javascript":"slider-09.js","disabled_on":{"groups":["header","footer"]},"settings":[{"type":"text","id":"accessibility_label","label":"t:w","default":"Featured products"},{"type":"select","id":"collection_source","label":"t:y","options":[{"value":"automatic","label":"t:automatic_collection"},{"value":"all","label":"t:z"},{"value":"selected","label":"t:aa"}],"default":"automatic"},{"type":"collection","id":"selected_collection","label":"t:ab"},{"type":"select","id":"products_display_mode","label":"t:ac","options":[{"value":"limited","label":"t:ad"},{"value":"all","label":"t:ae"}],"default":"limited"},{"type":"range","id":"products_limit","label":"t:af","min":2,"max":8,"step":1,"default":3},{"type":"text","id":"section_height","label":"t:s","default":"720px"},{"type":"header","content":"t:ai"},{"type":"color","id":"text_color","label":"t:aj"},{"type":"text","id":"text_font_size","label":"t:ak","info":"t:al"},{"type":"color","id":"button_color","label":"t:am"},{"type":"color","id":"button_text_color","label":"t:an"},{"type":"text","id":"button_font_size","label":"t:ao","info":"t:ap"},{"type":"color","id":"color_1","label":"Color 1","default":"#428372"},{"type":"color","id":"color_2","label":"Color 2","default":"#EEAA19"},{"type":"color","id":"color_3","label":"Color 3","default":"#e86c3f"}]}{%endschema%}
