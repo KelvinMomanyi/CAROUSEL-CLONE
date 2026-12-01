@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Forrige",
+    "next": "Neste",
+    "view_product": "Vis {{ product }}",
+    "sale": "På salg",
+    "shop_product": "Handle {{ product }}",
+    "testimonial": "Attest {{ number }}",
+    "image_comparison": "Dra for å sammenligne bilder",
+    "hover_accordion": "Utvidbart mediegalleri",
+    "expand_panel": "Utvid {{ label }}",
+    "before": "Før",
+    "after": "Etter",
+    "story_drag_hint": "Rull eller dra for å bla gjennom produkter"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Produktlysbildefremvisning",
+      "status": "Produkt __CURRENT__ av __TOTAL__",
+      "added": "Lagt i handlekurven",
+      "add_to_cart": "Legg i handlekurven",
+      "adding": "Legger til ...",
+      "add_error": "Kan ikke legge til dette elementet.",
+      "focus_product": "Velg {{ product }}",
+      "product_images": "Bilder av {{ product }}",
+      "show_image": "Vis bilde {{ number }} for {{ product }}",
+      "sold_out": "Utsolgt",
+      "unavailable": "Ikke tilgjengelig",
+      "previous": "Forrige produkt",
+      "next": "Neste produkt"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Dette karuselloppsettet krever Pro-planen.",
+      "upgrade_help": "Oppgrader appplanen for å forhåndsvise og publisere denne layouten."
+    },
+    "empty": {
+      "collection": "Velg en kolleksjon med produkter synlige på Nettbutikken eller bytt til Automatisk.",
+      "selected_collection": "Denne samlingen har ingen produkter synlige på nettbutikken. Legg til produkter eller velg en annen kolleksjon.",
+      "catalog": "Legg til et produkt som er synlig på nettbutikken for å vise denne karusellen."
+    },
+    "source": {
+      "automatic_collection": "Bruker {{ collection }} automatisk.",
+      "automatic_catalog": "Alle produkter brukes automatisk."
+    },
+    "actions": {
+      "add_to_cart": "Legg i handlekurven",
+      "choose_options": "Velg alternativer",
+      "sold_out": "Utsolgt",
+      "view_product": "Vis produkt"
+    },
+    "controls": {
+      "previous": "Forrige produkt",
+      "next": "Neste produkt",
+      "close": "Lukk produktdetaljer",
+      "group": "Karusellkontroller"
+    },
+    "product": {
+      "featured": "Utvalgte produkter",
+      "details": "Detaljer",
+      "price": "Pris",
+      "vendor": "Selger",
+      "type": "Type",
+      "default_type": "Produkt",
+      "status": "Status",
+      "in_stock": "På lager",
+      "link": "Lenke"
+    }
+  }
+}

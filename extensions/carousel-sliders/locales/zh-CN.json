@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "上一项",
+    "next": "下一项",
+    "view_product": "查看 {{ product }}",
+    "sale": "促销",
+    "shop_product": "选购 {{ product }}",
+    "testimonial": "客户评价 {{ number }}",
+    "image_comparison": "拖动以比较图片",
+    "hover_accordion": "可展开的媒体图库",
+    "expand_panel": "展开 {{ label }}",
+    "before": "之前",
+    "after": "之后",
+    "story_drag_hint": "滚动或拖动以浏览商品"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "商品幻灯片",
+      "status": "商品 __CURRENT__，共 __TOTAL__ 件",
+      "added": "已加入购物车",
+      "add_to_cart": "加入购物车",
+      "adding": "正在添加…",
+      "add_error": "无法添加此商品。",
+      "focus_product": "选择 {{ product }}",
+      "product_images": "{{ product }} 的图片",
+      "show_image": "显示 {{ product }} 的第 {{ number }} 张图片",
+      "sold_out": "已售罄",
+      "unavailable": "暂不可用",
+      "previous": "上一件商品",
+      "next": "下一件商品"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "此轮播布局需要 Pro 套餐。",
+      "upgrade_help": "升级应用套餐以预览和发布此布局。"
+    },
+    "empty": {
+      "collection": "选择包含线上商店可见商品的商品系列，或切换为自动。",
+      "selected_collection": "此商品系列中没有线上商店可见的商品。请添加商品或选择其他商品系列。",
+      "catalog": "添加一件在网店上可见的商品以显示此轮播。"
+    },
+    "source": {
+      "automatic_collection": "自动使用 {{ collection }} 商品系列。",
+      "automatic_catalog": "自动使用所有商品。"
+    },
+    "actions": {
+      "add_to_cart": "加入购物车",
+      "choose_options": "选择商品选项",
+      "sold_out": "已售罄",
+      "view_product": "查看商品"
+    },
+    "controls": {
+      "previous": "上一件商品",
+      "next": "下一件商品",
+      "close": "关闭商品详情",
+      "group": "轮播控件"
+    },
+    "product": {
+      "featured": "精选商品",
+      "details": "详情",
+      "price": "价格",
+      "vendor": "供应商",
+      "type": "类型",
+      "default_type": "商品",
+      "status": "状态",
+      "in_stock": "有库存",
+      "link": "链接"
+    }
+  }
+}

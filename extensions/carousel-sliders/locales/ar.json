@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "السابق",
+    "next": "التالي",
+    "view_product": "عرض {{ product }}",
+    "sale": "تخفيض",
+    "shop_product": "تسوق {{ product }}",
+    "testimonial": "رأي العميل {{ number }}",
+    "image_comparison": "اسحب لمقارنة الصور",
+    "hover_accordion": "معرض وسائط قابل للتوسيع",
+    "expand_panel": "توسيع {{ label }}",
+    "before": "قبل",
+    "after": "بعد",
+    "story_drag_hint": "مرر أو اسحب لتصفح المنتجات"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "عرض شرائح المنتجات",
+      "status": "المنتج __CURRENT__ من __TOTAL__",
+      "added": "أُضيف إلى عربة التسوق",
+      "add_to_cart": "أضف إلى عربة التسوق",
+      "adding": "جارٍ الإضافة…",
+      "add_error": "تعذرت إضافة هذا المنتج.",
+      "focus_product": "اختيار {{ product }}",
+      "product_images": "صور {{ product }}",
+      "show_image": "عرض الصورة {{ number }} للمنتج {{ product }}",
+      "sold_out": "نفد المخزون",
+      "unavailable": "غير متاح",
+      "previous": "المنتج السابق",
+      "next": "المنتج التالي"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "يتطلب هذا العرض الدوار خطة Pro.",
+      "upgrade_help": "قم بترقية خطة التطبيق لمعاينة هذا التخطيط ونشره."
+    },
+    "empty": {
+      "collection": "اختر مجموعةً تضم منتجات ظاهرة في المتجر الإلكتروني، أو بدّل إلى الوضع التلقائي.",
+      "selected_collection": "لا توجد في هذه المجموعة منتجات ظاهرة في المتجر الإلكتروني. أضف منتجات أو اختر مجموعة أخرى.",
+      "catalog": "أضف منتجًا ظاهرًا في المتجر الإلكتروني لعرض هذه الشرائح."
+    },
+    "source": {
+      "automatic_collection": "تُستخدم مجموعة {{ collection }} تلقائيًا.",
+      "automatic_catalog": "تُستخدم جميع المنتجات تلقائيًا."
+    },
+    "actions": {
+      "add_to_cart": "أضف إلى عربة التسوق",
+      "choose_options": "اختر الخيارات",
+      "sold_out": "نفد المخزون",
+      "view_product": "عرض المنتج"
+    },
+    "controls": {
+      "previous": "المنتج السابق",
+      "next": "المنتج التالي",
+      "close": "إغلاق تفاصيل المنتج",
+      "group": "عناصر التحكم في العرض الدوار"
+    },
+    "product": {
+      "featured": "المنتجات المميزة",
+      "details": "التفاصيل",
+      "price": "السعر",
+      "vendor": "المورّد",
+      "type": "النوع",
+      "default_type": "منتج",
+      "status": "الحالة",
+      "in_stock": "متوفر في المخزون",
+      "link": "الرابط"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "আগের",
+    "next": "পরবর্তী",
+    "view_product": "{{ product }} দেখুন",
+    "sale": "বিক্রয়",
+    "shop_product": "{{ product }} কিনুন",
+    "testimonial": "গ্রাহকের পর্যালোচনা {{ number }}",
+    "image_comparison": "ছবি তুলনা করতে টেনে আনুন",
+    "hover_accordion": "সম্প্রসারণযোগ্য মিডিয়া গ্যালারি",
+    "expand_panel": "{{ label }} প্রসারিত করুন",
+    "before": "আগে",
+    "after": "পরে",
+    "story_drag_hint": "পণ্য ব্রাউজ করতে স্ক্রোল বা টেনে আনুন"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "পণ্য স্লাইডশো",
+      "status": "মোট __TOTAL__টির মধ্যে পণ্য __CURRENT__",
+      "added": "কার্টে যোগ করা হয়েছে",
+      "add_to_cart": "কার্টে যোগ করুন",
+      "adding": "যোগ করা হচ্ছে...",
+      "add_error": "এই আইটেম যোগ করতে অক্ষম.",
+      "focus_product": "{{ product }} বেছে নিন",
+      "product_images": "{{ product }}-এর ছবি",
+      "show_image": "{{ product }}-এর {{ number }} নম্বর ছবি দেখান",
+      "sold_out": "স্টক শেষ",
+      "unavailable": "অনুপলব্ধ",
+      "previous": "আগের পণ্য",
+      "next": "পরবর্তী পণ্য"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "এই ক্যারোজেল লেআউটের জন্য প্রো প্ল্যান প্রয়োজন।",
+      "upgrade_help": "এই লেআউটটির পূর্বরূপ দেখতে এবং প্রকাশ করতে অ্যাপ প্ল্যান আপগ্রেড করুন।"
+    },
+    "empty": {
+      "collection": "অনলাইন স্টোরে দৃশ্যমান পণ্য সহ একটি সংগ্রহ চয়ন করুন বা স্বয়ংক্রিয়-এ স্যুইচ করুন।",
+      "selected_collection": "এই সংগ্রহের কোনো পণ্য অনলাইন স্টোরে দৃশ্যমান নেই। পণ্য যোগ করুন বা অন্য সংগ্রহ চয়ন করুন.",
+      "catalog": "এই ক্যারোজেলটি প্রদর্শন করতে অনলাইন স্টোরে দৃশ্যমান একটি পণ্য যোগ করুন।"
+    },
+    "source": {
+      "automatic_collection": "স্বয়ংক্রিয়ভাবে {{ collection }} কালেকশন ব্যবহার করা হচ্ছে।",
+      "automatic_catalog": "সমস্ত পণ্য স্বয়ংক্রিয়ভাবে ব্যবহৃত হয়।"
+    },
+    "actions": {
+      "add_to_cart": "কার্টে যোগ করুন",
+      "choose_options": "বিকল্প বেছে নিন",
+      "sold_out": "স্টক শেষ",
+      "view_product": "পণ্য দেখুন"
+    },
+    "controls": {
+      "previous": "আগের পণ্য",
+      "next": "পরবর্তী পণ্য",
+      "close": "পণ্যের বিবরণ বন্ধ করুন",
+      "group": "ক্যারোজেল নিয়ন্ত্রণ"
+    },
+    "product": {
+      "featured": "বিশেষভাবে নির্বাচিত পণ্য",
+      "details": "বিস্তারিত",
+      "price": "মূল্য",
+      "vendor": "বিক্রেতা",
+      "type": "প্রকার",
+      "default_type": "পণ্য",
+      "status": "অবস্থা",
+      "in_stock": "স্টক",
+      "link": "লিঙ্ক"
+    }
+  }
+}

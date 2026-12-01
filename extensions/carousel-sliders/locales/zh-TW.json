@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "上一項",
+    "next": "下一項",
+    "view_product": "查看 {{ product }}",
+    "sale": "促銷",
+    "shop_product": "選購 {{ product }}",
+    "testimonial": "客戶評價 {{ number }}",
+    "image_comparison": "拖動以比較圖片",
+    "hover_accordion": "可展開的媒體圖庫",
+    "expand_panel": "展開 {{ label }}",
+    "before": "之前",
+    "after": "之后",
+    "story_drag_hint": "滾動或拖動以瀏覽商品"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "商品幻燈片",
+      "status": "商品 __CURRENT__，共 __TOTAL__ 件",
+      "added": "已加入購物車",
+      "add_to_cart": "加入購物車",
+      "adding": "正在添加…",
+      "add_error": "無法添加此商品。",
+      "focus_product": "選擇 {{ product }}",
+      "product_images": "{{ product }} 的圖片",
+      "show_image": "顯示 {{ product }} 的第 {{ number }} 張圖片",
+      "sold_out": "已售罄",
+      "unavailable": "暫無法使用",
+      "previous": "上一件商品",
+      "next": "下一件商品"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "此輪播布局需要 Pro 套餐。",
+      "upgrade_help": "升級應用套餐以預覽和發布此布局。"
+    },
+    "empty": {
+      "collection": "選擇包含網路商店可見商品的商品系列，或切換為自動。",
+      "selected_collection": "此商品系列中沒有網路商店可見的商品。請添加商品或選擇其他商品系列。",
+      "catalog": "添加一件在網路商店上可見的商品以顯示此輪播。"
+    },
+    "source": {
+      "automatic_collection": "自動使用 {{ collection }} 商品系列。",
+      "automatic_catalog": "自動使用所有商品。"
+    },
+    "actions": {
+      "add_to_cart": "加入購物車",
+      "choose_options": "選擇商品選項",
+      "sold_out": "已售罄",
+      "view_product": "查看商品"
+    },
+    "controls": {
+      "previous": "上一件商品",
+      "next": "下一件商品",
+      "close": "關閉商品詳情",
+      "group": "輪播控件"
+    },
+    "product": {
+      "featured": "精選商品",
+      "details": "詳情",
+      "price": "價格",
+      "vendor": "供應商",
+      "type": "類型",
+      "default_type": "商品",
+      "status": "狀態",
+      "in_stock": "有庫存",
+      "link": "鏈接"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "پچھلا",
+    "next": "اگلا",
+    "view_product": "{{ product }} دیکھیں",
+    "sale": "فروخت پر",
+    "shop_product": "{{ product }} خریدیں",
+    "testimonial": "کسٹمر کی رائے {{ number }}",
+    "image_comparison": "تصاویر کا موازنہ کرنے کے لیے گھسیٹیں۔",
+    "hover_accordion": "قابل توسیع میڈیا گیلری",
+    "expand_panel": "{{ label }} کھولیں",
+    "before": "پہلے",
+    "after": "بعد",
+    "story_drag_hint": "مصنوعات کو براؤز کرنے کے لیے سکرول یا گھسیٹیں۔"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "پروڈکٹ سلائیڈ شو",
+      "status": "__TOTAL__ میں سے مصنوعہ __CURRENT__",
+      "added": "کارٹ میں شامل کیا گیا۔",
+      "add_to_cart": "کارٹ میں شامل کریں",
+      "adding": "شامل کرنا...",
+      "add_error": "اس چیز کو شامل کرنے سے قاصر ہے۔",
+      "focus_product": "{{ product }} منتخب کریں",
+      "product_images": "{{ product }} کی تصاویر",
+      "show_image": "{{ product }} کی تصویر {{ number }} دکھائیں",
+      "sold_out": "اسٹاک ختم",
+      "unavailable": "دستیاب نہیں۔",
+      "previous": "پچھلی مصنوعہ",
+      "next": "اگلی مصنوعہ"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "اس carousel لے آؤٹ کو Pro پلان کی ضرورت ہے۔",
+      "upgrade_help": "اس لے آؤٹ کا پیش نظارہ اور شائع کرنے کے لیے ایپ پلان کو اپ گریڈ کریں۔"
+    },
+    "empty": {
+      "collection": "آن لائن سٹور پر نظر آنے والی مصنوعات کے ساتھ مجموعہ کا انتخاب کریں یا خودکار پر سوئچ کریں۔",
+      "selected_collection": "اس مجموعہ میں آن لائن سٹور پر نظر آنے والی کوئی مصنوعات نہیں ہیں۔ مصنوعات شامل کریں یا دوسرا مجموعہ منتخب کریں۔",
+      "catalog": "اس carousel کو دکھانے کے لیے ایک پروڈکٹ شامل کریں جو آن لائن سٹور پر نظر آتا ہے۔"
+    },
+    "source": {
+      "automatic_collection": "{{ collection }} مجموعہ خودکار طور پر استعمال ہو رہا ہے.",
+      "automatic_catalog": "تمام مصنوعات خود بخود استعمال ہوتی ہیں۔"
+    },
+    "actions": {
+      "add_to_cart": "کارٹ میں شامل کریں",
+      "choose_options": "اختیارات منتخب کریں",
+      "sold_out": "اسٹاک ختم",
+      "view_product": "مصنوعہ دیکھیں"
+    },
+    "controls": {
+      "previous": "پچھلی مصنوعہ",
+      "next": "اگلی مصنوعہ",
+      "close": "مصنوعات کی تفصیلات بند کریں۔",
+      "group": "Carousel کنٹرولز"
+    },
+    "product": {
+      "featured": "نمایاں مصنوعات",
+      "details": "تفصیلات",
+      "price": "قیمت",
+      "vendor": "فروش",
+      "type": "قسم",
+      "default_type": "پروڈکٹ",
+      "status": "حیثیت",
+      "in_stock": "اسٹاک میں",
+      "link": "لنک"
+    }
+  }
+}

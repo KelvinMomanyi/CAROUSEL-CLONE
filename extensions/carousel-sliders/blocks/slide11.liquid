@@ -14,14 +14,9 @@ endif%}{%if app.metafields.billing.pro_access%}
 {% render 'carousel-collection-status', block: block, collection: c, source: source %}
 {%if c!=blank and c.products_count>0%}<div
 id="{{id}}"
-class="slider-13-root{%if s.text_color!=blank%} has-slider-text-color{%endif%}{%if s.text_font_size!=blank%} has-slider-text-size{%endif%}{%if s.button_color!=blank%} has-slider-button-color{%endif%}{%if s.button_text_color!=blank%} has-slider-button-text-color{%endif%}{%if s.button_font_size!=blank%} has-slider-button-size{%endif%}"
+class="slider-13-root{% render 'carousel-typography-classes', s: s %}"
 data-autoplay-speed="{{s.autoplay_speed|default:3}}"
-data-carousel-root
-data-carousel-layout="slider-13"
-data-carousel-block-id="{{block.id}}"
-role="region"
-aria-roledescription="carousel"
-aria-label="{{s.accessibility_label|escape}}"
+{% render 'carousel-layout-attributes', block: block, layout: 'slider-13' %}
 style="
 --slider-13-height:{{s.section_height|default:'560px'|escape}};{%render 'carousel-style-vars',s:s%}
 "
@@ -61,4 +56,4 @@ assign v=p.selected_or_first_available_variant%}<article class="item">
 min-height: {{s.section_height}};
 }
 </style>
-{%endif%}{%endif%}{%schema%}{"name":"t:aq","target":"section","available_if":"{{app.metafields.billing.pro_access}}","stylesheet":"slider-13.css","javascript":"slider-13.js","disabled_on":{"groups":["header","footer"]},"settings":[{"type":"text","id":"accessibility_label","label":"t:w","default":"Featured products"},{"type":"select","id":"collection_source","label":"t:y","options":[{"value":"automatic","label":"t:automatic_collection"},{"value":"all","label":"t:z"},{"value":"selected","label":"t:aa"}],"default":"automatic"},{"type":"collection","id":"selected_collection","label":"t:ab"},{"type":"select","id":"products_display_mode","label":"t:ac","options":[{"value":"limited","label":"t:ad"},{"value":"all","label":"t:ae"}],"default":"limited"},{"type":"range","id":"products_limit","label":"t:af","min":3,"max":10,"step":1,"default":8},{"type":"text","id":"section_height","label":"t:s","default":"560px"},{"type":"range","id":"autoplay_speed","label":"t:as","min":2,"max":10,"step":1,"default":4},{"type":"header","content":"t:ai"},{"type":"color","id":"text_color","label":"t:aj"},{"type":"text","id":"text_font_size","label":"t:ak","info":"t:al"},{"type":"color","id":"button_color","label":"t:am"},{"type":"color","id":"button_text_color","label":"t:an"},{"type":"text","id":"button_font_size","label":"t:ao","info":"t:ap"}]}{%endschema%}
+{%endif%}{%endif%}{%schema%}{"name":"t:aq","target":"section","available_if":"{{app.metafields.billing.pro_access}}","stylesheet":"slider-13.css","javascript":"slider-13.js","disabled_on":{"groups":["header","footer"]},"settings":[{"type":"text","id":"accessibility_label","label":"t:w"},{"type":"select","id":"collection_source","label":"t:y","options":[{"value":"automatic","label":"t:automatic_collection"},{"value":"all","label":"t:z"},{"value":"selected","label":"t:aa"}],"default":"automatic"},{"type":"collection","id":"selected_collection","label":"t:ab"},{"type":"select","id":"products_display_mode","label":"t:ac","options":[{"value":"limited","label":"t:ad"},{"value":"all","label":"t:ae"}],"default":"limited"},{"type":"range","id":"products_limit","label":"t:af","min":3,"max":10,"step":1,"default":8},{"type":"text","id":"section_height","label":"t:s","default":"560px"},{"type":"range","id":"autoplay_speed","label":"t:as","min":2,"max":10,"step":1,"default":4},{"type":"header","content":"t:ai"},{"type":"color","id":"text_color","label":"t:aj"},{"type":"text","id":"text_font_size","label":"t:ak","info":"t:al"},{"type":"color","id":"button_color","label":"t:am"},{"type":"color","id":"button_text_color","label":"t:an"},{"type":"text","id":"button_font_size","label":"t:ao","info":"t:ap"}]}{%endschema%}

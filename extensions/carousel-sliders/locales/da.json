@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Tidligere",
+    "next": "Næste",
+    "view_product": "Se {{ product }}",
+    "sale": "Til salg",
+    "shop_product": "Butik {{ product }}",
+    "testimonial": "Vidnesbyrd {{ number }}",
+    "image_comparison": "Træk for at sammenligne billeder",
+    "hover_accordion": "Udvidbart mediegalleri",
+    "expand_panel": "Udvid {{ label }}",
+    "before": "Før",
+    "after": "Efter",
+    "story_drag_hint": "Rul eller træk for at gennemse produkter"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Produkt slideshow",
+      "status": "Produkt __CURRENT__ af __TOTAL__",
+      "added": "Tilføjet til kurv",
+      "add_to_cart": "Læg i kurv",
+      "adding": "Tilføjer...",
+      "add_error": "Kunne ikke tilføje dette element.",
+      "focus_product": "Vælg {{ product }}",
+      "product_images": "Billeder af {{ product }}",
+      "show_image": "Vis billede {{ number }} for {{ product }}",
+      "sold_out": "Udsolgt",
+      "unavailable": "Ikke tilgængelig",
+      "previous": "Forrige produkt",
+      "next": "Næste produkt"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Dette karrusellayout kræver Pro-planen.",
+      "upgrade_help": "Opgrader app-planen for at få vist og udgive dette layout."
+    },
+    "empty": {
+      "collection": "Vælg en kollektion med produkter, der er synlige på netbutikken, eller skift til Automatisk.",
+      "selected_collection": "Denne kollektion har ingen synlige produkter i onlinebutikken. Tilføj produkter, eller vælg en anden kollektion.",
+      "catalog": "Tilføj et produkt, der er synligt i onlinebutikken for at vise denne karrusel."
+    },
+    "source": {
+      "automatic_collection": "Bruger {{ collection }} automatisk.",
+      "automatic_catalog": "Alle produkter bruges automatisk."
+    },
+    "actions": {
+      "add_to_cart": "Læg i kurv",
+      "choose_options": "Vælg muligheder",
+      "sold_out": "Udsolgt",
+      "view_product": "Vis produkt"
+    },
+    "controls": {
+      "previous": "Forrige produkt",
+      "next": "Næste produkt",
+      "close": "Luk produktdetaljer",
+      "group": "Karruselstyringer"
+    },
+    "product": {
+      "featured": "Fremhævede produkter",
+      "details": "Detaljer",
+      "price": "Pris",
+      "vendor": "Sælger",
+      "type": "Type",
+      "default_type": "Produkt",
+      "status": "Status",
+      "in_stock": "På lager",
+      "link": "Link"
+    }
+  }
+}

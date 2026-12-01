@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Předchozí",
+    "next": "Další",
+    "view_product": "Zobrazit {{ product }}",
+    "sale": "Na prodej",
+    "shop_product": "Obchod {{ product }}",
+    "testimonial": "Posudek {{ number }}",
+    "image_comparison": "Přetažením porovnáte snímky",
+    "hover_accordion": "Rozšiřitelná galerie médií",
+    "expand_panel": "Rozbalte {{ label }}",
+    "before": "Před",
+    "after": "Po",
+    "story_drag_hint": "Posouváním nebo tažením procházejte produkty"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Prezentace produktu",
+      "status": "Produkt __CURRENT__ z __TOTAL__",
+      "added": "Přidáno do košíku",
+      "add_to_cart": "Přidat do košíku",
+      "adding": "Přidávání...",
+      "add_error": "Tuto položku nelze přidat.",
+      "focus_product": "Vyberte {{ product }}",
+      "product_images": "Obrazy {{ product }}",
+      "show_image": "Zobrazit obrázek {{ number }} pro {{ product }}",
+      "sold_out": "Vyprodáno",
+      "unavailable": "Nedostupné",
+      "previous": "Předchozí produkt",
+      "next": "Další produkt"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Toto uspořádání karuselu vyžaduje plán Pro.",
+      "upgrade_help": "Upgradujte plán aplikace a zobrazte náhled a publikujte toto rozvržení."
+    },
+    "empty": {
+      "collection": "Vyberte kolekci s produkty viditelnými v Online Store nebo přepněte na Automaticky.",
+      "selected_collection": "Tato kolekce nemá žádné produkty viditelné v online obchodě. Přidejte produkty nebo vyberte jinou kolekci.",
+      "catalog": "Chcete-li zobrazit tento karusel, přidejte produkt, který je viditelný v online obchodě."
+    },
+    "source": {
+      "automatic_collection": "Kolekce {{ collection }} se používá automaticky.",
+      "automatic_catalog": "Všechny produkty se používají automaticky."
+    },
+    "actions": {
+      "add_to_cart": "Přidat do košíku",
+      "choose_options": "Vybrat možnosti",
+      "sold_out": "Vyprodáno",
+      "view_product": "Zobrazit produkt"
+    },
+    "controls": {
+      "previous": "Předchozí produkt",
+      "next": "Další produkt",
+      "close": "Zavřete podrobnosti o produktu",
+      "group": "Ovládání kolotoče"
+    },
+    "product": {
+      "featured": "Doporučené produkty",
+      "details": "Podrobnosti",
+      "price": "Cena",
+      "vendor": "Prodejce",
+      "type": "Typ",
+      "default_type": "Produkt",
+      "status": "Stav",
+      "in_stock": "Skladem",
+      "link": "Odkaz"
+    }
+  }
+}

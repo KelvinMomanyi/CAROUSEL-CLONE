@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "E mëparshme",
+    "next": "Më pas",
+    "view_product": "Shiko {{ product }}",
+    "sale": "Në shitje",
+    "shop_product": "Dyqan {{ product }}",
+    "testimonial": "Dëshmi {{ number }}",
+    "image_comparison": "Zvarriteni për të krahasuar imazhet",
+    "hover_accordion": "Galeria mediatike e zgjerueshme",
+    "expand_panel": "Zgjero {{ label }}",
+    "before": "Përpara",
+    "after": "Pas",
+    "story_drag_hint": "Lëvizni ose tërhiqeni për të shfletuar produktet"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Slideshow i produktit",
+      "status": "Produkti __CURRENT__ nga __TOTAL__",
+      "added": "Shtuar në shportë",
+      "add_to_cart": "Shto në shportë",
+      "adding": "Duke shtuar...",
+      "add_error": "Nuk mund të shtohet ky artikull.",
+      "focus_product": "Zgjidhni {{ product }}",
+      "product_images": "Imazhet e {{ product }}",
+      "show_image": "Trego imazhin {{ number }} për {{ product }}",
+      "sold_out": "Shitur",
+      "unavailable": "E padisponueshme",
+      "previous": "Produkti i mëparshëm",
+      "next": "Produkti pasues"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Ky plan urbanistik kërkon planin Pro.",
+      "upgrade_help": "Përmirësoni planin e aplikacionit për të parë dhe publikuar këtë paraqitje."
+    },
+    "empty": {
+      "collection": "Zgjidhni një koleksion me produkte të dukshme në Dyqanin Online ose kaloni në Automatik.",
+      "selected_collection": "Ky koleksion nuk ka produkte të dukshme në Dyqanin Online. Shtoni produkte ose zgjidhni një koleksion tjetër.",
+      "catalog": "Shto një produkt që është i dukshëm në Dyqanin Online për të shfaqur këtë karusel."
+    },
+    "source": {
+      "automatic_collection": "Përdorimi automatik i {{ collection }}.",
+      "automatic_catalog": "Të gjitha produktet përdoren automatikisht."
+    },
+    "actions": {
+      "add_to_cart": "Shto në shportë",
+      "choose_options": "Zgjidh opsionet",
+      "sold_out": "Shitur",
+      "view_product": "Shiko produktin"
+    },
+    "controls": {
+      "previous": "Produkti i mëparshëm",
+      "next": "Produkti pasues",
+      "close": "Mbyll detajet e produktit",
+      "group": "Kontrollet e karuselit"
+    },
+    "product": {
+      "featured": "Produkte të përzgjedhura",
+      "details": "Detaje",
+      "price": "Çmimi",
+      "vendor": "Shitës",
+      "type": "Lloji",
+      "default_type": "Produkt",
+      "status": "Statusi",
+      "in_stock": "Në magazinë",
+      "link": "Lidhje"
+    }
+  }
+}

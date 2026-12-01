@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "قبلی",
+    "next": "بعد",
+    "view_product": "مشاهده {{ product }}",
+    "sale": "در فروش",
+    "shop_product": "خرید {{ product }}",
+    "testimonial": "نظر مشتری {{ number }}",
+    "image_comparison": "برای مقایسه تصاویر بکشید",
+    "hover_accordion": "گالری رسانه قابل گسترش",
+    "expand_panel": "باز کردن {{ label }}",
+    "before": "پیش از این",
+    "after": "پس از",
+    "story_drag_hint": "برای مرور محصولات پیمایش کنید یا بکشید"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "نمایش اسلاید محصول",
+      "status": "محصول __CURRENT__ از __TOTAL__",
+      "added": "به سبد خرید اضافه شد",
+      "add_to_cart": "افزودن به سبد خرید",
+      "adding": "افزودن...",
+      "add_error": "نمی توان این مورد را اضافه کرد.",
+      "focus_product": "انتخاب {{ product }}",
+      "product_images": "تصاویر {{ product }}",
+      "show_image": "نمایش تصویر {{ number }} محصول {{ product }}",
+      "sold_out": "تمام شد",
+      "unavailable": "در دسترس نیست",
+      "previous": "محصول قبلی",
+      "next": "محصول بعدی"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "این طرح چرخ فلک به طرح Pro نیاز دارد.",
+      "upgrade_help": "برای پیش نمایش و انتشار این طرح، برنامه برنامه را ارتقا دهید."
+    },
+    "empty": {
+      "collection": "مجموعه ای را با محصولات قابل مشاهده در فروشگاه آنلاین انتخاب کنید یا به خودکار بروید.",
+      "selected_collection": "این مجموعه هیچ محصولی در فروشگاه اینترنتی قابل مشاهده ندارد. محصولات را اضافه کنید یا مجموعه دیگری را انتخاب کنید.",
+      "catalog": "برای نمایش این چرخ فلک، محصولی را اضافه کنید که در فروشگاه اینترنتی قابل مشاهده است."
+    },
+    "source": {
+      "automatic_collection": "مجموعه {{ collection }} به‌طور خودکار استفاده می‌شود.",
+      "automatic_catalog": "تمام محصولات به صورت خودکار استفاده می شوند."
+    },
+    "actions": {
+      "add_to_cart": "افزودن به سبد خرید",
+      "choose_options": "انتخاب گزینه‌ها",
+      "sold_out": "تمام شد",
+      "view_product": "مشاهده محصول"
+    },
+    "controls": {
+      "previous": "محصول قبلی",
+      "next": "محصول بعدی",
+      "close": "جزئیات محصول را ببندید",
+      "group": "کنترل چرخ فلک"
+    },
+    "product": {
+      "featured": "محصولات ویژه",
+      "details": "تفصیل",
+      "price": "قیمت",
+      "vendor": "فروشنده",
+      "type": "نوع",
+      "default_type": "محصول",
+      "status": "وضع",
+      "in_stock": "موجود است",
+      "link": "پیوند"
+    }
+  }
+}

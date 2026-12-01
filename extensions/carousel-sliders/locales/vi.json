@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Trước đó",
+    "next": "Tiếp theo",
+    "view_product": "Xem {{ product }}",
+    "sale": "Đang giảm giá",
+    "shop_product": "Cửa hàng {{ product }}",
+    "testimonial": "Lời chứng thực {{ number }}",
+    "image_comparison": "Kéo để so sánh hình ảnh",
+    "hover_accordion": "Thư viện phương tiện có thể mở rộng",
+    "expand_panel": "Mở rộng {{ label }}",
+    "before": "Trước đây",
+    "after": "Sau",
+    "story_drag_hint": "Cuộn hoặc kéo để duyệt sản phẩm"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Trình chiếu sản phẩm",
+      "status": "Sản phẩm __CURRENT__ trên __TOTAL__",
+      "added": "Đã thêm vào giỏ hàng",
+      "add_to_cart": "Thêm vào giỏ hàng",
+      "adding": "Thêm...",
+      "add_error": "Không thể thêm mục này.",
+      "focus_product": "Chọn {{ product }}",
+      "product_images": "Hình ảnh của {{ product }}",
+      "show_image": "Hiển thị hình ảnh {{ number }} cho {{ product }}",
+      "sold_out": "Hết hàng",
+      "unavailable": "Không có sẵn",
+      "previous": "Sản phẩm trước",
+      "next": "Sản phẩm tiếp theo"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Bố cục băng chuyền này yêu cầu gói Pro.",
+      "upgrade_help": "Nâng cấp gói ứng dụng để xem trước và xuất bản bố cục này."
+    },
+    "empty": {
+      "collection": "Chọn bộ sưu tập có sản phẩm hiển thị trên Cửa hàng trực tuyến hoặc chuyển sang Tự động.",
+      "selected_collection": "Bộ sưu tập này không có sản phẩm nào hiển thị trên Cửa hàng trực tuyến. Thêm sản phẩm hoặc chọn bộ sưu tập khác.",
+      "catalog": "Thêm một sản phẩm hiển thị trên Cửa hàng trực tuyến để hiển thị băng chuyền này."
+    },
+    "source": {
+      "automatic_collection": "Sử dụng {{ collection }} tự động.",
+      "automatic_catalog": "Tất cả các sản phẩm đều được sử dụng tự động."
+    },
+    "actions": {
+      "add_to_cart": "Thêm vào giỏ hàng",
+      "choose_options": "Chọn tùy chọn",
+      "sold_out": "Hết hàng",
+      "view_product": "Xem sản phẩm"
+    },
+    "controls": {
+      "previous": "Sản phẩm trước",
+      "next": "Sản phẩm tiếp theo",
+      "close": "Đóng chi tiết sản phẩm",
+      "group": "Điều khiển băng chuyền"
+    },
+    "product": {
+      "featured": "Sản phẩm nổi bật",
+      "details": "Chi tiết",
+      "price": "Giá cả",
+      "vendor": "người bán hàng",
+      "type": "Loại",
+      "default_type": "Sản phẩm",
+      "status": "trạng thái",
+      "in_stock": "Còn hàng",
+      "link": "liên kết"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "이전",
+    "next": "다음",
+    "view_product": "{{ product }} 보기",
+    "sale": "판매 중",
+    "shop_product": "{{ product }} 쇼핑하기",
+    "testimonial": "평가 {{ number }}",
+    "image_comparison": "드래그하여 이미지 비교",
+    "hover_accordion": "확장 가능한 미디어 갤러리",
+    "expand_panel": "{{ label }}를 확장하다",
+    "before": "이전",
+    "after": "이후",
+    "story_drag_hint": "스크롤하거나 드래그하여 상품을 찾아보세요."
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "상품 슬라이드쇼",
+      "status": "총 __TOTAL__개 중 __CURRENT__번째 상품",
+      "added": "장바구니에 추가됨",
+      "add_to_cart": "장바구니에 담기",
+      "adding": "추가...",
+      "add_error": "이 항목을 추가할 수 없습니다.",
+      "focus_product": "{{ product }} 선택",
+      "product_images": "{{ product }} 이미지",
+      "show_image": "{{ product }}의 {{ number }}번 이미지 표시",
+      "sold_out": "품절",
+      "unavailable": "사용할 수 없음",
+      "previous": "이전 상품",
+      "next": "다음 상품"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "이 캐러셀 레이아웃에는 Pro 계획이 필요합니다.",
+      "upgrade_help": "이 레이아웃을 미리 보고 게시하려면 앱 계획을 업그레이드하세요."
+    },
+    "empty": {
+      "collection": "온라인 스토어에 상품이 표시되는 컬렉션을 선택하거나 자동으로 전환하세요.",
+      "selected_collection": "이 컬렉션에는 온라인 스토어에 표시되는 상품이 없습니다. 상품을 추가하거나 다른 컬렉션을 선택하세요.",
+      "catalog": "이 캐러셀을 표시하려면 온라인 스토어에 표시되는 상품을 추가하세요."
+    },
+    "source": {
+      "automatic_collection": "{{ collection }} 컬렉션을 자동으로 사용합니다.",
+      "automatic_catalog": "모든 상품은 자동으로 사용됩니다."
+    },
+    "actions": {
+      "add_to_cart": "장바구니에 담기",
+      "choose_options": "옵션 선택",
+      "sold_out": "품절",
+      "view_product": "상품 보기"
+    },
+    "controls": {
+      "previous": "이전 상품",
+      "next": "다음 상품",
+      "close": "상품 상세정보 닫기",
+      "group": "캐러셀 컨트롤"
+    },
+    "product": {
+      "featured": "추천 상품",
+      "details": "세부 사항",
+      "price": "가격",
+      "vendor": "상인",
+      "type": "유형",
+      "default_type": "상품",
+      "status": "상태",
+      "in_stock": "재고 있음",
+      "link": "링크"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Eelmine",
+    "next": "Edasi",
+    "view_product": "Vaadake {{ product }}",
+    "sale": "Müügil",
+    "shop_product": "Kauplus {{ product }}",
+    "testimonial": "Iseloomustus {{ number }}",
+    "image_comparison": "Piltide võrdlemiseks lohistage",
+    "hover_accordion": "Laiendatav meediagalerii",
+    "expand_panel": "Laiendage {{ label }}",
+    "before": "Enne",
+    "after": "Pärast",
+    "story_drag_hint": "Toodete sirvimiseks kerige või lohistage"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Toote slaidiseanss",
+      "status": "Toode __CURRENT__ / __TOTAL__",
+      "added": "Lisatud ostukorvi",
+      "add_to_cart": "Lisa ostukorvi",
+      "adding": "Lisamine...",
+      "add_error": "Seda üksust ei saa lisada.",
+      "focus_product": "Valige {{ product }}",
+      "product_images": "{{ product }} pildid",
+      "show_image": "Näita pilti {{ number }} {{ product }} jaoks",
+      "sold_out": "Välja müüdud",
+      "unavailable": "Pole saadaval",
+      "previous": "Eelmine toode",
+      "next": "Järgmine toode"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "See karusselli paigutus nõuab Pro-plaani.",
+      "upgrade_help": "Selle paigutuse eelvaate kuvamiseks ja avaldamiseks uuendage rakenduse plaani."
+    },
+    "empty": {
+      "collection": "Vali veebipoes nähtavate toodetega kollektsioon või lülitu automaatsele.",
+      "selected_collection": "Sellel kollektsioonil pole veebipoes nähtavaid tooteid. Lisage tooteid või valige mõni muu kollektsioon.",
+      "catalog": "Selle karusselli kuvamiseks lisa veebipoes nähtav toode."
+    },
+    "source": {
+      "automatic_collection": "{{ collection }} automaatne kasutamine.",
+      "automatic_catalog": "Kõiki tooteid kasutatakse automaatselt."
+    },
+    "actions": {
+      "add_to_cart": "Lisa ostukorvi",
+      "choose_options": "Vali suvandid",
+      "sold_out": "Välja müüdud",
+      "view_product": "Vaata toodet"
+    },
+    "controls": {
+      "previous": "Eelmine toode",
+      "next": "Järgmine toode",
+      "close": "Sulgege toote üksikasjad",
+      "group": "Karusselli juhtnupud"
+    },
+    "product": {
+      "featured": "Esiletõstetud tooted",
+      "details": "Üksikasjad",
+      "price": "Hind",
+      "vendor": "Müüja",
+      "type": "Tüüp",
+      "default_type": "Toode",
+      "status": "Seisund",
+      "in_stock": "Laos",
+      "link": "Link"
+    }
+  }
+}

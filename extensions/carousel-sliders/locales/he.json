@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "הקודם",
+    "next": "הבא",
+    "view_product": "הצגת {{ product }}",
+    "sale": "במבצע",
+    "shop_product": "רכישת {{ product }}",
+    "testimonial": "עדות לקוח {{ number }}",
+    "image_comparison": "גרור כדי להשוות תמונות",
+    "hover_accordion": "גלריית מדיה הניתנת להרחבה",
+    "expand_panel": "הרחבת {{ label }}",
+    "before": "לפני",
+    "after": "לאחר",
+    "story_drag_hint": "גלול או גרור כדי לעיין במוצרים"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "מצגת מוצר",
+      "status": "מוצר __CURRENT__ מתוך __TOTAL__",
+      "added": "נוסף לעגלה",
+      "add_to_cart": "הוספה לעגלה",
+      "adding": "מוסיף...",
+      "add_error": "לא ניתן להוסיף פריט זה.",
+      "focus_product": "בחירת {{ product }}",
+      "product_images": "תמונות של {{ product }}",
+      "show_image": "הצגת תמונה {{ number }} של {{ product }}",
+      "sold_out": "אזל מהמלאי",
+      "unavailable": "לא זמין",
+      "previous": "המוצר הקודם",
+      "next": "המוצר הבא"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "פריסת קרוסלה זו דורשת את תוכנית ה-Pro.",
+      "upgrade_help": "שדרג את תוכנית האפליקציה כדי להציג תצוגה מקדימה ולפרסם פריסה זו."
+    },
+    "empty": {
+      "collection": "בחר אוסף עם מוצרים גלויים בחנות המקוונת או עבור לאוטומטי.",
+      "selected_collection": "לקולקציה זו אין מוצרים הנראים בחנות המקוונת. הוסף מוצרים או בחר אוסף אחר.",
+      "catalog": "הוסף מוצר גלוי בחנות המקוונת כדי להציג את הקרוסלה הזו."
+    },
+    "source": {
+      "automatic_collection": "האוסף {{ collection }} נבחר אוטומטית.",
+      "automatic_catalog": "כל המוצרים נמצאים בשימוש אוטומטי."
+    },
+    "actions": {
+      "add_to_cart": "הוספה לעגלה",
+      "choose_options": "בחירת אפשרויות",
+      "sold_out": "אזל מהמלאי",
+      "view_product": "הצגת מוצר"
+    },
+    "controls": {
+      "previous": "המוצר הקודם",
+      "next": "המוצר הבא",
+      "close": "סגור את פרטי המוצר",
+      "group": "בקרות קרוסלה"
+    },
+    "product": {
+      "featured": "מוצרים נבחרים",
+      "details": "פרטים",
+      "price": "מחיר",
+      "vendor": "מוכר",
+      "type": "סוג",
+      "default_type": "מוצר",
+      "status": "סטטוס",
+      "in_stock": "במלאי",
+      "link": "קישור"
+    }
+  }
+}

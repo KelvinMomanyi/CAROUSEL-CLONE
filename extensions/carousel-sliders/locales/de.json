@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Zurück",
+    "next": "Weiter",
+    "view_product": "{{ product }} ansehen",
+    "sale": "Angebot",
+    "shop_product": "{{ product }} kaufen",
+    "testimonial": "Kundenstimme {{ number }}",
+    "image_comparison": "Ziehe, um Bilder zu vergleichen",
+    "hover_accordion": "Ausklappbare Mediengalerie",
+    "expand_panel": "{{ label }} öffnen",
+    "before": "Vorher",
+    "after": "Nachher",
+    "story_drag_hint": "Scrolle oder ziehe, um die Produkte zu entdecken"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Produkt-Diashow",
+      "status": "Produkt __CURRENT__ von __TOTAL__",
+      "added": "Zum Warenkorb hinzugefügt",
+      "add_to_cart": "In den Warenkorb",
+      "adding": "Wird hinzugefügt …",
+      "add_error": "Dieses Produkt konnte nicht hinzugefügt werden.",
+      "focus_product": "{{ product }} auswählen",
+      "product_images": "Bilder von {{ product }}",
+      "show_image": "Bild {{ number }} von {{ product }} anzeigen",
+      "sold_out": "Ausverkauft",
+      "unavailable": "Nicht verfügbar",
+      "previous": "Vorheriges Produkt",
+      "next": "Nächstes Produkt"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Dieses Karussell-Layout erfordert den Pro-Tarif.",
+      "upgrade_help": "Wechsle zum höheren App-Tarif, um dieses Layout als Vorschau anzusehen und zu veröffentlichen."
+    },
+    "empty": {
+      "collection": "Wähle eine Kollektion mit im Onlineshop sichtbaren Produkten oder wechsle zu „Automatisch“.",
+      "selected_collection": "Diese Kollektion enthält keine im Onlineshop sichtbaren Produkte. Füge Produkte hinzu oder wähle eine andere Kollektion.",
+      "catalog": "Füge ein im Onlineshop sichtbares Produkt hinzu, um dieses Karussell anzuzeigen."
+    },
+    "source": {
+      "automatic_collection": "Die Kollektion {{ collection }} wird automatisch verwendet.",
+      "automatic_catalog": "Alle Produkte werden automatisch verwendet."
+    },
+    "actions": {
+      "add_to_cart": "In den Warenkorb",
+      "choose_options": "Optionen auswählen",
+      "sold_out": "Ausverkauft",
+      "view_product": "Produkt ansehen"
+    },
+    "controls": {
+      "previous": "Vorheriges Produkt",
+      "next": "Nächstes Produkt",
+      "close": "Produktdetails schließen",
+      "group": "Karussellsteuerung"
+    },
+    "product": {
+      "featured": "Vorgestellte Produkte",
+      "details": "Details",
+      "price": "Preis",
+      "vendor": "Anbieter",
+      "type": "Typ",
+      "default_type": "Produkt",
+      "status": "Status",
+      "in_stock": "Auf Lager",
+      "link": "Link"
+    }
+  }
+}

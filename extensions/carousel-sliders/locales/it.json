@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Precedente",
+    "next": "Prossimo",
+    "view_product": "Visualizza {{ product }}",
+    "sale": "Offerta",
+    "shop_product": "Acquista {{ product }}",
+    "testimonial": "Testimonianza {{ number }}",
+    "image_comparison": "Trascina per confrontare le immagini",
+    "hover_accordion": "Galleria multimediale espandibile",
+    "expand_panel": "Espandi {{ label }}",
+    "before": "Prima",
+    "after": "Dopo",
+    "story_drag_hint": "Scorri o trascina per sfogliare i prodotti"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Presentazione di prodotti",
+      "status": "Prodotto __CURRENT__ di __TOTAL__",
+      "added": "Aggiunto al carrello",
+      "add_to_cart": "Aggiungi al carrello",
+      "adding": "Aggiunta in corso…",
+      "add_error": "Impossibile aggiungere questo prodotto.",
+      "focus_product": "Seleziona {{ product }}",
+      "product_images": "Immagini di {{ product }}",
+      "show_image": "Mostra l'immagine {{ number }} per {{ product }}",
+      "sold_out": "Tutto esaurito",
+      "unavailable": "Non disponibile",
+      "previous": "Prodotto precedente",
+      "next": "Prodotto successivo"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Questo layout del carosello richiede il piano Pro.",
+      "upgrade_help": "Aggiorna il piano dell'app per visualizzare in anteprima e pubblicare questo layout."
+    },
+    "empty": {
+      "collection": "Scegli una collezione con prodotti visibili sul negozio online o passa all'automatico.",
+      "selected_collection": "Questa collezione non ha prodotti visibili sul negozio online. Aggiungi prodotti o scegli un'altra collezione.",
+      "catalog": "Aggiungi un prodotto visibile sul negozio online per visualizzare questo carosello."
+    },
+    "source": {
+      "automatic_collection": "Viene utilizzata automaticamente la raccolta {{ collection }}.",
+      "automatic_catalog": "Vengono utilizzati automaticamente tutti i prodotti."
+    },
+    "actions": {
+      "add_to_cart": "Aggiungi al carrello",
+      "choose_options": "Scegli le opzioni",
+      "sold_out": "Tutto esaurito",
+      "view_product": "Visualizza il prodotto"
+    },
+    "controls": {
+      "previous": "Prodotto precedente",
+      "next": "Prodotto successivo",
+      "close": "Chiudi i dettagli del prodotto",
+      "group": "Controlli del carosello"
+    },
+    "product": {
+      "featured": "Prodotti in primo piano",
+      "details": "Dettagli",
+      "price": "Prezzo",
+      "vendor": "Venditore",
+      "type": "Tipo",
+      "default_type": "Prodotto",
+      "status": "Stato",
+      "in_stock": "Disponibile",
+      "link": "Collegamento"
+    }
+  }
+}

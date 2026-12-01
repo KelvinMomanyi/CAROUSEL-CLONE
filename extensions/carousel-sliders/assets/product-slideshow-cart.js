@@ -55,6 +55,7 @@ export async function addProduct(slideshow, form, button, body) {
   const selectedVariant = form.querySelector('[data-variant-id]');
   const variantId = body.get('id');
   const settings = slideshow.dataset;
+  const errorLabel = settings.errorLabel || 'Unable to add this item.';
   const theme = cartSections();
   if (theme.ids.length) {
     body.set('sections', theme.ids.join(','));
@@ -69,16 +70,19 @@ export async function addProduct(slideshow, form, button, body) {
       method: 'POST', headers: { Accept: 'application/json' }, body,
     });
     const product = await response.json();
-    if (!response.ok) throw new Error(product.description || product.message);
+    if (!response.ok) {
+      if (message) message.textContent = product.description || product.message || errorLabel;
+      return;
+    }
     added = true;
     if (label) label.textContent = settings.addedLabel || 'Added';
     if (message) message.textContent = settings.addedLabel || 'Added to cart';
     const updated = await updateThemeCart(theme, product, root, button, slideshow);
     slideshow.dispatchEvent(new CustomEvent('cart:refresh', { bubbles: true, detail: { product } }));
     if (!updated) window.location.assign(`${root}cart`);
-  } catch (error) {
+  } catch {
     if (added) window.location.assign(`${root}cart`);
-    else if (message) message.textContent = error.message || settings.errorLabel || 'Unable to add this item.';
+    else if (message) message.textContent = errorLabel;
   } finally {
     button.removeAttribute('aria-busy');
     const reset = () => {

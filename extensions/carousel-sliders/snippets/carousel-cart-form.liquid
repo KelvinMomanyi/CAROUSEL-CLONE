@@ -1,0 +1,22 @@
+{% doc %}
+  @param {variant} variant - The product's only variant
+  @param {string} [button_class] - The layout's button class
+  @param {string} [form_class] - The layout's form class
+  @param {boolean} [multipart] - Use multipart form encoding
+  @param {boolean} [elegance] - Include the Elegance cart feedback hooks
+{% enddoc %}
+{%- assign label = 'carousel.actions.sold_out' -%}
+{%- if variant.available -%}
+  {%- assign label = 'carousel.actions.add_to_cart' -%}
+{%- endif -%}
+<form action="{{ routes.cart_add_url }}" method="post" data-carousel-cart-form{% if multipart or elegance %} enctype="multipart/form-data"{% endif %}{% if form_class %} class="{{ form_class }}"{% endif %}{% if elegance %} data-slider-09-cart-form{% endif %}>
+  <input type="hidden" name="id" value="{{ variant.id }}">
+  <input type="hidden" name="quantity" value="1">
+  <button type="submit"{% if button_class %} class="{{ button_class }}"{% endif %}{% unless variant.available %} disabled{% endunless %}>
+    {%- if elegance -%}
+      <span data-slider-09-cart-label>{{ label | t }}</span>
+    {%- else -%}
+      {{ label | t }}
+    {%- endif -%}
+  </button>
+</form>

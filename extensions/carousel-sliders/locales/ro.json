@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Anterior",
+    "next": "În continuare",
+    "view_product": "Vizualizare {{ product }}",
+    "sale": "La vânzare",
+    "shop_product": "Magazin {{ product }}",
+    "testimonial": "Mărturie {{ number }}",
+    "image_comparison": "Trageți pentru a compara imagini",
+    "hover_accordion": "Galerie media extensibilă",
+    "expand_panel": "Extindeți {{ label }}",
+    "before": "Înainte",
+    "after": "După",
+    "story_drag_hint": "Derulați sau trageți pentru a căuta produse"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Prezentare de diapozitive de produs",
+      "status": "Produsul __CURRENT__ din __TOTAL__",
+      "added": "Adăugat în coș",
+      "add_to_cart": "Adaugă în coș",
+      "adding": "Se adaugă...",
+      "add_error": "Nu se poate adăuga acest articol.",
+      "focus_product": "Selectați {{ product }}",
+      "product_images": "Imagini cu {{ product }}",
+      "show_image": "Afișați imaginea {{ number }} pentru {{ product }}",
+      "sold_out": "Stoc epuizat",
+      "unavailable": "Indisponibil",
+      "previous": "Produsul anterior",
+      "next": "Produsul următor"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Acest aspect carusel necesită planul Pro.",
+      "upgrade_help": "Actualizați planul de aplicație pentru a previzualiza și publica acest aspect."
+    },
+    "empty": {
+      "collection": "Alegeți o colecție cu produse vizibile în Magazinul Online sau treceți la Automat.",
+      "selected_collection": "Această colecție nu are produse vizibile pe Magazinul Online. Adăugați produse sau alegeți o altă colecție.",
+      "catalog": "Adăugați un produs care este vizibil în Magazinul Online pentru a afișa acest carusel."
+    },
+    "source": {
+      "automatic_collection": "Utilizarea automată a {{ collection }}.",
+      "automatic_catalog": "Toate produsele sunt folosite automat."
+    },
+    "actions": {
+      "add_to_cart": "Adaugă în coș",
+      "choose_options": "Alege opțiunile",
+      "sold_out": "Stoc epuizat",
+      "view_product": "Vezi produsul"
+    },
+    "controls": {
+      "previous": "Produsul anterior",
+      "next": "Produsul următor",
+      "close": "Închideți detaliile produsului",
+      "group": "Controale carusel"
+    },
+    "product": {
+      "featured": "Produse recomandate",
+      "details": "Detalii",
+      "price": "Pret",
+      "vendor": "Vânzător",
+      "type": "Tip",
+      "default_type": "Produs",
+      "status": "Stare",
+      "in_stock": "În stoc",
+      "link": "Legătură"
+    }
+  }
+}

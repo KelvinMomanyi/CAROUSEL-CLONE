@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Föregående",
+    "next": "Nästa",
+    "view_product": "Se {{ product }}",
+    "sale": "Till salu",
+    "shop_product": "Handla {{ product }}",
+    "testimonial": "Vittnesmål {{ number }}",
+    "image_comparison": "Dra för att jämföra bilder",
+    "hover_accordion": "Expanderbart mediagalleri",
+    "expand_panel": "Expandera {{ label }}",
+    "before": "Förr",
+    "after": "Efter",
+    "story_drag_hint": "Bläddra eller dra för att bläddra bland produkter"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Produktbildspel",
+      "status": "Produkt __CURRENT__ av __TOTAL__",
+      "added": "Lagt i varukorg",
+      "add_to_cart": "Lägg i varukorgen",
+      "adding": "Lägger till...",
+      "add_error": "Det går inte att lägga till detta objekt.",
+      "focus_product": "Välj {{ product }}",
+      "product_images": "Bilder på {{ product }}",
+      "show_image": "Visa bild {{ number }} för {{ product }}",
+      "sold_out": "Slutsåld",
+      "unavailable": "Ej tillgänglig",
+      "previous": "Föregående produkt",
+      "next": "Nästa produkt"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Denna karuselllayout kräver Pro-planen.",
+      "upgrade_help": "Uppgradera appplanen för att förhandsgranska och publicera denna layout."
+    },
+    "empty": {
+      "collection": "Välj en kollektion med produkter som är synliga i Online Store eller byt till Automatisk.",
+      "selected_collection": "Denna kollektion har inga produkter som är synliga i onlinebutiken. Lägg till produkter eller välj en annan kollektion.",
+      "catalog": "Lägg till en produkt som är synlig i onlinebutiken för att visa denna karusell."
+    },
+    "source": {
+      "automatic_collection": "Använder {{ collection }} automatiskt.",
+      "automatic_catalog": "Alla produkter används automatiskt."
+    },
+    "actions": {
+      "add_to_cart": "Lägg i varukorgen",
+      "choose_options": "Välj alternativ",
+      "sold_out": "Slutsåld",
+      "view_product": "Visa produkt"
+    },
+    "controls": {
+      "previous": "Föregående produkt",
+      "next": "Nästa produkt",
+      "close": "Stäng produktdetaljer",
+      "group": "Karusellkontroller"
+    },
+    "product": {
+      "featured": "Utvalda produkter",
+      "details": "Detaljer",
+      "price": "Pris",
+      "vendor": "Säljare",
+      "type": "Typ",
+      "default_type": "Produkt",
+      "status": "Status",
+      "in_stock": "I lager",
+      "link": "Länk"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "motion": {
+    "previous": "Predchádzajúci",
+    "next": "Ďalej",
+    "view_product": "Zobraziť {{ product }}",
+    "sale": "V predaji",
+    "shop_product": "Obchod {{ product }}",
+    "testimonial": "Posudok {{ number }}",
+    "image_comparison": "Ťahaním porovnajte obrázky",
+    "hover_accordion": "Rozšíriteľná galéria médií",
+    "expand_panel": "Rozbaľte {{ label }}",
+    "before": "Predtým",
+    "after": "Po",
+    "story_drag_hint": "Posúvaním alebo potiahnutím prehliadate produkty"
+  },
+  "blocks": {
+    "product_slideshow": {
+      "aria_label": "Prezentácia produktu",
+      "status": "Produkt __CURRENT__ z __TOTAL__",
+      "added": "Pridané do košíka",
+      "add_to_cart": "Pridať do košíka",
+      "adding": "Pridáva sa...",
+      "add_error": "Tento produkt sa nepodarilo pridať.",
+      "focus_product": "Select {{ product }}",
+      "product_images": "Images of {{ product }}",
+      "show_image": "Zobraziť obrázok {{ number }} produktu {{ product }}",
+      "sold_out": "Vypredané",
+      "unavailable": "Unavailable",
+      "previous": "Predchádzajúci produkt",
+      "next": "Nasledujúci produkt"
+    }
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Toto usporiadanie kolotoča vyžaduje plán Pro.",
+      "upgrade_help": "Ak chcete zobraziť ukážku a zverejniť toto rozloženie, inovujte plán aplikácie."
+    },
+    "empty": {
+      "collection": "Vyberte si kolekciu s produktmi viditeľnými v Internetovom obchode alebo prepnite na Automaticky.",
+      "selected_collection": "Táto kolekcia nemá žiadne produkty viditeľné v Internetovom obchode. Add products or choose another collection.",
+      "catalog": "Ak chcete zobraziť tento kolotoč, pridajte produkt, ktorý je viditeľný v internetovom obchode."
+    },
+    "source": {
+      "automatic_collection": "Automaticky sa používa kolekcia {{ collection }}.",
+      "automatic_catalog": "All products are used automatically."
+    },
+    "actions": {
+      "add_to_cart": "Pridať do košíka",
+      "choose_options": "Vybrať možnosti",
+      "sold_out": "Vypredané",
+      "view_product": "Zobraziť produkt"
+    },
+    "controls": {
+      "previous": "Predchádzajúci produkt",
+      "next": "Nasledujúci produkt",
+      "close": "Zavrieť podrobnosti o produkte",
+      "group": "Ovládanie karuselu"
+    },
+    "product": {
+      "featured": "Odporúčané produkty",
+      "details": "Details",
+      "price": "Price",
+      "vendor": "Vendor",
+      "type": "Type",
+      "default_type": "Produkt",
+      "status": "Stav",
+      "in_stock": "Skladom",
+      "link": "Odkaz"
+    }
+  }
+}
