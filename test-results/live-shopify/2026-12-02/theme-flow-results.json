@@ -1,0 +1,592 @@
+{
+  "at": "2026-12-02T09:42:45.349Z",
+  "results": [
+    {
+      "kind": "theme-flows",
+      "theme": "Dawn",
+      "id": "177238245679",
+      "width": 1440,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 29,
+        "nativeElementsCompared": 12,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "A",
+        "label": null,
+        "controls": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 1
+      },
+      "search": {
+        "found": true,
+        "tag": "SUMMARY",
+        "label": "Search",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": true,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 1
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "2",
+        "keyboard": "3",
+        "nextWorks": true,
+        "keyboardWorks": true,
+        "instanceIsolation": {
+          "instances": 2,
+          "applicable": true,
+          "targetMoved": true,
+          "othersUnchanged": true
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "motion-testimonials",
+          "before": 0,
+          "after": 1,
+          "controlWorks": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 1440,
+        "pageWidth": 1440,
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "kind": "theme-flows",
+      "theme": "Dawn",
+      "id": "177238245679",
+      "width": 390,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 29,
+        "nativeElementsCompared": 13,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "SUMMARY",
+        "label": "Menu",
+        "controls": "menu-drawer",
+        "expanded": "true",
+        "detailsOpen": true,
+        "dialogOpen": false,
+        "targetVisible": true,
+        "visibleSearchInputs": 1
+      },
+      "search": {
+        "found": true,
+        "tag": "SUMMARY",
+        "label": "Search",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": true,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 1
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "2",
+        "keyboard": "3",
+        "nextWorks": true,
+        "keyboardWorks": true,
+        "afterSwipe": "4",
+        "swipeWorks": true,
+        "instanceIsolation": {
+          "instances": 2,
+          "applicable": true,
+          "targetMoved": true,
+          "othersUnchanged": true
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "motion-testimonials",
+          "before": 0,
+          "after": 1,
+          "controlWorks": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 390,
+        "pageWidth": 390,
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "kind": "cart-and-proxy",
+      "theme": "Dawn",
+      "id": "177238245679",
+      "cart": {
+        "present": true,
+        "status": 200,
+        "selectedVariant": "54200150982959",
+        "before": 0,
+        "after": {
+          "count": 1,
+          "variants": [
+            "54200150982959"
+          ],
+          "cartBadge": "Cart11 item",
+          "openDialogs": [],
+          "path": "/"
+        },
+        "correctVariant": true,
+        "addedOne": true
+      },
+      "cartAfterCleanup": 0,
+      "proxy": {
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "active": true,
+        "plan": "pro"
+      },
+      "errors": []
+    },
+    {
+      "kind": "theme-flows",
+      "theme": "Tinker 3.3.1",
+      "id": "183757930799",
+      "width": 1440,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 28,
+        "nativeElementsCompared": 10,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "A",
+        "label": null,
+        "controls": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "search": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": true,
+        "targetVisible": false,
+        "visibleSearchInputs": 1
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "2",
+        "keyboard": "3",
+        "nextWorks": true,
+        "keyboardWorks": true,
+        "instanceIsolation": {
+          "instances": 1,
+          "applicable": false
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "motion-testimonials",
+          "before": 0,
+          "after": 1,
+          "controlWorks": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 1440,
+        "pageWidth": 1440,
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "kind": "theme-flows",
+      "theme": "Tinker 3.3.1",
+      "id": "183757930799",
+      "width": 390,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 28,
+        "nativeElementsCompared": 18,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "SUMMARY",
+        "label": "Menu",
+        "controls": null,
+        "expanded": "true",
+        "detailsOpen": true,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "search": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": true,
+        "targetVisible": false,
+        "visibleSearchInputs": 1
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "2",
+        "keyboard": "3",
+        "nextWorks": true,
+        "keyboardWorks": true,
+        "afterSwipe": "4",
+        "swipeWorks": true,
+        "instanceIsolation": {
+          "instances": 1,
+          "applicable": false
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "motion-testimonials",
+          "before": 0,
+          "after": 1,
+          "controlWorks": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 390,
+        "pageWidth": 390,
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "kind": "cart-and-proxy",
+      "theme": "Tinker 3.3.1",
+      "id": "183757930799",
+      "cart": {
+        "present": true,
+        "status": 200,
+        "selectedVariant": "54200150982959",
+        "before": 0,
+        "after": {
+          "count": 1,
+          "variants": [
+            "54200150982959"
+          ],
+          "cartBadge": "Total items in cart: 1 1",
+          "openDialogs": [],
+          "path": "/"
+        },
+        "correctVariant": true,
+        "addedOne": true
+      },
+      "cartAfterCleanup": 0,
+      "proxy": {
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "active": true,
+        "plan": "pro"
+      },
+      "errors": []
+    },
+    {
+      "kind": "theme-flows",
+      "theme": "Velour development preview",
+      "id": "190545461551",
+      "width": 1440,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 6,
+        "nativeElementsCompared": 13,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "search": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 1
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "1",
+        "keyboard": "2",
+        "nextWorks": false,
+        "keyboardWorks": true,
+        "instanceIsolation": {
+          "instances": 1,
+          "applicable": false
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 1440,
+        "pageWidth": 1440,
+        "overflow": false
+      },
+      "errors": [
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:613:22)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)",
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:2520:20)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)"
+      ]
+    },
+    {
+      "kind": "theme-flows",
+      "theme": "Velour development preview",
+      "id": "190545461551",
+      "width": 390,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 6,
+        "nativeElementsCompared": 9,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "search": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "controls": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "2",
+        "keyboard": "3",
+        "nextWorks": true,
+        "keyboardWorks": true,
+        "afterSwipe": "4",
+        "swipeWorks": true,
+        "instanceIsolation": {
+          "instances": 1,
+          "applicable": false
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 390,
+        "pageWidth": 390,
+        "overflow": false
+      },
+      "errors": [
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:613:22)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)",
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:2520:20)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)"
+      ]
+    },
+    {
+      "kind": "cart-and-proxy",
+      "theme": "Velour development preview",
+      "id": "190545461551",
+      "cart": {
+        "present": true,
+        "status": 200,
+        "selectedVariant": "54200150982959",
+        "before": 0,
+        "after": {
+          "count": 1,
+          "variants": [
+            "54200150982959"
+          ],
+          "openDialogs": [],
+          "path": "/cart"
+        },
+        "correctVariant": true,
+        "addedOne": true
+      },
+      "cartAfterCleanup": 0,
+      "proxy": {
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "active": true,
+        "plan": "pro"
+      },
+      "errors": [
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:613:22)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)",
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:2520:20)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)",
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:613:22)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)",
+        "TypeError: Cannot read properties of null (reading 'sectionId')\n    at <anonymous> (https://newsliderapp.myshopify.com/:2520:20)\n    at dispatchEvent (exit-interstitial.js:2:3693)\n    at <anonymous> (pptr:evaluate;mainSlider%20(file%3A%2F%2F%2FC%3A%2FUsers%2Fvoke%2FDesktop%2FCAROUSEL-MAIN%2FCAROUSEL-CLONE%2Ftest-results%2Flive-shopify%2F2026-12-02%2Faudit-theme-flows.mjs%3A136%3A33):8:10)"
+      ]
+    }
+  ]
+}

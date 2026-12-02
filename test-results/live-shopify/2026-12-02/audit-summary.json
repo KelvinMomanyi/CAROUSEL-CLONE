@@ -1,0 +1,149 @@
+{
+  "at": "2026-12-02T10:02:18.740Z",
+  "browser": "Chrome 158.0.8127.37",
+  "store": "newsliderapp.myshopify.com",
+  "release": [
+    "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55"
+  ],
+  "testedThemes": [
+    "Dawn 15.3.0",
+    "Tinker 3.3.1",
+    "Velour 1.1.0 development preview",
+    "Horizon 4.5.0 unpublished preview"
+  ],
+  "desktop": "1440x1000",
+  "mobile": "390x844",
+  "existingBlockChecks": {
+    "total": 74,
+    "completeInteractionAndContentPasses": 62,
+    "emptySettingReviews": 12,
+    "viewportFitPasses": 74,
+    "pageErrors": [],
+    "pageOverflow": false,
+    "failedAssets": []
+  },
+  "horizonPlacement": {
+    "total": 68,
+    "viewportFitPasses": 68,
+    "wrapperTypes": [
+      "Apps",
+      "_blocks"
+    ],
+    "galleryHotspotsPerConfiguredBlock": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "mainNavigationChecks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "pageErrors": [],
+    "pageOverflow": false
+  },
+  "nativeStyleChecks": {
+    "pages": 6,
+    "elements": 75,
+    "differences": [],
+    "allStylesRestored": true
+  },
+  "controls": {
+    "next": true,
+    "keyboard": true,
+    "mobileSwipe": true,
+    "reconnect": true,
+    "dawnInstanceIsolation": true,
+    "pageErrors": [],
+    "pageOverflow": false
+  },
+  "cartChecks": [
+    {
+      "theme": "Dawn",
+      "status": 200,
+      "correctVariant": true,
+      "addedOne": true,
+      "remainingItems": 0,
+      "destination": "/",
+      "nativeCartBadge": "Cart11 item",
+      "proxyStatus": 200
+    },
+    {
+      "theme": "Tinker 3.3.1",
+      "status": 200,
+      "correctVariant": true,
+      "addedOne": true,
+      "remainingItems": 0,
+      "destination": "/",
+      "nativeCartBadge": "Total items in cart: 1 1",
+      "proxyStatus": 200
+    },
+    {
+      "theme": "Velour development preview",
+      "status": 200,
+      "correctVariant": true,
+      "addedOne": true,
+      "remainingItems": 0,
+      "destination": "/cart",
+      "proxyStatus": 200
+    }
+  ],
+  "velourNativeControls": {
+    "checks": 12,
+    "allClicksHitTheirControl": true,
+    "errors": [],
+    "comparisons": [
+      {
+        "kind": "menu",
+        "width": 1440,
+        "sameBehavior": true
+      },
+      {
+        "kind": "menu",
+        "width": 390,
+        "sameBehavior": true
+      },
+      {
+        "kind": "search",
+        "width": 1440,
+        "sameBehavior": true
+      },
+      {
+        "kind": "search",
+        "width": 390,
+        "sameBehavior": true
+      },
+      {
+        "kind": "cart",
+        "width": 1440,
+        "sameBehavior": true
+      },
+      {
+        "kind": "cart",
+        "width": 390,
+        "sameBehavior": true
+      }
+    ]
+  },
+  "autoplay": {
+    "configuredSeconds": "2",
+    "advances": true,
+    "pausesForKeyboardFocus": true,
+    "pausesForReducedMotion": true
+  },
+  "cleanup": {
+    "themesVerified": 21,
+    "allRolesUnchanged": true,
+    "allBackedUpFilesUnchanged": true,
+    "horizon": {
+      "themeId": "gid://shopify/OnlineStoreTheme/190543462703",
+      "role": "UNPUBLISHED",
+      "originalChecksum": "c828067cbc7ea00ac09f4927419385ce",
+      "restoredChecksum": "c828067cbc7ea00ac09f4927419385ce",
+      "byteIdentical": true,
+      "temporarySectionsRemaining": false
+    }
+  }
+}

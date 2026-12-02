@@ -1,0 +1,20 @@
+{
+  "status": 200,
+  "products": [
+    {
+      "handle": "amazing-aluminum-bag-collection1",
+      "title": "Amazing Aluminum Bag Collection1",
+      "image": "https://cdn.shopify.com/s/files/1/0935/4244/9455/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081"
+    },
+    {
+      "handle": "amazing-aluminum-bag-collection2",
+      "title": "Amazing Aluminum Bag Collection2",
+      "image": "https://cdn.shopify.com/s/files/1/0935/4244/9455/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_be22b218-58ad-4231-b85d-a65b54b30482.jpg?v=1770990079"
+    },
+    {
+      "handle": "amazing-aluminum-bag-collection3",
+      "title": "Amazing Aluminum Bag Collection3",
+      "image": "https://cdn.shopify.com/s/files/1/0935/4244/9455/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_55b575b4-e130-450d-919b-fd2b4bdc73ba.jpg?v=1770990072"
+    }
+  ]
+}

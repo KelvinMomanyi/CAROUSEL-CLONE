@@ -1,0 +1,3358 @@
+[
+  {
+    "id": "177238245679",
+    "previewId": "177238245679",
+    "name": "Dawn",
+    "legacy": false,
+    "width": 1440,
+    "blocks": [
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_147ad8db-b4f4-40a5-b751-c0a8428b8ae7.jpg?v=1770990058&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "pass",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 10,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 1440,
+            "height": 640,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "-1",
+          "after": "3",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 560,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": -60
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide2",
+        "label": "Aerphone",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 1440,
+            "height": 750,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-03-aerphone.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide4",
+        "label": "Swift",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-06.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide5",
+        "label": "Orbit Ring",
+        "outcome": "pass",
+        "before": {
+          "state": null,
+          "ready": true,
+          "items": 10,
+          "imageSources": 11,
+          "loadedImages": 10,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 10,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": null,
+          "after": "Amazing Aluminum Bag Collection1",
+          "label": "Amazing Aluminum Bag Collection1"
+        },
+        "asset": {
+          "file": "slider-07.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide7",
+        "label": "Elegance",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 670,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-09.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide8",
+        "label": "Vanish",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1400",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-10.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide9",
+        "label": "Coverflow",
+        "outcome": "pass",
+        "before": {
+          "state": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "ready": true,
+          "items": 6,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "after": "Amazing Aluminum Bag Collection20\nKSh254.92\n\nKSh249.29\n\nChoose options",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-11-cards.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide11",
+        "label": "Card Stack",
+        "outcome": "pass",
+        "before": {
+          "state": 3,
+          "ready": true,
+          "items": 8,
+          "imageSources": 8,
+          "loadedImages": 4,
+          "dimensions": {
+            "width": 1440,
+            "height": 582,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 3,
+          "after": 4,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-13.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide12",
+        "label": "Modern",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 7,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-12.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_story",
+        "label": "Horizontal Product Story",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 12,
+          "loadedImages": 7,
+          "dimensions": {
+            "width": 1440,
+            "height": 560,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 7,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": 1
+        },
+        "asset": {
+          "file": "motion-depth-story.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "infinite_marquee",
+        "label": "Infinite Product Marquee",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 7,
+          "dimensions": {
+            "width": 1440,
+            "height": 686,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 7,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "animationName": "ms-marquee",
+          "first": "matrix(1, 0, 0, 1, 0, 0)",
+          "second": "matrix(1, 0, 0, 1, -36.4455, 0)",
+          "playState": "running"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 720,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "shoppable_gallery",
+        "label": "Shoppable Gallery",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 920,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "review",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 926,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "no real image loaded"
+        ]
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 552,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 177238245679,
+    "layout": {
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "overflow": false,
+      "headerVisible": true,
+      "footerVisible": true,
+      "gallery": [
+        {
+          "images": 0,
+          "hotspots": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "177238245679",
+    "previewId": "177238245679",
+    "name": "Dawn",
+    "legacy": false,
+    "width": 390,
+    "blocks": [
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 2,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_147ad8db-b4f4-40a5-b751-c0a8428b8ae7.jpg?v=1770990058&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "pass",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 10,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 390,
+            "height": 640,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "-1",
+          "after": "3",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 2,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 2,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": -60
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide2",
+        "label": "Aerphone",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 2,
+          "dimensions": {
+            "width": 390,
+            "height": 550,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-03-aerphone.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide4",
+        "label": "Swift",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 2,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 2,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-06.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide5",
+        "label": "Orbit Ring",
+        "outcome": "pass",
+        "before": {
+          "state": null,
+          "ready": true,
+          "items": 10,
+          "imageSources": 11,
+          "loadedImages": 11,
+          "dimensions": {
+            "width": 390,
+            "height": 328,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": null,
+          "after": "Amazing Aluminum Bag Collection1",
+          "label": "Amazing Aluminum Bag Collection1"
+        },
+        "asset": {
+          "file": "slider-07.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide7",
+        "label": "Elegance",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 670,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-09.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide8",
+        "label": "Vanish",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1400",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-10.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide9",
+        "label": "Coverflow",
+        "outcome": "pass",
+        "before": {
+          "state": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "ready": true,
+          "items": 6,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "after": "Amazing Aluminum Bag Collection20\nKSh254.92\n\nKSh249.29\n\nChoose options",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-11-cards.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide11",
+        "label": "Card Stack",
+        "outcome": "pass",
+        "before": {
+          "state": 3,
+          "ready": true,
+          "items": 8,
+          "imageSources": 8,
+          "loadedImages": 8,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 3,
+          "after": 4,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-13.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide12",
+        "label": "Modern",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-12.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_story",
+        "label": "Horizontal Product Story",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 12,
+          "loadedImages": 12,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 12,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": 1
+        },
+        "asset": {
+          "file": "motion-depth-story.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "infinite_marquee",
+        "label": "Infinite Product Marquee",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 390,
+            "height": 572,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "animationName": "ms-marquee",
+          "first": "matrix(1, 0, 0, 1, 0, 0)",
+          "second": "matrix(1, 0, 0, 1, -23.1077, 0)",
+          "playState": "running"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 720,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "shoppable_gallery",
+        "label": "Shoppable Gallery",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 1893,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "review",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 966,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "no real image loaded"
+        ]
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 595,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 177238245679,
+    "layout": {
+      "viewport": 390,
+      "pageWidth": 390,
+      "overflow": false,
+      "headerVisible": true,
+      "footerVisible": true,
+      "gallery": [
+        {
+          "images": 0,
+          "hotspots": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "183757930799",
+    "previewId": "183757930799",
+    "name": "Tinker",
+    "legacy": false,
+    "width": 1440,
+    "blocks": [
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_147ad8db-b4f4-40a5-b751-c0a8428b8ae7.jpg?v=1770990058&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "pass",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 10,
+          "loadedImages": 10,
+          "dimensions": {
+            "width": 1440,
+            "height": 640,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 10,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "-1",
+          "after": "3",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 1440,
+            "height": 560,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": -60
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide2",
+        "label": "Aerphone",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 1440,
+            "height": 750,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-03-aerphone.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide4",
+        "label": "Swift",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-06.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide5",
+        "label": "Orbit Ring",
+        "outcome": "pass",
+        "before": {
+          "state": null,
+          "ready": true,
+          "items": 10,
+          "imageSources": 11,
+          "loadedImages": 11,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": null,
+          "after": "Amazing Aluminum Bag Collection1",
+          "label": "Amazing Aluminum Bag Collection1"
+        },
+        "asset": {
+          "file": "slider-07.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide7",
+        "label": "Elegance",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 670,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-09.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide8",
+        "label": "Vanish",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1400",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-10.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide9",
+        "label": "Coverflow",
+        "outcome": "pass",
+        "before": {
+          "state": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "ready": true,
+          "items": 6,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "after": "Amazing Aluminum Bag Collection20\nKSh254.92\n\nKSh249.29\n\nChoose options",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-11-cards.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide11",
+        "label": "Card Stack",
+        "outcome": "pass",
+        "before": {
+          "state": 3,
+          "ready": true,
+          "items": 8,
+          "imageSources": 8,
+          "loadedImages": 8,
+          "dimensions": {
+            "width": 1440,
+            "height": 582,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 3,
+          "after": 4,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-13.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide12",
+        "label": "Modern",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-12.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_story",
+        "label": "Horizontal Product Story",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 12,
+          "loadedImages": 12,
+          "dimensions": {
+            "width": 1440,
+            "height": 560,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 12,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": 1
+        },
+        "asset": {
+          "file": "motion-depth-story.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "infinite_marquee",
+        "label": "Infinite Product Marquee",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 1440,
+            "height": 676,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "animationName": "ms-marquee",
+          "first": "matrix(1, 0, 0, 1, 0, 0)",
+          "second": "matrix(1, 0, 0, 1, -34.9842, 0)",
+          "playState": "running"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 720,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "shoppable_gallery",
+        "label": "Shoppable Gallery",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 915,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "review",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 921,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "no real image loaded"
+        ]
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 603,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 183757930799,
+    "layout": {
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "overflow": false,
+      "headerVisible": false,
+      "footerVisible": true,
+      "gallery": [
+        {
+          "images": 0,
+          "hotspots": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "183757930799",
+    "previewId": "183757930799",
+    "name": "Tinker",
+    "legacy": false,
+    "width": 390,
+    "blocks": [
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_147ad8db-b4f4-40a5-b751-c0a8428b8ae7.jpg?v=1770990058&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "pass",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 10,
+          "loadedImages": 10,
+          "dimensions": {
+            "width": 390,
+            "height": 640,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 10,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "-1",
+          "after": "3",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": -60
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide2",
+        "label": "Aerphone",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 390,
+            "height": 550,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-03-aerphone.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide4",
+        "label": "Swift",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-06.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide5",
+        "label": "Orbit Ring",
+        "outcome": "pass",
+        "before": {
+          "state": null,
+          "ready": true,
+          "items": 10,
+          "imageSources": 11,
+          "loadedImages": 11,
+          "dimensions": {
+            "width": 390,
+            "height": 328,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": null,
+          "after": "Amazing Aluminum Bag Collection1",
+          "label": "Amazing Aluminum Bag Collection1"
+        },
+        "asset": {
+          "file": "slider-07.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide7",
+        "label": "Elegance",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 670,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-09.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide8",
+        "label": "Vanish",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1400",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1400",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-10.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide9",
+        "label": "Coverflow",
+        "outcome": "pass",
+        "before": {
+          "state": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "ready": true,
+          "items": 6,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "Amazing Aluminum Bag Collection1\nKSh883.99\n\nKSh499.44\n\nChoose options",
+          "after": "Amazing Aluminum Bag Collection20\nKSh254.92\n\nKSh249.29\n\nChoose options",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-11-cards.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide11",
+        "label": "Card Stack",
+        "outcome": "pass",
+        "before": {
+          "state": 3,
+          "ready": true,
+          "items": 8,
+          "imageSources": 8,
+          "loadedImages": 8,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 3,
+          "after": 4,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-13.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide12",
+        "label": "Modern",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_da3d371e-32c3-481d-b086-f106d308ea6b.jpg?v=1770990044&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-12.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_story",
+        "label": "Horizontal Product Story",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 12,
+          "loadedImages": 12,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 12,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": 1
+        },
+        "asset": {
+          "file": "motion-depth-story.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "infinite_marquee",
+        "label": "Infinite Product Marquee",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 524,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "animationName": "ms-marquee",
+          "first": "matrix(1, 0, 0, 1, 0, 0)",
+          "second": "matrix(1, 0, 0, 1, -23.1131, 0)",
+          "playState": "running"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 720,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "shoppable_gallery",
+        "label": "Shoppable Gallery",
+        "outcome": "review",
+        "before": {
+          "ready": true,
+          "items": 0,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 1851,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": false,
+          "reason": "control missing"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "expected test content is missing",
+          "no real image loaded",
+          "control missing"
+        ]
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "review",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 923,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": false,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": [
+          "no real image loaded"
+        ]
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 590,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 183757930799,
+    "layout": {
+      "viewport": 390,
+      "pageWidth": 390,
+      "overflow": false,
+      "headerVisible": false,
+      "footerVisible": true,
+      "gallery": [
+        {
+          "images": 0,
+          "hotspots": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "184701124911",
+    "previewId": "190545461551",
+    "name": "velour",
+    "legacy": false,
+    "width": 1440,
+    "blocks": [
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_147ad8db-b4f4-40a5-b751-c0a8428b8ae7.jpg?v=1770990058&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "pass",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 10,
+          "loadedImages": 10,
+          "dimensions": {
+            "width": 1440,
+            "height": 640,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 10,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "-1",
+          "after": "3",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 1440,
+            "height": 560,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": -60
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 190545461551,
+    "layout": {
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "overflow": false,
+      "headerVisible": true,
+      "footerVisible": true,
+      "gallery": []
+    }
+  },
+  {
+    "id": "184701124911",
+    "previewId": "190545461551",
+    "name": "velour",
+    "legacy": false,
+    "width": 390,
+    "blocks": [
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_147ad8db-b4f4-40a5-b751-c0a8428b8ae7.jpg?v=1770990058&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "pass",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 10,
+          "loadedImages": 10,
+          "dimensions": {
+            "width": 390,
+            "height": 640,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 10,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "-1",
+          "after": "3",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": -60
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 190545461551,
+    "layout": {
+      "viewport": 390,
+      "pageWidth": 390,
+      "overflow": false,
+      "headerVisible": true,
+      "footerVisible": true,
+      "gallery": []
+    }
+  }
+]

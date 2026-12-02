@@ -1,0 +1,543 @@
+{
+  "at": "2026-12-02T09:50:43.669Z",
+  "results": [
+    {
+      "width": 1440,
+      "status": 200,
+      "themeId": 190543462703,
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "sections": [
+        {
+          "name": "carousel_safety_apps_20261202",
+          "present": true,
+          "blocks": [
+            {
+              "layout": "slider-main",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "mainReady": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-11",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "animated_hero",
+              "width": 1440,
+              "height": 720,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "infinite_marquee",
+              "width": 1440,
+              "height": 681,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "testimonials",
+              "width": 1440,
+              "height": 543,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product-slideshow",
+              "width": 1440,
+              "height": 640,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_coverflow",
+              "width": 1440,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-03",
+              "width": 1440,
+              "height": 750,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-06",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-07",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-09",
+              "width": 1440,
+              "height": 670,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-10",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-13",
+              "width": 1440,
+              "height": 582,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-12",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_story",
+              "width": 1440,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "shoppable_gallery",
+              "width": 1440,
+              "height": 1296,
+              "fits": true,
+              "hotspots": 3,
+              "galleryImages": 3,
+              "missingTranslation": false
+            },
+            {
+              "layout": "image_reveal",
+              "width": 1440,
+              "height": 924,
+              "fits": true,
+              "missingTranslation": false
+            }
+          ],
+          "mainNavigationWorks": true
+        },
+        {
+          "name": "carousel_safety_flex_20261202",
+          "present": true,
+          "blocks": [
+            {
+              "layout": "slider-main",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "mainReady": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-11",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "animated_hero",
+              "width": 1440,
+              "height": 720,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "infinite_marquee",
+              "width": 1440,
+              "height": 681,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "testimonials",
+              "width": 1440,
+              "height": 543,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product-slideshow",
+              "width": 1440,
+              "height": 640,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_coverflow",
+              "width": 1440,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-03",
+              "width": 1440,
+              "height": 750,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-06",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-07",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-09",
+              "width": 1440,
+              "height": 670,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-10",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-13",
+              "width": 1440,
+              "height": 582,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-12",
+              "width": 1440,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_story",
+              "width": 1440,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "shoppable_gallery",
+              "width": 1440,
+              "height": 1296,
+              "fits": true,
+              "hotspots": 3,
+              "galleryImages": 3,
+              "missingTranslation": false
+            },
+            {
+              "layout": "image_reveal",
+              "width": 1440,
+              "height": 924,
+              "fits": true,
+              "missingTranslation": false
+            }
+          ],
+          "mainNavigationWorks": true
+        }
+      ],
+      "placementStylesheet": "https://cdn.shopify.com/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55/assets/carousel-placement.css",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "themeId": 190543462703,
+      "viewport": 390,
+      "pageWidth": 390,
+      "sections": [
+        {
+          "name": "carousel_safety_apps_20261202",
+          "present": true,
+          "blocks": [
+            {
+              "layout": "slider-main",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "mainReady": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-11",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "animated_hero",
+              "width": 390,
+              "height": 720,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "infinite_marquee",
+              "width": 390,
+              "height": 567,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "testimonials",
+              "width": 390,
+              "height": 592,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product-slideshow",
+              "width": 390,
+              "height": 640,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_coverflow",
+              "width": 390,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-03",
+              "width": 390,
+              "height": 550,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-06",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-07",
+              "width": 390,
+              "height": 328,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-09",
+              "width": 390,
+              "height": 670,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-10",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-13",
+              "width": 390,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-12",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_story",
+              "width": 390,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "shoppable_gallery",
+              "width": 390,
+              "height": 1891,
+              "fits": true,
+              "hotspots": 3,
+              "galleryImages": 3,
+              "missingTranslation": false
+            },
+            {
+              "layout": "image_reveal",
+              "width": 390,
+              "height": 964,
+              "fits": true,
+              "missingTranslation": false
+            }
+          ],
+          "mainNavigationWorks": true
+        },
+        {
+          "name": "carousel_safety_flex_20261202",
+          "present": true,
+          "blocks": [
+            {
+              "layout": "slider-main",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "mainReady": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-11",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "animated_hero",
+              "width": 390,
+              "height": 720,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "infinite_marquee",
+              "width": 390,
+              "height": 567,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "testimonials",
+              "width": 390,
+              "height": 592,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product-slideshow",
+              "width": 390,
+              "height": 640,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_coverflow",
+              "width": 390,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-03",
+              "width": 390,
+              "height": 550,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-06",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-07",
+              "width": 390,
+              "height": 328,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-09",
+              "width": 390,
+              "height": 670,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-10",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-13",
+              "width": 390,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "slider-12",
+              "width": 390,
+              "height": 700,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "product_story",
+              "width": 390,
+              "height": 560,
+              "fits": true,
+              "missingTranslation": false
+            },
+            {
+              "layout": "shoppable_gallery",
+              "width": 390,
+              "height": 1891,
+              "fits": true,
+              "hotspots": 3,
+              "galleryImages": 3,
+              "missingTranslation": false
+            },
+            {
+              "layout": "image_reveal",
+              "width": 390,
+              "height": 964,
+              "fits": true,
+              "missingTranslation": false
+            }
+          ],
+          "mainNavigationWorks": true
+        }
+      ],
+      "placementStylesheet": "https://cdn.shopify.com/extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55/assets/carousel-placement.css",
+      "errors": []
+    }
+  ]
+}

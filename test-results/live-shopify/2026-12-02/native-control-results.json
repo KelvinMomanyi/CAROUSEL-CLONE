@@ -1,0 +1,437 @@
+{
+  "at": "2026-12-02T09:52:05.956Z",
+  "results": [
+    {
+      "theme": "Velour published baseline",
+      "id": "184701124911",
+      "width": 1440,
+      "kind": "menu",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "sidebar color-scheme-scheme-1 active",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour published baseline",
+      "id": "184701124911",
+      "width": 1440,
+      "kind": "search",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [
+          {
+            "placeholder": "Search for products...",
+            "name": "q"
+          }
+        ],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "search-modal",
+            "class": "modal search-modal",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour published baseline",
+      "id": "184701124911",
+      "width": 1440,
+      "kind": "cart",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Cart",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour published baseline",
+      "id": "184701124911",
+      "width": 390,
+      "kind": "menu",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "sidebar color-scheme-scheme-1 active",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour published baseline",
+      "id": "184701124911",
+      "width": 390,
+      "kind": "search",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [
+          {
+            "placeholder": "Search for products...",
+            "name": "q"
+          }
+        ],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "search-modal",
+            "class": "modal search-modal",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour published baseline",
+      "id": "184701124911",
+      "width": 390,
+      "kind": "cart",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Cart",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour app preview",
+      "id": "190545461551",
+      "width": 1440,
+      "kind": "menu",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "sidebar color-scheme-scheme-1 active",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour app preview",
+      "id": "190545461551",
+      "width": 1440,
+      "kind": "search",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [
+          {
+            "placeholder": "Search for products...",
+            "name": "q"
+          }
+        ],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "search-modal",
+            "class": "modal search-modal",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour app preview",
+      "id": "190545461551",
+      "width": 1440,
+      "kind": "cart",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Cart",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour app preview",
+      "id": "190545461551",
+      "width": 390,
+      "kind": "menu",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "sidebar color-scheme-scheme-1 active",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour app preview",
+      "id": "190545461551",
+      "width": 390,
+      "kind": "search",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [
+          {
+            "placeholder": "Search for products...",
+            "name": "q"
+          }
+        ],
+        "openDetails": [],
+        "panels": [
+          {
+            "tag": "DIV",
+            "id": "search-modal",
+            "class": "modal search-modal",
+            "ariaHidden": "false",
+            "open": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "theme": "Velour app preview",
+      "id": "190545461551",
+      "width": 390,
+      "kind": "cart",
+      "status": 200,
+      "candidate": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Cart",
+        "href": null,
+        "hitTarget": true
+      },
+      "before": {
+        "path": "/",
+        "bodyClass": "",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "after": {
+        "path": "/",
+        "bodyClass": "modal-open",
+        "searchInputs": [],
+        "openDetails": [],
+        "panels": []
+      },
+      "errors": []
+    }
+  ]
+}
