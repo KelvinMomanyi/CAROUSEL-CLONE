@@ -51,6 +51,7 @@
       "view_product": "הצגת מוצר"
     },
     "controls": {
+      "auto_rotation": "סיבוב אוטומטי",
       "previous": "המוצר הקודם",
       "next": "המוצר הבא",
       "close": "סגור את פרטי המוצר",

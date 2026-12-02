@@ -51,6 +51,7 @@
       "view_product": "Xem sản phẩm"
     },
     "controls": {
+      "auto_rotation": "Tự động xoay",
       "previous": "Sản phẩm trước",
       "next": "Sản phẩm tiếp theo",
       "close": "Đóng chi tiết sản phẩm",

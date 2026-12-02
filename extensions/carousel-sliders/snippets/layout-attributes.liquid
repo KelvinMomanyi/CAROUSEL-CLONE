@@ -1,0 +1,40 @@
+{% doc %}
+  Capture this output and strip Shopify's snippet comments.
+  @param {block} block - The carousel app block
+  @param {string} layout - The storefront layout identifier
+  @param {collection} [c] - The product source for responsive image settings
+{% enddoc %}
+{%- liquid
+  assign s = block.settings
+  assign label = s.accessibility_label | strip
+  if label == blank or label == 'Featured products'
+    assign label = 'carousel.product.featured' | t
+  endif
+  assign classes = layout | append: '-root'
+  if layout == 'slider-main'
+    assign classes = 'shv-main-slider'
+  elsif layout == 'slider-12'
+    assign classes = 'shv-slider-wrapper gradient'
+  elsif layout == 'slider-10' or layout == 'slider-11'
+    assign classes = classes | append: ' gradient'
+  endif
+-%}
+class="{{classes}}{%if layout == 'slider-main' or layout == 'slider-12'%}{%if s.enable_gradient_background%} shv-gradient-enabled shv-gradient-{{s.gradient_shape}}{%endif%}{%endif%}{%unless layout == 'slider-main'%} {%render 'carousel-typography-classes',s:s%}{%endunless%}"
+data-carousel-root
+data-carousel-layout="{{layout}}"
+data-carousel-block-id="{{block.id}}"
+role="region"
+aria-roledescription="carousel"
+aria-label="{{label|escape_once}}"
+style="{%case layout%}
+{%when 'slider-03'%}--slider-03-height:{{s.section_height|escape}};
+{%when 'slider-06'%}--s06-height:{{s.section_height|escape}};
+{%when 'slider-07'%}--bg-color:{{s.bg_color|default:'#0b0c10'}};--bg-image-opacity:{{s.bg_image_opacity|divided_by:100.0|default:1}};--bg-image-blur:{{s.bg_image_blur|default:0}}px;--3d-perspective:{{s.perspective_3d|default:1000}}px;--3d-tilt:{{s.tilt_3d|default:-22}}deg;--3d-radius:{{s.radius_3d|default:420}}px;--slider-07-section-height:{{s.section_height|default:'700px'|escape}};{%if s.ambient_image!=blank%}--slider-07-ambient-image:url({{s.ambient_image|image_url:width:2200}});{%endif%}
+{%when 'slider-09'%}--s09-height:{{s.section_height|escape}};
+{%when 'slider-10'%}--s10-height:{{s.section_height|escape}};
+{%when 'slider-11'%}--slider-11-height:{{s.section_height|escape}};
+{%when 'slider-13'%}--slider-13-height:{{s.section_height|default:'560px'|escape}};
+{%when 'slider-12'%}{%render 'carousel-responsive-variables',s:s,c:c%}{%if s.custom_background_color!=blank%}--shv-bg-rgb:{{s.custom_background_color.red}}, {{s.custom_background_color.green}}, {{s.custom_background_color.blue}};--shv-bg:{{s.custom_background_color}};{%endif%}{%if s.custom_background_gradient!=blank%}--shv-custom-background:{{s.custom_background_gradient}};{%endif%}{%if s.custom_text_color!=blank%}--custom-text-color:{{s.custom_text_color}};--shv-text-rgb:{{s.custom_text_color.red}}, {{s.custom_text_color.green}}, {{s.custom_text_color.blue}};--shv-text:{{s.custom_text_color}};{%endif%}{%if s.custom_button_color!=blank%}--shv-button-rgb:{{s.custom_button_color.red}}, {{s.custom_button_color.green}}, {{s.custom_button_color.blue}};--shv-button:{{s.custom_button_color}};--shv-accent:{{s.custom_button_color}};{%endif%}{%if s.custom_button_text_color!=blank%}--shv-button-text-rgb:{{s.custom_button_text_color.red}}, {{s.custom_button_text_color.green}}, {{s.custom_button_text_color.blue}};--shv-button-text:{{s.custom_button_text_color}};{%endif%}{%if s.custom_outline_color!=blank%}--shv-outline-rgb:{{s.custom_outline_color.red}}, {{s.custom_outline_color.green}}, {{s.custom_outline_color.blue}};--shv-outline:{{s.custom_outline_color}};{%endif%}{%if s.custom_shadow_color!=blank%}--shv-shadow-rgb:{{s.custom_shadow_color.red}}, {{s.custom_shadow_color.green}}, {{s.custom_shadow_color.blue}};{%endif%}{%if s.custom_error_color!=blank%}--shv-error-rgb:{{s.custom_error_color.red}}, {{s.custom_error_color.green}}, {{s.custom_error_color.blue}};--shv-error:{{s.custom_error_color}};{%endif%}
+{%when 'slider-main'%}--theme-accent:{{s.gradient_color_start|default:'#f1683a'}};--theme-text:{{s.custom_text_color|default:'#ffffff'}};--theme-bg:#111418;{%render 'carousel-responsive-variables',s:s,c:c%}
+{%endcase%}
+{%if layout == 'slider-06' or layout == 'slider-10'%}{%render 'carousel-color-variables',s:s%}{%elsif layout != 'slider-main' and layout != 'slider-12'%}{%render 'carousel-style-vars',s:s%}{%endif%}"

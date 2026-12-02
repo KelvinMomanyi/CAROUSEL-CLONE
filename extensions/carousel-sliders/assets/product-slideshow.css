@@ -461,6 +461,19 @@ carousel-product-slideshow.has-active .pss__slide.is-active > .pss__details {
   background: var(--pss-text);
 }
 
+.pss__autoplay {
+  position: absolute;
+  z-index: 20;
+  inset-block-start: 12px;
+  inset-inline-end: 12px;
+}
+
+.pss__autoplay[hidden],
+.pss__autoplay[aria-pressed="true"] .pss__play-icon,
+.pss__autoplay[aria-pressed="false"] .pss__pause-icon {
+  display: none;
+}
+
 carousel-product-slideshow .visually-hidden {
   position: absolute !important;
   width: 1px !important;

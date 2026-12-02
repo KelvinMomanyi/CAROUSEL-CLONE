@@ -1,0 +1,243 @@
+{
+  "render": {
+    "status": 200,
+    "ms": 1044,
+    "host": "carousel-slider.onrender.com",
+    "path": "/",
+    "title": null,
+    "scaffold": true,
+    "loginForm": true,
+    "warm": {
+      "status": 200,
+      "ms": 343,
+      "host": "carousel-slider.onrender.com",
+      "path": "/"
+    }
+  },
+  "previews": [
+    {
+      "handle": "product-slideshow",
+      "status": 200,
+      "ms": 258,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/product-slideshow",
+      "bodyBytes": 20224,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "product_coverflow",
+      "status": 200,
+      "ms": 691,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/product_coverflow",
+      "bodyBytes": 5444,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_slider",
+      "status": 200,
+      "ms": 324,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_slider",
+      "bodyBytes": 9101,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_aerphone",
+      "status": 200,
+      "ms": 694,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_aerphone",
+      "bodyBytes": 11592,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_swift",
+      "status": 200,
+      "ms": 359,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_swift",
+      "bodyBytes": 5440,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_orbit_ring",
+      "status": 200,
+      "ms": 338,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_orbit_ring",
+      "bodyBytes": 6841,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_elegance",
+      "status": 200,
+      "ms": 342,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_elegance",
+      "bodyBytes": 6629,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_vanish",
+      "status": 200,
+      "ms": 333,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_vanish",
+      "bodyBytes": 5540,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_coverflow",
+      "status": 200,
+      "ms": 288,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_coverflow",
+      "bodyBytes": 5450,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_card_stack",
+      "status": 200,
+      "ms": 262,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_card_stack",
+      "bodyBytes": 11746,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "carousel_modern",
+      "status": 200,
+      "ms": 270,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/carousel_modern",
+      "bodyBytes": 9489,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "animated_hero",
+      "status": 200,
+      "ms": 705,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/animated_hero",
+      "bodyBytes": 2329,
+      "assetCount": 1,
+      "assetFailures": []
+    },
+    {
+      "handle": "infinite_marquee",
+      "status": 200,
+      "ms": 361,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/infinite_marquee",
+      "bodyBytes": 9893,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "product_story",
+      "status": 200,
+      "ms": 356,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/product_story",
+      "bodyBytes": 5524,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "shoppable_gallery",
+      "status": 200,
+      "ms": 356,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/shoppable_gallery",
+      "bodyBytes": 3257,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "testimonials",
+      "status": 200,
+      "ms": 413,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/testimonials",
+      "bodyBytes": 3233,
+      "assetCount": 2,
+      "assetFailures": []
+    },
+    {
+      "handle": "image_reveal",
+      "status": 200,
+      "ms": 304,
+      "host": "carousel-slider.onrender.com",
+      "path": "/preview/image_reveal",
+      "bodyBytes": 5200,
+      "assetCount": 2,
+      "assetFailures": []
+    }
+  ],
+  "previewAssetCount": 25,
+  "listing": {
+    "status": 404,
+    "ms": 1809,
+    "host": "apps.shopify.com",
+    "path": "/slide-extension",
+    "appNameInTitle": false,
+    "title": "Oh no! That page doesn’t exist."
+  },
+  "published": {
+    "status": 304,
+    "id": 184701124911,
+    "schemaVersion": "1.1.0",
+    "carouselRoots": [],
+    "blocked": false,
+    "assets": []
+  },
+  "test": {
+    "status": 200,
+    "id": 190545461551,
+    "schemaVersion": "1.1.0",
+    "carouselRoots": [],
+    "blocked": false,
+    "assets": [
+      {
+        "release": "slide-extension-54",
+        "name": "carousel-analytics.js",
+        "status": 200
+      }
+    ]
+  },
+  "legacy": {
+    "status": 200,
+    "id": 177238311215,
+    "schemaVersion": "17.1.0",
+    "carouselRoots": [],
+    "blocked": false,
+    "assets": []
+  },
+  "proxy": {
+    "status": 200,
+    "active": true,
+    "plan": "pro",
+    "ms": 2199
+  },
+  "pageErrors": [],
+  "themeEditor": {
+    "status": 200,
+    "host": "accounts.shopify.com",
+    "path": "/lookup",
+    "requiresSignIn": true
+  },
+  "runErrors": [],
+  "observedAt": "2026-12-01T14:36:07.075Z"
+}

@@ -51,6 +51,7 @@
       "view_product": "Vaata toodet"
     },
     "controls": {
+      "auto_rotation": "Automaatne pöörlemine",
       "previous": "Eelmine toode",
       "next": "Järgmine toode",
       "close": "Sulgege toote üksikasjad",

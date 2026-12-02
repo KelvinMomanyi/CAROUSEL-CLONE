@@ -51,6 +51,7 @@
       "view_product": "Zobrazit produkt"
     },
     "controls": {
+      "auto_rotation": "Automatické otáčení",
       "previous": "Předchozí produkt",
       "next": "Další produkt",
       "close": "Zavřete podrobnosti o produktu",

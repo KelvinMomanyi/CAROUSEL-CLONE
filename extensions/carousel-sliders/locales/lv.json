@@ -51,6 +51,7 @@
       "view_product": "Apskatīt produktu"
     },
     "controls": {
+      "auto_rotation": "Auto rotācija",
       "previous": "Iepriekšējais produkts",
       "next": "Nākamais produkts",
       "close": "Aizveriet produkta informāciju",

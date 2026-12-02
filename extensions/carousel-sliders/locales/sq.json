@@ -51,6 +51,7 @@
       "view_product": "Shiko produktin"
     },
     "controls": {
+      "auto_rotation": "Rrotullimi automatik",
       "previous": "Produkti i mëparshëm",
       "next": "Produkti pasues",
       "close": "Mbyll detajet e produktit",

@@ -51,6 +51,7 @@
       "view_product": "상품 보기"
     },
     "controls": {
+      "auto_rotation": "자동 회전",
       "previous": "이전 상품",
       "next": "다음 상품",
       "close": "상품 상세정보 닫기",

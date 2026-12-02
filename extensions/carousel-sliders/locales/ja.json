@@ -51,6 +51,7 @@
       "view_product": "商品を見る"
     },
     "controls": {
+      "auto_rotation": "自動回転",
       "previous": "前の商品",
       "next": "次の商品",
       "close": "商品詳細を閉じる",

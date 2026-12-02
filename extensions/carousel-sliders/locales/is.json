@@ -51,6 +51,7 @@
       "view_product": "Skoða vöru"
     },
     "controls": {
+      "auto_rotation": "Sjálfvirk snúningur",
       "previous": "Fyrri vara",
       "next": "Næsta vara",
       "close": "Lokaðu vöruupplýsingum",

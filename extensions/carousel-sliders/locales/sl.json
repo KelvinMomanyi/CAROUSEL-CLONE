@@ -51,6 +51,7 @@
       "view_product": "Prikaži izdelek"
     },
     "controls": {
+      "auto_rotation": "Samodejno vrtenje",
       "previous": "Prejšnji izdelek",
       "next": "Naslednji izdelek",
       "close": "Zapri podrobnosti o izdelku",

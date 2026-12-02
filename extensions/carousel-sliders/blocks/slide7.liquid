@@ -1,20 +1,27 @@
 {%render 'analytics'%}{%-assign s=block.settings-%}{%liquid
 assign id='slider-09-'|append:block.id
 assign source = s.collection_source | default: 'automatic'
-capture collection_handle
-  render 'carousel-collection-handle', source: source, selected_collection: s.selected_collection
-endcapture
-assign c = collections[collection_handle]
+assign c = collections.all
+if source == 'selected'
+  assign c = s.selected_collection
+elsif source == 'automatic'
+  for candidate in collections
+    if candidate.products_count > 0
+      assign c = candidate
+      break
+    endif
+  endfor
+endif
 assign m=s.products_limit|default:3
 assign d=s.products_display_mode|default:'limited'
 assign n=m
 if d=='all'
 assign n=c.products_count|default:c.products.size|at_most:8
 endif%}{%if app.metafields.billing.pro_access%}
-{% render 'carousel-collection-status', block: block, collection: c, source: source %}
-{%if c!=blank and c.products_count>0%}<div id="{{id}}" class="slider-09-root{% render 'carousel-typography-classes', s: s %}" {% render 'carousel-layout-attributes', block: block, layout: 'slider-09' %} style="
---s09-height:{{s.section_height|escape}};{%render 'carousel-style-vars',s:s%}
-" {{block.shopify_attributes}}><div class="carousel"><div class="list">{%for p in c.products limit:n%}{%assign v=p.selected_or_first_available_variant%}{%assign mod=forloop.index0|modulo:3%}{%case mod%}{%when 0%}{%assign bg=s.color_1%}{%when 1%}{%assign bg=s.color_2%}{%else%}{%assign bg=s.color_3%}{%endcase%}<div class="item{%if forloop.first%} active{%endif%}"
+{%render 'collection-status', block:block, collection:c, source:source%}
+{%if c.products_count>0%}
+{%capture attrs%}{%render 'layout-attributes',block:block,layout:'slider-09'%}{%endcapture%}
+<div id="{{id}}"  {{attrs|strip_html}}  {{block.shopify_attributes}}><div class="carousel"><div class="list">{%for p in c.products limit:n%}{%assign v=p.selected_or_first_available_variant%}{%assign mod=forloop.index0|modulo:3%}{%case mod%}{%when 0%}{%assign bg=s.color_1%}{%when 1%}{%assign bg=s.color_2%}{%else%}{%assign bg=s.color_3%}{%endcase%}<div class="item{%if forloop.first%} active{%endif%}"
 data-title="{{p.title|escape}}"
 style="--img-src:{%if p.featured_image%}url('{{p.featured_image|image_url:width:1200}}'){%else%}none{%endif%};--bg-color:{{bg}};"><div class="content"><div class="image"><div class="image-mask"></div>{%if p.featured_image%}
 {{p.featured_image|image_url:width:800|image_tag:widths:'240,480,800',sizes:'(max-width:767px) 260px,360px',loading:'lazy',class:'creative-product-img',alt:p.featured_image.alt|default:p.title}}

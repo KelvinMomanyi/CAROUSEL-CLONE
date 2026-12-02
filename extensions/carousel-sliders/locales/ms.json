@@ -51,6 +51,7 @@
       "view_product": "Lihat produk"
     },
     "controls": {
+      "auto_rotation": "Putaran automatik",
       "previous": "Produk sebelumnya",
       "next": "Produk seterusnya",
       "close": "Tutup butiran produk",

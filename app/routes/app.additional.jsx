@@ -62,8 +62,9 @@ export default function ThemeSetupPage() {
 
       <s-section heading="Theme compatibility">
         <s-banner tone="info" heading="Online Store 2.0 required">
-          App blocks work with JSON templates and sections that support app blocks. The library adds
-          full-width components to Shopify&apos;s Apps section for broad theme compatibility.
+          Add a carousel to a JSON page template through Shopify&apos;s Apps section. For a vintage
+          theme such as Debut, add the block to an Online Store 2.0 draft theme, preview it, and
+          publish the draft when it&apos;s ready.
         </s-banner>
       </s-section>
 

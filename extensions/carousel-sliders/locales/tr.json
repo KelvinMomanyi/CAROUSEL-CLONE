@@ -51,6 +51,7 @@
       "view_product": "Ürünü görüntüle"
     },
     "controls": {
+      "auto_rotation": "Otomatik döndürme",
       "previous": "Önceki ürün",
       "next": "Sonraki ürün",
       "close": "Ürün ayrıntılarını kapat",

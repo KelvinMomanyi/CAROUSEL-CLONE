@@ -51,6 +51,7 @@
       "view_product": "Termék megtekintése"
     },
     "controls": {
+      "auto_rotation": "Automatikus forgatás",
       "previous": "Előző termék",
       "next": "Következő termék",
       "close": "Zárja be a termék részleteit",

@@ -51,6 +51,7 @@
       "view_product": "Vis produkt"
     },
     "controls": {
+      "auto_rotation": "Autorotation",
       "previous": "Forrige produkt",
       "next": "Næste produkt",
       "close": "Luk produktdetaljer",

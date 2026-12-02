@@ -1,27 +1,30 @@
 {%render 'analytics'%}{%-assign s=block.settings-%}{%liquid
 assign id='slider-13-'|append:block.id
 assign source = s.collection_source | default: 'automatic'
-capture collection_handle
-  render 'carousel-collection-handle', source: source, selected_collection: s.selected_collection
-endcapture
-assign c = collections[collection_handle]
+assign c = collections.all
+if source == 'selected'
+  assign c = s.selected_collection
+elsif source == 'automatic'
+  for candidate in collections
+    if candidate.products_count > 0
+      assign c = candidate
+      break
+    endif
+  endfor
+endif
 assign m=s.products_limit|default:8
 assign d=s.products_display_mode|default:'limited'
 assign n=m
 if d=='all'
 assign n=c.products_count|default:c.products.size|at_most:10
 endif%}{%if app.metafields.billing.pro_access%}
-{% render 'carousel-collection-status', block: block, collection: c, source: source %}
-{%if c!=blank and c.products_count>0%}<div
-id="{{id}}"
-class="slider-13-root{% render 'carousel-typography-classes', s: s %}"
+{%render 'collection-status', block:block, collection:c, source:source%}
+{%if c.products_count>0%}
+{%capture attrs%}{%render 'layout-attributes',block:block,layout:'slider-13'%}{%endcapture%}
+<div id="{{id}}"
 data-autoplay-speed="{{s.autoplay_speed|default:3}}"
-{% render 'carousel-layout-attributes', block: block, layout: 'slider-13' %}
-style="
---slider-13-height:{{s.section_height|default:'560px'|escape}};{%render 'carousel-style-vars',s:s%}
-"
-{{block.shopify_attributes}}
-><div class="slider">{%for p in c.products limit:n%}{%liquid
+{{attrs|strip_html}}
+{{block.shopify_attributes}}><div class="slider">{%for p in c.products limit:n%}{%liquid
 assign v=p.selected_or_first_available_variant%}<article class="item">
 <a href="{{p.url}}" class="item__media" aria-label="{{p.title|escape}}">
 {%if p.featured_image%}

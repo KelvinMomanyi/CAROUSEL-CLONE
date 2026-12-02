@@ -51,6 +51,7 @@
       "view_product": "Tazama bidhaa"
     },
     "controls": {
+      "auto_rotation": "Zungusha otomatiki",
       "previous": "Bidhaa iliyotangulia",
       "next": "Bidhaa inayofuata",
       "close": "Funga maelezo ya bidhaa",

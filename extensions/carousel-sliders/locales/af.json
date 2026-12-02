@@ -51,6 +51,7 @@
       "view_product": "Bekyk produk"
     },
     "controls": {
+      "auto_rotation": "Outo rotasie",
       "previous": "Vorige produk",
       "next": "Volgende produk",
       "close": "Maak produkbesonderhede toe",

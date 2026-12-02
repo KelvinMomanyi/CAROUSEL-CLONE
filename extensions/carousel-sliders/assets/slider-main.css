@@ -2,6 +2,7 @@
   height: min(var(--section-height, 700px), 100dvh);
   min-height: 360px;
   width: 100%;
+  touch-action: pan-y pinch-zoom;
   overflow: hidden;
   position: relative;
   font-family: var(--font-body-family, inherit);

@@ -51,6 +51,7 @@
       "view_product": "Peržiūrėti prekę"
     },
     "controls": {
+      "auto_rotation": "Automatinis sukimasis",
       "previous": "Ankstesnė prekė",
       "next": "Kita prekė",
       "close": "Uždarykite išsamią produkto informaciją",

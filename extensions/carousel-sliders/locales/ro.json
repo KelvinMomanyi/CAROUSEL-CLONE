@@ -51,6 +51,7 @@
       "view_product": "Vezi produsul"
     },
     "controls": {
+      "auto_rotation": "Rotire automată",
       "previous": "Produsul anterior",
       "next": "Produsul următor",
       "close": "Închideți detaliile produsului",

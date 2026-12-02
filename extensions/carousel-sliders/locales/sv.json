@@ -51,6 +51,7 @@
       "view_product": "Visa produkt"
     },
     "controls": {
+      "auto_rotation": "Autorotation",
       "previous": "Föregående produkt",
       "next": "Nästa produkt",
       "close": "Stäng produktdetaljer",

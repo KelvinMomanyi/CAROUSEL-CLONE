@@ -51,6 +51,7 @@
       "view_product": "مشاهده محصول"
     },
     "controls": {
+      "auto_rotation": "چرخش خودکار",
       "previous": "محصول قبلی",
       "next": "محصول بعدی",
       "close": "جزئیات محصول را ببندید",

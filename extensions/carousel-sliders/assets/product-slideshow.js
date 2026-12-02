@@ -29,6 +29,13 @@ class ProductSlideshow extends HTMLElement {
 		this.controller = new AbortController();
 		this.bind();
 		this.render();
+		const delay = this.number("autoplay", 0) * 1000;
+		if (delay && this.slides.length > 1 && this.dataset.autoplayScript) {
+			const { signal } = this.controller;
+			import(this.dataset.autoplayScript).then(({ startAutoplay }) => {
+				if (!signal.aborted) this.queueAutoplay = startAutoplay(this, delay, signal);
+			}).catch(() => {});
+		}
 
 		if (window.ResizeObserver) {
 			this.observer = new ResizeObserver(() => this.align());
@@ -39,6 +46,7 @@ class ProductSlideshow extends HTMLElement {
 	disconnectedCallback() {
 		this.controller?.abort();
 		this.observer?.disconnect();
+		this.queueAutoplay = null;
 		this.ready = false;
 	}
 
@@ -118,6 +126,7 @@ class ProductSlideshow extends HTMLElement {
 	setActive(index) {
 		this.active = index;
 		this.render();
+		this.queueAutoplay?.();
 	}
 
 	render() {

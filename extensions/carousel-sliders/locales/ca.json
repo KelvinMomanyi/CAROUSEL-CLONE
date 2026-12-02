@@ -51,6 +51,7 @@
       "view_product": "Mostra el producte"
     },
     "controls": {
+      "auto_rotation": "Rotació automàtica",
       "previous": "Producte anterior",
       "next": "Producte següent",
       "close": "Tanca els detalls del producte",

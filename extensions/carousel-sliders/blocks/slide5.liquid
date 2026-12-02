@@ -1,20 +1,27 @@
 {%render 'analytics'%}{%-assign s=block.settings-%}{%liquid
 assign id='slider-07-'|append:block.id
 assign source = s.collection_source | default: 'automatic'
-capture collection_handle
-  render 'carousel-collection-handle', source: source, selected_collection: s.selected_collection
-endcapture
-assign c = collections[collection_handle]
+assign c = collections.all
+if source == 'selected'
+  assign c = s.selected_collection
+elsif source == 'automatic'
+  for candidate in collections
+    if candidate.products_count > 0
+      assign c = candidate
+      break
+    endif
+  endfor
+endif
 assign m=s.products_limit|default:10
 assign d=s.products_display_mode|default:'limited'
 assign n=m
 if d=='all'
 assign n=c.products_count|default:c.products.size|at_most:16
 endif%}{%if app.metafields.billing.pro_access%}
-{% render 'carousel-collection-status', block: block, collection: c, source: source %}
-{%if c!=blank and c.products_count>0%}<div id="{{id}}" class="slider-07-root{% render 'carousel-typography-classes', s: s %}" {{block.shopify_attributes}} {% render 'carousel-layout-attributes', block: block, layout: 'slider-07' %} data-slider-07-root data-add-label="{{'carousel.actions.add_to_cart'|t|escape}}" data-sold-label="{{'carousel.actions.sold_out'|t|escape}}" data-options-label="{{'carousel.actions.choose_options'|t|escape}}" style="
---bg-color:{{s.bg_color|default:'#0b0c10'}};--bg-image-opacity:{{s.bg_image_opacity|divided_by:100.0|default:1}};--bg-image-blur:{{s.bg_image_blur|default:0}}px;--3d-perspective:{{s.perspective_3d|default:1000}}px;--3d-tilt:{{s.tilt_3d|default:-22}}deg;--3d-radius:{{s.radius_3d|default:420}}px;--slider-07-section-height:{{s.section_height|default:'700px'|escape}};{%if s.ambient_image!=blank%}--slider-07-ambient-image:url({{s.ambient_image|image_url:width:2200}});{%endif%}{%render 'carousel-style-vars',s:s%}
-">{%if s.bg_image!=blank%}<div class="main-bg-overlay" style="background-image:url({{s.bg_image|image_url:width:2200}});background-size:{{s.bg_image_size|default:'cover'}};"></div>{%endif%}<div class="banner"><div class="slider" style="--quantity:{{n}}">{%for p in c.products limit:n%}{%assign v=p.selected_or_first_available_variant%}<div class="item" style="--position:{{forloop.index}}"
+{%render 'collection-status', block:block, collection:c, source:source%}
+{%if c.products_count>0%}
+{%capture attrs%}{%render 'layout-attributes',block:block,layout:'slider-07'%}{%endcapture%}
+<div id="{{id}}"  {{block.shopify_attributes}} {{attrs|strip_html}} data-slider-07-root data-add-label="{{'carousel.actions.add_to_cart'|t|escape}}" data-sold-label="{{'carousel.actions.sold_out'|t|escape}}" data-options-label="{{'carousel.actions.choose_options'|t|escape}}">{%if s.bg_image!=blank%}<div class="main-bg-overlay" style="background-image:url({{s.bg_image|image_url:width:2200}});background-size:{{s.bg_image_size|default:'cover'}};"></div>{%endif%}<div class="banner"><div class="slider" style="--quantity:{{n}}">{%for p in c.products limit:n%}{%assign v=p.selected_or_first_available_variant%}<div class="item" style="--position:{{forloop.index}}"
 data-image="{%if p.featured_image%}{{p.featured_image|image_url:width:900}}{%endif%}"
 data-title="{{p.title|escape}}"
 data-price="{{v.price|money_with_currency|escape}}"

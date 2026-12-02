@@ -1,0 +1,723 @@
+{
+  "pages": [
+    {
+      "name": "Dawn draft",
+      "id": "177238245679",
+      "section": "carousel_audit_20261129",
+      "blocks": 17,
+      "width": 390,
+      "status": 200,
+      "path": "/",
+      "shopifyThemeId": 177238245679,
+      "title": "NewSliderApp",
+      "htmlLang": "en",
+      "strictPasswordWall": false,
+      "shopifySectionIds": [
+        "shopify-section-template--24415520358703__carousel_audit_20261129"
+      ],
+      "wrapperId": "shopify-section-template--24415520358703__carousel_audit_20261129",
+      "wrappers": [
+        {
+          "id": "shopify-block-AdVFPVy9qMVlDQmxMZ__audit_0",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AL1JVSjdEL2V0R2o2c__audit_1",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AZlI4eFZheG1TTjNVQ__audit_2",
+          "children": 2,
+          "text": "Spring / Summer 2026Made for the long way homeLightweight layers and quiet details for the moments between here and there.\nShop the collecti"
+        },
+        {
+          "id": "shopify-block-ATDVwc0dNSFlSdmRmW__audit_3",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-Aejk5TTErWm9nZTdkN__audit_4",
+          "children": 2,
+          "text": "Loved in the wild★★★★★“The quality is obvious the second you hold it. It feels considered, useful and made to last.”Amara K. · Verified buye"
+        },
+        {
+          "id": "shopify-block-AaGlrK1Bqd1ZScG1we__audit_5",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AVGY2WS90d1dtd0ZPZ__audit_6",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AMFBoVVlqeVBjT1RzM__audit_7",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ASy9NSFo3eDJzckk3R__audit_8",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AdXZ0dW9aS21ibWlpK__audit_9",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ATVRZZmtUWUk1N28ya__audit_10",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ANmtrbDA1ZkM4ZGNyM__audit_11",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AWEpySHJRamZaVHgvR__audit_12",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AbXA0dTgwL25QRUIrT__audit_13",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AWnlKbkEvdUxQRjFaO__audit_14",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ASjR6RE9hSitvVVdJM__audit_15",
+          "children": 2,
+          "text": "Shop the sceneA weekend, well consideredPair campaign imagery with direct paths to the products inside it."
+        },
+        {
+          "id": "shopify-block-ATzRBcUNIangzSW5yT__audit_16",
+          "children": 2,
+          "text": "Curated highlightsHover to discover every angleHover, focus or tap to expand each story in the gallery.\n\n\n\n\n\n\n01Silhouette\n\n\n\n\n\n\n\n02Material"
+        }
+      ],
+      "roots": [
+        {
+          "layout": "animated_hero",
+          "width": 390,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "testimonials",
+          "width": 390,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "shoppable_gallery",
+          "width": 390,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "div",
+          "width": 350,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "image_reveal",
+          "width": 390,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        }
+      ],
+      "liquidErrors": [],
+      "assets": [
+        {
+          "name": "motion-sections.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "product-slideshow.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-main.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-11-cards.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-06.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-10.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-13.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-07.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-03-aerphone.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-12.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-09.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "product-slideshow.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-main.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-helix.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "carousel-analytics.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "aovboost-sdk.js",
+          "release": "ai-agent-21-90",
+          "status": 200
+        },
+        {
+          "name": "slider-11-cards.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-09.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-10.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-03-aerphone.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-hover-accordion.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-12.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-13.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-depth-story.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-07.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-sections.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-06.js",
+          "release": "slide-extension-54",
+          "status": 200
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "Dawn draft",
+      "id": "177238245679",
+      "section": "carousel_audit_20261129",
+      "blocks": 17,
+      "width": 1440,
+      "status": 200,
+      "path": "/",
+      "shopifyThemeId": 177238245679,
+      "title": "NewSliderApp",
+      "htmlLang": "en",
+      "strictPasswordWall": false,
+      "shopifySectionIds": [
+        "shopify-section-template--24415520358703__carousel_audit_20261129"
+      ],
+      "wrapperId": "shopify-section-template--24415520358703__carousel_audit_20261129",
+      "wrappers": [
+        {
+          "id": "shopify-block-AdVFPVy9qMVlDQmxMZ__audit_0",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AL1JVSjdEL2V0R2o2c__audit_1",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AZlI4eFZheG1TTjNVQ__audit_2",
+          "children": 2,
+          "text": "Spring / Summer 2026Made for the long way homeLightweight layers and quiet details for the moments between here and there.\nShop the collecti"
+        },
+        {
+          "id": "shopify-block-ATDVwc0dNSFlSdmRmW__audit_3",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-Aejk5TTErWm9nZTdkN__audit_4",
+          "children": 2,
+          "text": "Loved in the wild★★★★★“The quality is obvious the second you hold it. It feels considered, useful and made to last.”Amara K. · Verified buye"
+        },
+        {
+          "id": "shopify-block-AaGlrK1Bqd1ZScG1we__audit_5",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AVGY2WS90d1dtd0ZPZ__audit_6",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AMFBoVVlqeVBjT1RzM__audit_7",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ASy9NSFo3eDJzckk3R__audit_8",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AdXZ0dW9aS21ibWlpK__audit_9",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ATVRZZmtUWUk1N28ya__audit_10",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ANmtrbDA1ZkM4ZGNyM__audit_11",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AWEpySHJRamZaVHgvR__audit_12",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AbXA0dTgwL25QRUIrT__audit_13",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AWnlKbkEvdUxQRjFaO__audit_14",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-ASjR6RE9hSitvVVdJM__audit_15",
+          "children": 2,
+          "text": "Shop the sceneA weekend, well consideredPair campaign imagery with direct paths to the products inside it."
+        },
+        {
+          "id": "shopify-block-ATzRBcUNIangzSW5yT__audit_16",
+          "children": 2,
+          "text": "Curated highlightsHover to discover every angleHover, focus or tap to expand each story in the gallery.\n\n\n\n\n\n\n01Silhouette\n\n\n\n\n\n\n\n02Material"
+        }
+      ],
+      "roots": [
+        {
+          "layout": "animated_hero",
+          "width": 1440,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "testimonials",
+          "width": 1440,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "shoppable_gallery",
+          "width": 1440,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "div",
+          "width": 1280,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        },
+        {
+          "layout": "image_reveal",
+          "width": 1440,
+          "forms": 0,
+          "placeholder": 0,
+          "hotspots": 0
+        }
+      ],
+      "liquidErrors": [],
+      "assets": [
+        {
+          "name": "product-slideshow.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-sections.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-main.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-09.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-07.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-11-cards.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-13.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-12.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-10.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-03-aerphone.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-06.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-helix.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "product-slideshow.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-main.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-sections.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-hover-accordion.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-03-aerphone.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-13.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-depth-story.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "aovboost-sdk.js",
+          "release": "ai-agent-21-90",
+          "status": 200
+        },
+        {
+          "name": "slider-10.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "carousel-analytics.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-07.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-12.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-09.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-06.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-11-cards.js",
+          "release": "slide-extension-54",
+          "status": 200
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "Velour QA copy",
+      "id": "190545461551",
+      "section": "carousel_live_compat_qa",
+      "blocks": 3,
+      "width": 390,
+      "status": 200,
+      "path": "/",
+      "shopifyThemeId": 190545461551,
+      "title": "NewSliderApp",
+      "htmlLang": "en",
+      "strictPasswordWall": false,
+      "shopifySectionIds": [
+        "shopify-section-template--28138811326767__carousel_live_compat_qa"
+      ],
+      "wrapperId": "shopify-section-template--28138811326767__carousel_live_compat_qa",
+      "wrappers": [
+        {
+          "id": "shopify-block-AR0JWZ3lIUFlwaTAxM__carousel_suite_main",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AZ2x3RFpsUWZsSjNHS__carousel_suite_slideshow",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AMFBzVW5vSDJWSzRtV__carousel_suite_3d",
+          "children": 1,
+          "text": ""
+        }
+      ],
+      "roots": [],
+      "liquidErrors": [],
+      "assets": [
+        {
+          "name": "slider-main.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-sections.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "product-slideshow.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "product-slideshow.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-main.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-helix.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "carousel-analytics.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "aovboost-sdk.js",
+          "release": "ai-agent-21-90",
+          "status": 200
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "Velour QA copy",
+      "id": "190545461551",
+      "section": "carousel_live_compat_qa",
+      "blocks": 3,
+      "width": 1440,
+      "status": 200,
+      "path": "/",
+      "shopifyThemeId": 190545461551,
+      "title": "NewSliderApp",
+      "htmlLang": "en",
+      "strictPasswordWall": false,
+      "shopifySectionIds": [
+        "shopify-section-template--28138811326767__carousel_live_compat_qa"
+      ],
+      "wrapperId": "shopify-section-template--28138811326767__carousel_live_compat_qa",
+      "wrappers": [
+        {
+          "id": "shopify-block-AR0JWZ3lIUFlwaTAxM__carousel_suite_main",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AZ2x3RFpsUWZsSjNHS__carousel_suite_slideshow",
+          "children": 1,
+          "text": ""
+        },
+        {
+          "id": "shopify-block-AMFBzVW5vSDJWSzRtV__carousel_suite_3d",
+          "children": 1,
+          "text": ""
+        }
+      ],
+      "roots": [],
+      "liquidErrors": [],
+      "assets": [
+        {
+          "name": "product-slideshow.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-sections.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-main.css",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "slider-main.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "product-slideshow.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "motion-helix.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "carousel-analytics.js",
+          "release": "slide-extension-54",
+          "status": 200
+        },
+        {
+          "name": "aovboost-sdk.js",
+          "release": "ai-agent-21-90",
+          "status": 200
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "observationTime": "2026-12-01T14:39:46.040Z"
+}

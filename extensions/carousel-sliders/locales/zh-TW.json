@@ -51,6 +51,7 @@
       "view_product": "查看商品"
     },
     "controls": {
+      "auto_rotation": "自動旋轉",
       "previous": "上一件商品",
       "next": "下一件商品",
       "close": "關閉商品詳情",

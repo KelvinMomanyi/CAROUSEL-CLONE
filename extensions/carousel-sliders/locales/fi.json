@@ -51,6 +51,7 @@
       "view_product": "Näytä tuote"
     },
     "controls": {
+      "auto_rotation": "Automaattinen kierto",
       "previous": "Edellinen tuote",
       "next": "Seuraava tuote",
       "close": "Sulje tuotetiedot",

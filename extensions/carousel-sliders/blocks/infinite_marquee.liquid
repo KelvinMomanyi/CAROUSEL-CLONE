@@ -1,19 +1,23 @@
 {%render 'analytics'%}{%-assign s=block.settings-%}{%liquid
-assign source = 'automatic'
-if s.collection != blank
-  assign source = 'selected'
+assign c = s.collection
+assign source = 'selected'
+if c == blank
+  assign source = 'automatic'
+  assign c = collections.all
+  for candidate in collections
+    if candidate.products_count > 0
+      assign c = candidate
+      break
+    endif
+  endfor
 endif
-capture collection_handle
-  render 'carousel-collection-handle', source: source, selected_collection: s.collection
-endcapture
-assign c = collections[collection_handle]
 if s.direction=='right'
 assign marquee_direction='reverse'
 else
 assign marquee_direction='normal'
 endif%}
-{% render 'carousel-collection-status', block: block, collection: c, source: source %}
-{% if c != blank and c.products_count > 0 %}
+{%render 'collection-status', block:block, collection:c, source:source%}
+{%if c.products_count>0%}
 <section
 data-carousel-root
 data-carousel-layout="infinite_marquee"

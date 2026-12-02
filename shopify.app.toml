@@ -45,6 +45,9 @@ url = "https://carousel-slider.onrender.com/proxy"
 subpath = "carousel"
 prefix = "apps"
 
+[network_access]
+allowed_sources = []
+
 [build]
 automatically_update_urls_on_dev = false
 

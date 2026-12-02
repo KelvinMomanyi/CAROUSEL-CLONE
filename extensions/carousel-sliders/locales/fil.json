@@ -51,6 +51,7 @@
       "view_product": "Tingnan ang produkto"
     },
     "controls": {
+      "auto_rotation": "Awtomatikong pag-ikot",
       "previous": "Nakaraang produkto",
       "next": "Susunod na produkto",
       "close": "Isara ang mga detalye ng produkto",

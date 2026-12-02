@@ -1,24 +1,30 @@
 {%render 'analytics'%}{%-assign s=block.settings-%}{%liquid
 assign id='slider-10-'|append:block.id
 assign source = s.collection_source | default: 'automatic'
-capture collection_handle
-  render 'carousel-collection-handle', source: source, selected_collection: s.selected_collection
-endcapture
-assign c = collections[collection_handle]
+assign c = collections.all
+if source == 'selected'
+  assign c = s.selected_collection
+elsif source == 'automatic'
+  for candidate in collections
+    if candidate.products_count > 0
+      assign c = candidate
+      break
+    endif
+  endfor
+endif
 assign m=s.products_limit|default:3
 assign d=s.products_display_mode|default:'limited'
 assign n=m
 if d=='all'
 assign n=c.products_count|default:c.products.size|at_most:8
 endif%}{%if app.metafields.billing.pro_access%}
-{% render 'carousel-collection-status', block: block, collection: c, source: source %}
-{%if c!=blank and c.products_count>0%}<div
-id="{{id}}"
-class="slider-10-root gradient{% render 'carousel-typography-classes', s: s %}" data-block-id="{{block.id}}"
-{% render 'carousel-layout-attributes', block: block, layout: 'slider-10' %}
-style="{%render 'carousel-color-variables',s:s%}--s10-height:{{s.section_height|escape}};"
-{{block.shopify_attributes}}
-><div class="container"><div id="slide-{{block.id}}">{%for p in c.products limit:n%}{%assign v=p.selected_or_first_available_variant%}<div class="item"><div class="image">{%if p.featured_image%}
+{%render 'collection-status', block:block, collection:c, source:source%}
+{%if c.products_count>0%}
+{%capture attrs%}{%render 'layout-attributes',block:block,layout:'slider-10'%}{%endcapture%}
+<div id="{{id}}"
+data-block-id="{{block.id}}"
+{{attrs|strip_html}}
+{{block.shopify_attributes}}><div class="container"><div id="slide-{{block.id}}">{%for p in c.products limit:n%}{%assign v=p.selected_or_first_available_variant%}<div class="item"><div class="image">{%if p.featured_image%}
 {{p.featured_image|image_url:width:1400|image_tag:widths:'360,640,960,1400',sizes:'(max-width:560px) 80vw,55vw',loading:'lazy',alt:p.featured_image.alt|default:p.title}}
 {%else%}
 {{'product-1'|placeholder_svg_tag:'product-image-placeholder'}}
