@@ -202,8 +202,6 @@
   "iy": "Upana wa ukingo",
   "ja": "Rangi ya lebo",
   "jb": "Matunzio ya bidhaa zinazoweza kununuliwa",
-  "jf": "Bidhaa zilizounganishwa na vitone vya ununuzi",
-  "jg": "Picha kuu",
   "jh": "Nafasi ya mlalo ya kitone cha ununuzi",
   "ji": "Nafasi ya wima ya kitone cha ununuzi",
   "jl": "Nafasi kati ya picha za matunzio",
@@ -247,5 +245,8 @@
   "color1": "Rangi ya 1",
   "color2": "Rangi ya 2",
   "color3": "Rangi ya 3",
-  "quote": "Nukuu ya mteja"
+  "quote": "Nukuu ya mteja",
+  "product_1": "Bidhaa ya kwanza",
+  "product_2": "Bidhaa ya pili",
+  "product_3": "Bidhaa ya tatu"
 }

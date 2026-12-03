@@ -29,26 +29,35 @@ export default function ThemeSetupPage() {
             <s-box padding="base" border="base" borderRadius="base">
               <s-stack direction="block" gap="small-200">
                 <s-badge tone="info">Step 2</s-badge>
-                <s-heading>Pick a page</s-heading>
-                <s-paragraph>Select home, product, collection or custom page.</s-paragraph>
+              <s-heading>Connect your content</s-heading>
+                <s-paragraph>Open the section in the editor sidebar. Select your collection, products, or images and check that they appear.</s-paragraph>
               </s-stack>
             </s-box>
             <s-box padding="base" border="base" borderRadius="base">
               <s-stack direction="block" gap="small-200">
                 <s-badge tone="info">Step 3</s-badge>
-                <s-heading>Add to theme</s-heading>
-                <s-paragraph>The native theme editor opens with the block prepared.</s-paragraph>
+                <s-heading>Position and save</s-heading>
+                <s-paragraph>Drag the section into place, check the mobile preview, and click Save in Shopify.</s-paragraph>
               </s-stack>
             </s-box>
             <s-box padding="base" border="base" borderRadius="base">
               <s-stack direction="block" gap="small-200">
                 <s-badge tone="success">Step 4</s-badge>
-                <s-heading>Customise and save</s-heading>
-                <s-paragraph>Connect content, drag into place, preview and publish.</s-paragraph>
+                <s-heading>Check your storefront</s-heading>
+                <s-paragraph>Open the storefront or draft preview. Test the images, navigation, and product links, then return to the app to confirm setup.</s-paragraph>
               </s-stack>
             </s-box>
           </s-grid>
         </s-stack>
+      </s-section>
+
+      <s-section heading="If your section is empty">
+        <s-unordered-list>
+          <s-list-item>For a product slider, choose All products or select a collection with products available to the Online Store sales channel.</s-list-item>
+          <s-list-item>For Shoppable Gallery, choose a product in each of its three product fields. For image sections, select the required images.</s-list-item>
+          <s-list-item>For product, collection, and custom pages, check that the storefront page uses the template you edited.</s-list-item>
+          <s-list-item>For a Pro section, check your trial or subscription status on the Pricing page. You can start with the free Carousel Slider.</s-list-item>
+        </s-unordered-list>
       </s-section>
 
       <s-section heading="What you edit in Shopify">
@@ -70,8 +79,9 @@ export default function ThemeSetupPage() {
 
       <s-section slot="aside" heading="Good to know">
         <s-paragraph>
-          Clicking Add to theme only prepares the block in the editor. Nothing is published until
-          you save the theme.
+          Clicking Add to theme prepares the block in the editor. Saving a published theme changes
+          your live storefront. Saving a draft changes the draft only; publish it from Online Store
+          → Themes when you are ready. The checklist on the library page saves your setup progress.
         </s-paragraph>
       </s-section>
     </s-page>

@@ -202,8 +202,6 @@
   "iy": "Širina roba",
   "ja": "Barva etikete",
   "jb": "Galerija izdelkov, ki jih je mogoče kupiti",
-  "jf": "Hotspot izdelki",
-  "jg": "Prikazana slika",
   "jh": "Vodoravni položaj vroče točke",
   "ji": "Navpični položaj vroče točke",
   "jl": "Vrzel med galerijskimi slikami",
@@ -247,5 +245,8 @@
   "color1": "Barva 1",
   "color2": "Barva 2",
   "color3": "Barva 3",
-  "quote": "Citat pričevanja"
+  "quote": "Citat pričevanja",
+  "product_1": "Prvi izdelek",
+  "product_2": "Drugi izdelek",
+  "product_3": "Tretji izdelek"
 }

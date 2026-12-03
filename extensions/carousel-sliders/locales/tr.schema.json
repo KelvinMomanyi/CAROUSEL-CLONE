@@ -202,8 +202,6 @@
   "iy": "Kenar genişliği",
   "ja": "Etiket rengi",
   "jb": "Alışveriş yapılabilir ürün galerisi",
-  "jf": "Hotspot ürünleri",
-  "jg": "Öne çıkan görsel",
   "jh": "Sıcak nokta yatay konumu",
   "ji": "Sıcak nokta dikey konumu",
   "jl": "Galeri görselleri arasındaki boşluk",
@@ -247,5 +245,8 @@
   "color1": "Renk 1",
   "color2": "Renk 2",
   "color3": "Renk 3",
-  "quote": "Tanıklık alıntısı"
+  "quote": "Tanıklık alıntısı",
+  "product_1": "Birinci ürün",
+  "product_2": "İkinci ürün",
+  "product_3": "Üçüncü ürün"
 }

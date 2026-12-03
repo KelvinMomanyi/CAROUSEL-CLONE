@@ -45,6 +45,7 @@ export function normalizeAnalyticsEvent(event, shop) {
     shop,
     blockName: clean(event.blockName, 64) || "unknown",
     eventType: event.type,
+    surface: event.surface === "live" ? "live" : event.surface === "preview" ? "preview" : "unknown",
     productId: clean(event.productId, 128),
     variantId: clean(event.variantId, 128),
     pageUrl: clean(event.pageUrl, 512),

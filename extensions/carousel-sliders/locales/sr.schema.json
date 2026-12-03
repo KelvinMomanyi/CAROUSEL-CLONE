@@ -202,8 +202,6 @@
   "iy": "Širina ivice",
   "ja": "Boja etikete",
   "jb": "Galerija proizvoda za kupovinu",
-  "jf": "Hotspot proizvodi",
-  "jg": "Istaknuta slika",
   "jh": "Hotspot horizontalni položaj",
   "ji": "Vertikalni položaj žarišta",
   "jl": "Jaz između slika u galeriji",
@@ -247,5 +245,8 @@
   "color1": "Boja 1",
   "color2": "Boja 2",
   "color3": "Boja 3",
-  "quote": "Citat iz svedočanstva"
+  "quote": "Citat iz svedočanstva",
+  "product_1": "Први производ",
+  "product_2": "Други производ",
+  "product_3": "Трећи производ"
 }

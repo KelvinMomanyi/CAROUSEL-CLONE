@@ -202,8 +202,6 @@
   "iy": "Élszélesség",
   "ja": "Címke színe",
   "jb": "Vásárolható termékgaléria",
-  "jf": "Hotspot termékek",
-  "jg": "Kiemelt kép",
   "jh": "Hotspot vízszintes helyzete",
   "ji": "Hotspot függőleges helyzete",
   "jl": "Hézag a galéria képei között",
@@ -247,5 +245,8 @@
   "color1": "1. szín",
   "color2": "2. szín",
   "color3": "3. szín",
-  "quote": "Ajánló idézet"
+  "quote": "Ajánló idézet",
+  "product_1": "Első termék",
+  "product_2": "Második termék",
+  "product_3": "Harmadik termék"
 }

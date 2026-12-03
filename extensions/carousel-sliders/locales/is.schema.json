@@ -202,8 +202,6 @@
   "iy": "Kantbreidd",
   "ja": "Litur merkimiða",
   "jb": "Vörugallerí sem hægt er að kaupa",
-  "jf": "Hotspot vörur",
-  "jg": "Valin mynd",
   "jh": "Lárétt staðsetning heitur reitur",
   "ji": "Lóðrétt staða heita reitsins",
   "jl": "Bil á milli myndasafns",
@@ -247,5 +245,8 @@
   "color1": "Litur 1",
   "color2": "Litur 2",
   "color3": "Litur 3",
-  "quote": "Vitnisburðartilvitnun"
+  "quote": "Vitnisburðartilvitnun",
+  "product_1": "Fyrsta vara",
+  "product_2": "Önnur vara",
+  "product_3": "Þriðja vara"
 }

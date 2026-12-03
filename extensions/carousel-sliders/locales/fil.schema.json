@@ -202,8 +202,6 @@
   "iy": "Lapad ng gilid",
   "ja": "Kulay ng label",
   "jb": "Nabibiling gallery ng produkto",
-  "jf": "Mga produkto ng Hotspot",
-  "jg": "Itinatampok na larawan",
   "jh": "Hotspot pahalang na posisyon",
   "ji": "Patayong posisyon ng hotspot",
   "jl": "Gap sa pagitan ng mga larawan sa gallery",
@@ -247,5 +245,8 @@
   "color1": "Kulay 1",
   "color2": "Kulay 2",
   "color3": "Kulay 3",
-  "quote": "Testimonial quote"
+  "quote": "Testimonial quote",
+  "product_1": "Unang produkto",
+  "product_2": "Ikalawang produkto",
+  "product_3": "Ikatlong produkto"
 }

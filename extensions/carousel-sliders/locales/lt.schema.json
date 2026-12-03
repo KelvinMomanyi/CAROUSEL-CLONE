@@ -202,8 +202,6 @@
   "iy": "Krašto plotis",
   "ja": "Etiketės spalva",
   "jb": "Perkamų prekių galerija",
-  "jf": "Hotspot prekės",
-  "jg": "Teminis vaizdas",
   "jh": "Hotspot horizontali padėtis",
   "ji": "Hotspot vertikali padėtis",
   "jl": "Tarpas tarp galerijos vaizdų",
@@ -247,5 +245,8 @@
   "color1": "1 spalva",
   "color2": "2 spalva",
   "color3": "3 spalva",
-  "quote": "Liudijimo citata"
+  "quote": "Liudijimo citata",
+  "product_1": "Pirmas produktas",
+  "product_2": "Antras produktas",
+  "product_3": "Trečias produktas"
 }

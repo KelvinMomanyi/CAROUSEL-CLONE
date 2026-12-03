@@ -202,8 +202,6 @@
   "iy": "Randbreedte",
   "ja": "Etiketkleur",
   "jb": "Koopbare produkgalery",
-  "jf": "Hotspot-produkte",
-  "jg": "Uitstalbeeld",
   "jh": "Hotspot horisontale posisie",
   "ji": "Hotspot vertikale posisie",
   "jl": "Gaping tussen galery beelde",
@@ -247,5 +245,8 @@
   "color1": "Kleur 1",
   "color2": "Kleur 2",
   "color3": "Kleur 3",
-  "quote": "Getuigskrif-aanhaling"
+  "quote": "Getuigskrif-aanhaling",
+  "product_1": "Eerste produk",
+  "product_2": "Tweede produk",
+  "product_3": "Derde produk"
 }

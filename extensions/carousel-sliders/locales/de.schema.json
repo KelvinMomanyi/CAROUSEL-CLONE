@@ -202,8 +202,6 @@
   "iy": "Randbreite",
   "ja": "Beschriftungsfarbe",
   "jb": "Shopping-Galerie",
-  "jf": "Produkte für interaktive Markierungen",
-  "jg": "Titelbild",
   "jh": "Horizontale Position der Markierung",
   "ji": "Vertikale Position der Markierung",
   "jl": "Abstand zwischen Galeriebildern",
@@ -247,5 +245,8 @@
   "color1": "Farbe 1",
   "color2": "Farbe 2",
   "color3": "Farbe 3",
-  "quote": "Zitat"
+  "quote": "Zitat",
+  "product_1": "Erstes Produkt",
+  "product_2": "Zweites Produkt",
+  "product_3": "Drittes Produkt"
 }

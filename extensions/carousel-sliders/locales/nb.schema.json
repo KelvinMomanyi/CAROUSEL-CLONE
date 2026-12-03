@@ -202,8 +202,6 @@
   "iy": "Kantbredde",
   "ja": "Etikettfarge",
   "jb": "Kjøpbart produktgalleri",
-  "jf": "Hotspot-produkter",
-  "jg": "Utvalgt bilde",
   "jh": "Hotspot horisontal posisjon",
   "ji": "Hotspot vertikal posisjon",
   "jl": "Gap mellom galleribilder",
@@ -247,5 +245,8 @@
   "color1": "Farge 1",
   "color2": "Farge 2",
   "color3": "Farge 3",
-  "quote": "Attestsitat"
+  "quote": "Attestsitat",
+  "product_1": "Første produkt",
+  "product_2": "Andre produkt",
+  "product_3": "Tredje produkt"
 }

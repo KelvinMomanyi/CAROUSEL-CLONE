@@ -202,8 +202,6 @@
   "iy": "Šířka okraje",
   "ja": "Barva štítku",
   "jb": "Nákupní galerie produktů",
-  "jf": "Hotspot produkty",
-  "jg": "Doporučený obrázek",
   "jh": "Horizontální poloha aktivního bodu",
   "ji": "Vertikální poloha aktivního bodu",
   "jl": "Mezera mezi obrazy galerie",
@@ -247,5 +245,8 @@
   "color1": "Barva 1",
   "color2": "Barva 2",
   "color3": "Barva 3",
-  "quote": "Citát svědectví"
+  "quote": "Citát svědectví",
+  "product_1": "První produkt",
+  "product_2": "Druhý produkt",
+  "product_3": "Třetí produkt"
 }

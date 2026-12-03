@@ -1,282 +1,22 @@
 /* eslint-disable react/prop-types */
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useLoaderData } from "react-router";
+import { useFetcher, useLoaderData } from "react-router";
 import {
   getBillingConfig,
   hasPremiumFeatureAccess,
   requireBilling,
 } from "../utils/billing.server";
 import libraryStyles from "../styles/motion-library.css?url";
+import { categories, components, componentGuidance, templates } from "../utils/component-library";
+import { getThemeId } from "../utils/theme-editor";
+import { loadOnboarding } from "../utils/onboarding.server";
+import SetupGuide from "../components/SetupGuide";
 
 export const links = () => [{ rel: "stylesheet", href: libraryStyles }];
 
-const templates = [
-  { value: "index", label: "Home page" },
-  { value: "product", label: "Product page" },
-  { value: "collection", label: "Collection page" },
-  { value: "page", label: "Custom page" },
-];
-
-const components = [
-  {
-    handle: "product-slideshow",
-    name: "Product slideshow",
-    eyebrow: "Best seller",
-    category: "Carousels",
-    description: "A focused product slideshow with thumbnails, variant controls, autoplay and quick add.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Light",
-    access: "Pro",
-    preview: "carousel",
-    palette: "citrus",
-  },
-  {
-    handle: "product_coverflow",
-    name: "3D product coverflow",
-    eyebrow: "Signature",
-    category: "Carousels",
-    description: "A dimensional centre-stage carousel with coverflow, stacked and editorial presets.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Balanced",
-    access: "Pro",
-    preview: "coverflow",
-    palette: "violet",
-  },
-  {
-    handle: "carousel_slider",
-    name: "Carousel Slider",
-    eyebrow: "New",
-    category: "Carousels",
-    description: "A cinematic full-bleed product slider with animated copy, thumbnails and progress tracking.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Balanced",
-    access: "Free",
-    preview: "editorial",
-    palette: "ember",
-  },
-  {
-    handle: "carousel_aerphone",
-    name: "Carousel: Aerphone",
-    eyebrow: "3D detail",
-    category: "Carousels",
-    description: "A layered product presentation pairing a dimensional hero card with detailed specifications.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection + details",
-    performance: "Balanced",
-    access: "Pro",
-    preview: "aerphone",
-    palette: "steel",
-  },
-  {
-    handle: "carousel_swift",
-    name: "Carousel Swift Layout",
-    eyebrow: "Cinematic",
-    category: "Carousels",
-    description: "An edge-to-edge campaign carousel with dramatic image transitions and staggered product copy.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Balanced",
-    access: "Pro",
-    preview: "swift",
-    palette: "sunset",
-  },
-  {
-    handle: "carousel_orbit_ring",
-    name: "Carousel: Orbit Ring",
-    eyebrow: "Immersive",
-    category: "Carousels",
-    description: "A configurable 3D product ring with depth, tilt, keyboard navigation and touch rotation.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Rich",
-    access: "Pro",
-    preview: "orbit",
-    palette: "neon",
-  },
-  {
-    handle: "carousel_elegance",
-    name: "Carousel Elegance",
-    eyebrow: "Art direction",
-    category: "Carousels",
-    description: "A colorful masked-image carousel with fluid shapes and a refined split composition.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Balanced",
-    access: "Pro",
-    preview: "elegance",
-    palette: "meadow",
-  },
-  {
-    handle: "carousel_vanish",
-    name: "Carousel Vanish",
-    eyebrow: "Minimal",
-    category: "Carousels",
-    description: "A spacious product stage with blur-to-focus transitions and concise product specifications.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection + details",
-    performance: "Light",
-    access: "Pro",
-    preview: "vanish",
-    palette: "porcelain",
-  },
-  {
-    handle: "carousel_coverflow",
-    name: "Carousel: Coverflow",
-    eyebrow: "Depth",
-    category: "Carousels",
-    description: "An overlapping coverflow gallery that keeps the active product sharply in focus.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Balanced",
-    access: "Free",
-    preview: "coverflow-cards",
-    palette: "bronze",
-  },
-  {
-    handle: "carousel_card_stack",
-    name: "Carousel: Card Stack",
-    eyebrow: "Tactile",
-    category: "Carousels",
-    description: "A tactile deck of shuffling product cards with autoplay, swipe and quick purchase actions.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Balanced",
-    access: "Pro",
-    preview: "card-stack",
-    palette: "lilac",
-  },
-  {
-    handle: "carousel_modern",
-    name: "Carousel: Modern",
-    eyebrow: "Polished",
-    category: "Carousels",
-    description: "A modern glass-panel product showcase with animated gradients, thumbnails and progress.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Balanced",
-    access: "Pro",
-    preview: "modern",
-    palette: "plasma",
-  },
-  {
-    handle: "animated_hero",
-    name: "Split reveal hero",
-    eyebrow: "New",
-    category: "Heroes",
-    description: "A cinematic image hero with staggered copy, configurable overlay and two actions.",
-    templates: ["index", "collection", "page"],
-    content: "Image + copy",
-    performance: "Light",
-    access: "Free",
-    preview: "hero",
-    palette: "ocean",
-  },
-  {
-    handle: "infinite_marquee",
-    name: "Infinite product marquee",
-    eyebrow: "Popular",
-    category: "Products",
-    description: "A continuous product ribbon with pause-on-hover, direction and speed controls.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection",
-    performance: "Light",
-    access: "Free",
-    preview: "marquee",
-    palette: "coral",
-  },
-  {
-    handle: "product_story",
-    name: "Horizontal product story",
-    eyebrow: "Editorial",
-    category: "Products",
-    description: "A scrollable chapter layout that pairs product imagery with campaign storytelling.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Collection + copy",
-    performance: "Balanced",
-    access: "Pro",
-    preview: "story",
-    palette: "ink",
-  },
-  {
-    handle: "shoppable_gallery",
-    name: "Shoppable gallery",
-    eyebrow: "Conversion",
-    category: "Galleries",
-    description: "A three-product gallery with automatic product images, accessible plus hotspots, and mobile stacking.",
-    templates: ["index", "product", "collection", "page"],
-    content: "3 products",
-    performance: "Light",
-    access: "Pro",
-    preview: "gallery",
-    palette: "rose",
-  },
-  {
-    handle: "testimonials",
-    name: "Testimonial spotlight",
-    eyebrow: "Social proof",
-    category: "Conversion",
-    description: "A refined rotating quote feature with ratings, attribution and trust messaging.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Quotes",
-    performance: "Light",
-    access: "Free",
-    preview: "quotes",
-    palette: "sand",
-  },
-  {
-    handle: "image_reveal",
-    name: "Hover accordion",
-    eyebrow: "Storytelling",
-    category: "Galleries",
-    description: "A hover-to-expand media gallery for product stories, campaign imagery and editorial collections.",
-    templates: ["index", "product", "collection", "page"],
-    content: "Up to five images",
-    performance: "Light",
-    access: "Pro",
-    preview: "accordion",
-    palette: "mint",
-  },
-];
-
-const categories = ["All", "Carousels", "Heroes", "Products", "Galleries", "Conversion"];
-
-const liveBlockHandles = {
-  carousel_slider: "slider",
-  carousel_aerphone: "slide2",
-  carousel_swift: "slide4",
-  carousel_orbit_ring: "slide5",
-  carousel_elegance: "slide7",
-  carousel_vanish: "slide8",
-  carousel_coverflow: "slide9",
-  carousel_card_stack: "slide11",
-  carousel_modern: "slide12",
-};
-
-const componentGuidance = {
-  "product-slideshow": { bestFor: "Product discovery", interaction: "Click products" },
-  product_coverflow: { bestFor: "Featured collections", interaction: "Scroll or drag" },
-  carousel_slider: { bestFor: "Campaign storytelling", interaction: "Use the arrows" },
-  carousel_aerphone: { bestFor: "Feature-rich products", interaction: "Use the arrows" },
-  carousel_swift: { bestFor: "Launch campaigns", interaction: "Use the arrows" },
-  carousel_orbit_ring: { bestFor: "Immersive collections", interaction: "Drag the ring" },
-  carousel_elegance: { bestFor: "Fashion and beauty", interaction: "Use the arrows" },
-  carousel_vanish: { bestFor: "Minimal product stories", interaction: "Use the arrows" },
-  carousel_coverflow: { bestFor: "Visual collections", interaction: "Use the arrows" },
-  carousel_card_stack: { bestFor: "Quick product browsing", interaction: "Swipe or use arrows" },
-  carousel_modern: { bestFor: "Premium collections", interaction: "Use the arrows" },
-  animated_hero: { bestFor: "Campaign entrances", interaction: "Animated reveal" },
-  infinite_marquee: { bestFor: "Trending products", interaction: "Hover to pause" },
-  product_story: { bestFor: "Editorial storytelling", interaction: "Scroll or drag" },
-  shoppable_gallery: { bestFor: "Product spotlights", interaction: "Select hotspots" },
-  testimonials: { bestFor: "Customer trust", interaction: "Select a quote" },
-  image_reveal: { bestFor: "Media storytelling", interaction: "Hover to expand" },
-};
-
 export const loader = async ({ request }) => {
-  const { session, billing } = await requireBilling(request);
+  const { session, billing, shop: storedShop } = await requireBilling(request);
+  const onboarding = await loadOnboarding(session.shop, storedShop.installDate);
 
   return {
     // @ts-ignore -- process is provided by the Node server runtime.
@@ -286,36 +26,9 @@ export const loader = async ({ request }) => {
     billing,
     billingConfig: getBillingConfig(),
     isPro: hasPremiumFeatureAccess(billing),
+    onboarding,
   };
 };
-
-function getThemeId(value) {
-  const input = value.trim();
-  if (!input) return "current";
-  if (/^\d+$/.test(input)) return input;
-
-  try {
-    const url = new URL(input);
-    if (url.protocol !== "https:") return null;
-    const adminPath = url.hostname === "admin.shopify.com"
-      ? /^\/store\/[^/]+\/themes\/(\d+)\/editor\/?$/
-      : /^\/admin\/themes\/(\d+)\/editor\/?$/;
-    if (url.hostname !== "admin.shopify.com" && !url.hostname.endsWith(".myshopify.com")) return null;
-    return url.pathname.match(adminPath)?.[1] || null;
-  } catch {
-    return null;
-  }
-}
-
-function createThemeEditorLink({ shop, apiKey, blockHandle, template, themeId }) {
-  const params = new URLSearchParams({
-    template,
-    addAppBlockId: `${apiKey}/${blockHandle}`,
-    target: "newAppsSection",
-  });
-
-  return `https://${shop}/admin/themes/${themeId}/editor?${params.toString()}`;
-}
 
 function ComponentPreview({ component }) {
   const guidance = componentGuidance[component.handle];
@@ -393,17 +106,11 @@ function PreviewModal({ component, onAfterHide }) {
   );
 }
 
-function ComponentCard({ component, template, themeId, shop, apiKey, isPro, onPreview }) {
+function ComponentCard({ component, template, themeId, apiKey, isPro, onPreview }) {
+  const fetcher = useFetcher();
   const supported = component.templates.includes(template);
   const locked = component.access === "Pro" && !isPro;
   const guidance = componentGuidance[component.handle];
-  const editorUrl = themeId && createThemeEditorLink({
-    shop,
-    apiKey,
-    blockHandle: liveBlockHandles[component.handle] || component.handle,
-    template,
-    themeId,
-  });
 
   return (
     <article className="component-card">
@@ -448,22 +155,24 @@ function ComponentCard({ component, template, themeId, shop, apiKey, isPro, onPr
           >
             Full preview
           </s-button>
-          <s-button
-            variant="primary"
-            href={locked ? "/app/pricing" : editorUrl || undefined}
-            target="_top"
-            disabled={!supported || (!locked && (!apiKey || !themeId))}
-          >
-            {locked ? "Upgrade to Pro" : "Add to theme"}
-          </s-button>
+          {locked ? <s-button variant="primary" href="/app/pricing">Upgrade to Pro</s-button> : (
+            <fetcher.Form method="post" action="/app/onboarding">
+              <input type="hidden" name="intent" value="open_editor" />
+              <input type="hidden" name="layout" value={component.handle} />
+              <input type="hidden" name="template" value={template} />
+              <input type="hidden" name="themeId" value={themeId || ""} />
+              <s-button variant="primary" type="submit" disabled={!supported || !apiKey || !themeId || fetcher.state !== "idle"}>Add to theme</s-button>
+            </fetcher.Form>
+          )}
         </div>
+        {fetcher.data?.error && <p role="alert" className="component-card__notice">{fetcher.data.error}</p>}
       </div>
     </article>
   );
 }
 
 export default function Index() {
-  const { apiKey, shop, billing, billingConfig, isPro } = useLoaderData();
+  const { apiKey, shop, billing, billingConfig, isPro, onboarding } = useLoaderData();
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
   const [template, setTemplate] = useState("index");
@@ -509,6 +218,7 @@ export default function Index() {
       <PreviewModal component={previewComponent} onAfterHide={() => setPreview(null)} />
 
       <div className="library-shell">
+        <SetupGuide progress={onboarding} shop={shop} isPro={isPro} onPreview={setPreview} />
         {billing.isDevStore ? (
           <s-banner heading="Development store" tone="info">
             All Pro components are unlocked while this store is on a Shopify development plan.

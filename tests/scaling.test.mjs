@@ -10,7 +10,7 @@ import * as policy from "../app/utils/billing-refresh.server.js";
 
 const trackerSource = readFileSync(new URL("../extensions/carousel-sliders/assets/carousel-analytics.js", import.meta.url), "utf8");
 
-function tracker({ beaconAccepted = true, fetchResponse = { ok: true }, consent = true } = {}) {
+function tracker({ beaconAccepted = true, fetchResponse = { ok: true }, consent = true, themeRole, previewMode = false, designMode = false, search = "" } = {}) {
   const timers = new Map();
   const events = {};
   const calls = [];
@@ -22,8 +22,8 @@ function tracker({ beaconAccepted = true, fetchResponse = { ok: true }, consent 
     querySelectorAll() { return []; },
   };
   const window = {
-    Shopify: { customerPrivacy: { analyticsProcessingAllowed: () => consent } },
-    location: { pathname: "/products/test" },
+    Shopify: { customerPrivacy: { analyticsProcessingAllowed: () => consent }, theme: { role: themeRole }, previewMode, designMode },
+    location: { pathname: "/products/test", search },
     crypto: { randomUUID() { return `00000000-0000-4000-8000-${String(++nextId).padStart(12, "0")}`; } },
     setTimeout(callback, delay) { const id = ++nextTimer; timers.set(id, { callback, delay }); return id; },
     clearTimeout(id) { timers.delete(id); },
@@ -31,7 +31,7 @@ function tracker({ beaconAccepted = true, fetchResponse = { ok: true }, consent 
     fetch(url, options) { calls.push({ kind: "fetch", url, body: JSON.parse(options.body) }); return Promise.resolve(fetchResponse); },
   };
   const context = {
-    window, document, Blob, WeakSet,
+    window, document, Blob, WeakSet, URLSearchParams,
     navigator: { sendBeacon(url, body) { calls.push({ kind: "beacon", url, body }); return beaconAccepted; } },
   };
   runInNewContext(trackerSource, context);
@@ -41,6 +41,22 @@ function tracker({ beaconAccepted = true, fetchResponse = { ok: true }, consent 
   };
   return { window, document, context, events, calls, timers, setConsent, api: window.__carouselAnalytics };
 }
+
+test("published storefront impressions are classified separately from previews and the editor", () => {
+  for (const [options, surface] of [
+    [{ themeRole: "main" }, "live"],
+    [{ themeRole: "unpublished" }, "preview"],
+    [{ themeRole: "main", search: "?preview_theme_id=123" }, "preview"],
+    [{ themeRole: "main", previewMode: true }, "preview"],
+    [{}, "preview"],
+  ]) {
+    const t = tracker(options);
+    t.api.track("impression", { blockName: "slider-main" });
+    t.api.flush();
+    assert.equal(t.calls[0].body.events[0].surface, surface);
+  }
+  assert.equal(tracker({ themeRole: "main", designMode: true }).api, undefined);
+});
 
 test("three interactions share one bounded batch and lifecycle hooks do not duplicate it", async () => {
   const t = tracker();

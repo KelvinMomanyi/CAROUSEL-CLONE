@@ -202,8 +202,6 @@
   "iy": "Latimea muchiei",
   "ja": "Culoarea etichetei",
   "jb": "Galerie de produse de cumpărături",
-  "jf": "Produse hotspot",
-  "jg": "Imagine prezentată",
   "jh": "Hotspot poziție orizontală",
   "ji": "Poziție verticală hotspot",
   "jl": "Diferența dintre imaginile din galerie",
@@ -247,5 +245,8 @@
   "color1": "Culoare 1",
   "color2": "Culoare 2",
   "color3": "Culoare 3",
-  "quote": "Citat de mărturie"
+  "quote": "Citat de mărturie",
+  "product_1": "Primul produs",
+  "product_2": "Al doilea produs",
+  "product_3": "Al treilea produs"
 }

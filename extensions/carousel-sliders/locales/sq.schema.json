@@ -202,8 +202,6 @@
   "iy": "Gjerësia e skajit",
   "ja": "Ngjyra e etiketës",
   "jb": "Galeria e produkteve që mund të blini",
-  "jf": "Produktet Hotspot",
-  "jg": "Imazhi i veçuar",
   "jh": "Hotspot pozicion horizontal",
   "ji": "Pozicioni vertikal i pikës së nxehtë",
   "jl": "Hendeku midis imazheve të galerisë",
@@ -247,5 +245,8 @@
   "color1": "Ngjyra 1",
   "color2": "Ngjyra 2",
   "color3": "Ngjyra 3",
-  "quote": "Citim dëshmues"
+  "quote": "Citim dëshmues",
+  "product_1": "Produkti i parë",
+  "product_2": "Produkti i dytë",
+  "product_3": "Produkti i tretë"
 }

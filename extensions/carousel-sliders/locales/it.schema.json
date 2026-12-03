@@ -202,8 +202,6 @@
   "iy": "Larghezza del bordo",
   "ja": "colore dell'etichetta",
   "jb": "Galleria con prodotti acquistabili",
-  "jf": "Prodotti hotspot",
-  "jg": "immagine caratteristica",
   "jh": "Posizione orizzontale Hotspot",
   "ji": "Posizione verticale hotspot",
   "jl": "Spazio tra le immagini della galleria",
@@ -247,5 +245,8 @@
   "color1": "colore 1",
   "color2": "colore 2",
   "color3": "colore 3",
-  "quote": "Citazione"
+  "quote": "Citazione",
+  "product_1": "Primo prodotto",
+  "product_2": "Secondo prodotto",
+  "product_3": "Terzo prodotto"
 }

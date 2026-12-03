@@ -202,8 +202,6 @@
   "iy": "Amplada de vora",
   "ja": "Color de l'etiqueta",
   "jb": "Galeria de productes que es poden comprar",
-  "jf": "Productes hotspot",
-  "jg": "Imatge destacada",
   "jh": "Hotspot posició horitzontal",
   "ji": "Posició vertical de hotspot",
   "jl": "Buit entre les imatges de la galeria",
@@ -247,5 +245,8 @@
   "color1": "Color 1",
   "color2": "Color 2",
   "color3": "Color 3",
-  "quote": "Cita testimonial"
+  "quote": "Cita testimonial",
+  "product_1": "Primer producte",
+  "product_2": "Segon producte",
+  "product_3": "Tercer producte"
 }

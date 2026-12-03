@@ -202,8 +202,6 @@
   "iy": "Malu platums",
   "ja": "Etiķetes krāsa",
   "jb": "Iepērkamo preču galerija",
-  "jf": "Hotspot firmas apraksts",
-  "jg": "Piedāvātais attēls",
   "jh": "Hotspot horizontālais stāvoklis",
   "ji": "Hotspot vertikālā pozīcija",
   "jl": "Atstarpe starp galerijas attēliem",
@@ -247,5 +245,8 @@
   "color1": "1. krāsa",
   "color2": "2. krāsa",
   "color3": "3. krāsa",
-  "quote": "Atsauksmes citāts"
+  "quote": "Atsauksmes citāts",
+  "product_1": "Pirmais produkts",
+  "product_2": "Otrais produkts",
+  "product_3": "Trešais produkts"
 }

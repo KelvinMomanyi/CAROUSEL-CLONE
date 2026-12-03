@@ -202,8 +202,6 @@
   "iy": "Edge width",
   "ja": "Label colour",
   "jb": "Shoppable gallery",
-  "jf": "Hotspot products",
-  "jg": "Feature image",
   "jh": "Hotspot horizontal position",
   "ji": "Hotspot vertical position",
   "jl": "Gallery gap",
@@ -248,7 +246,7 @@
   "color2": "Color 2",
   "color3": "Color 3",
   "quote": "Quote",
-  "gallery_first_product": "First product",
-  "gallery_second_product": "Second product",
-  "gallery_third_product": "Third product"
+  "product_1": "First product",
+  "product_2": "Second product",
+  "product_3": "Third product"
 }

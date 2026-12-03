@@ -202,8 +202,6 @@
   "iy": "Serva laius",
   "ja": "Sildi värv",
   "jb": "Ostletavate toodete galerii",
-  "jf": "Hotspot tooted",
-  "jg": "Esiletõstetud pilt",
   "jh": "Kuumpunkti horisontaalasend",
   "ji": "Kuumpunkti vertikaalasend",
   "jl": "Galerii piltide vahe",
@@ -247,5 +245,8 @@
   "color1": "Värv 1",
   "color2": "Värv 2",
   "color3": "Värv 3",
-  "quote": "Iseloomustustsitaat"
+  "quote": "Iseloomustustsitaat",
+  "product_1": "Esimene toode",
+  "product_2": "Teine toode",
+  "product_3": "Kolmas toode"
 }

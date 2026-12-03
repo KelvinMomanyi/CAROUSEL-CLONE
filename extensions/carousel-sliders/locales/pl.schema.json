@@ -202,8 +202,6 @@
   "iy": "Szerokość krawędzi",
   "ja": "Kolor etykiety",
   "jb": "Galeria produktów do kupienia",
-  "jf": "Produkty typu hotspot",
-  "jg": "Wyróżniony obraz",
   "jh": "Pozycja pozioma hotspotu",
   "ji": "Pozycja pionowa hotspotu",
   "jl": "Przerwa pomiędzy obrazami w galerii",
@@ -247,5 +245,8 @@
   "color1": "Kolor 1",
   "color2": "Kolor 2",
   "color3": "Kolor 3",
-  "quote": "Cytat z świadectwa"
+  "quote": "Cytat z świadectwa",
+  "product_1": "Pierwszy produkt",
+  "product_2": "Drugi produkt",
+  "product_3": "Trzeci produkt"
 }

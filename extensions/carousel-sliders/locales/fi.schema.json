@@ -202,8 +202,6 @@
   "iy": "Reunan leveys",
   "ja": "Etiketin väri",
   "jb": "Ostettavissa oleva tuotegalleria",
-  "jf": "Hotspot tuotteet",
-  "jg": "Suositeltu kuva",
   "jh": "Hotspot vaaka-asento",
   "ji": "Hotspot pystyasento",
   "jl": "Galleriakuvien välinen rako",
@@ -247,5 +245,8 @@
   "color1": "Väri 1",
   "color2": "Väri 2",
   "color3": "Väri 3",
-  "quote": "Lausuntolainaus"
+  "quote": "Lausuntolainaus",
+  "product_1": "Ensimmäinen tuote",
+  "product_2": "Toinen tuote",
+  "product_3": "Kolmas tuote"
 }

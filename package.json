@@ -2,6 +2,8 @@
   "name": "carousel-clone",
   "private": true,
   "scripts": {
+    "onboarding:report": "node --env-file-if-exists=.env scripts/onboarding-report.mjs",
+    "test:onboarding": "node --test tests/onboarding.test.mjs",
     "tokens:audit": "node --env-file-if-exists=.env scripts/migrate-offline-tokens.mjs",
     "tokens:migrate": "node --env-file-if-exists=.env scripts/migrate-offline-tokens.mjs --apply",
     "test:tokens": "node --test tests/offline-tokens.test.mjs",

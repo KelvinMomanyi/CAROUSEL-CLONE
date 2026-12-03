@@ -202,8 +202,6 @@
   "iy": "Largura da borda",
   "ja": "Cor do rótulo",
   "jb": "Galeria de compras",
-  "jf": "Produtos dos pontos interativos",
-  "jg": "Imagem em destaque",
   "jh": "Posição horizontal do ponto interativo",
   "ji": "Posição vertical do ponto interativo",
   "jl": "Espaço entre imagens da galeria",
@@ -247,5 +245,8 @@
   "color1": "Cor 1",
   "color2": "Cor 2",
   "color3": "Cor 3",
-  "quote": "Citação"
+  "quote": "Citação",
+  "product_1": "Primeiro produto",
+  "product_2": "Segundo produto",
+  "product_3": "Terceiro produto"
 }

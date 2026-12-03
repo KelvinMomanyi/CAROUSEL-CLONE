@@ -202,8 +202,6 @@
   "iy": "Chiều rộng cạnh",
   "ja": "Màu nhãn",
   "jb": "Thư viện sản phẩm có thể mua được",
-  "jf": "Sản phẩm Hotspot",
-  "jg": "Ảnh nổi bật",
   "jh": "Vị trí Hotspot nằm ngang",
   "ji": "Vị trí dọc của điểm phát sóng",
   "jl": "Khoảng cách giữa các hình ảnh trong thư viện",
@@ -247,5 +245,8 @@
   "color1": "Màu 1",
   "color2": "Màu 2",
   "color3": "Màu 3",
-  "quote": "Lời chứng thực"
+  "quote": "Lời chứng thực",
+  "product_1": "Sản phẩm thứ nhất",
+  "product_2": "Sản phẩm thứ hai",
+  "product_3": "Sản phẩm thứ ba"
 }

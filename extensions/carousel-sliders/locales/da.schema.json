@@ -202,8 +202,6 @@
   "iy": "Kantbredde",
   "ja": "Etiket farve",
   "jb": "Købbart produktgalleri",
-  "jf": "Hotspot-produkter",
-  "jg": "Udvalgt billede",
   "jh": "Hotspot vandret position",
   "ji": "Hotspot lodret position",
   "jl": "Gab mellem galleribilleder",
@@ -247,5 +245,8 @@
   "color1": "Farve 1",
   "color2": "Farve 2",
   "color3": "Farve 3",
-  "quote": "Vidnesbyrdscitat"
+  "quote": "Vidnesbyrdscitat",
+  "product_1": "Første produkt",
+  "product_2": "Andet produkt",
+  "product_3": "Tredje produkt"
 }

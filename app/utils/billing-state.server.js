@@ -1,4 +1,5 @@
 import prisma from "../db.server";
+import { recordOnboardingInstall } from "./onboarding.server";
 import { isFresh, SHOP_PLAN_REFRESH_MS } from "./billing-refresh.server";
 
 export const BILLING_PLANS = {
@@ -154,6 +155,7 @@ export async function recordShopInstall(session, admin) {
     },
   });
 
+  await recordOnboardingInstall(session.shop, shop.installDate);
   return ensureLiveTrialStarted(shop, now);
 }
 

@@ -202,8 +202,6 @@
   "iy": "Lebar tepi",
   "ja": "Warna label",
   "jb": "Galeri produk boleh beli",
-  "jf": "Produk hotspot",
-  "jg": "Imej pilihan",
   "jh": "Kedudukan mendatar hotspot",
   "ji": "Kedudukan menegak hotspot",
   "jl": "Jurang antara imej galeri",
@@ -247,5 +245,8 @@
   "color1": "Warna 1",
   "color2": "Warna 2",
   "color3": "Warna 3",
-  "quote": "Petikan testimoni"
+  "quote": "Petikan testimoni",
+  "product_1": "Produk pertama",
+  "product_2": "Produk kedua",
+  "product_3": "Produk ketiga"
 }

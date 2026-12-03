@@ -37,6 +37,8 @@
     if (!analyticsAllowed()) return;
     queue.push({
       id: eventId(), type: type,
+      surface: window.Shopify?.theme?.role === 'main' && !window.Shopify?.previewMode &&
+        !new URLSearchParams(window.location.search || '').has('preview_theme_id') ? 'live' : 'preview',
       blockName: (data.blockName || 'unknown').slice(0, 64),
       productId: (data.productId || '').slice(0, 128),
       variantId: (data.variantId || '').slice(0, 128),

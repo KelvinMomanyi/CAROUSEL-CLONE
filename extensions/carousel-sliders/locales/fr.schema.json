@@ -202,8 +202,6 @@
   "iy": "Largeur du bord",
   "ja": "Couleur du libellé",
   "jb": "Galerie marchande",
-  "jf": "Produits associés aux points interactifs",
-  "jg": "Image principale",
   "jh": "Position horizontale du point interactif",
   "ji": "Position verticale du point interactif",
   "jl": "Espacement de la galerie",
@@ -247,5 +245,8 @@
   "color1": "Couleur 1",
   "color2": "Couleur 2",
   "color3": "Couleur 3",
-  "quote": "Témoignage"
+  "quote": "Témoignage",
+  "product_1": "Premier produit",
+  "product_2": "Deuxième produit",
+  "product_3": "Troisième produit"
 }
