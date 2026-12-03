@@ -247,5 +247,8 @@
   "color1": "Color 1",
   "color2": "Color 2",
   "color3": "Color 3",
-  "quote": "Quote"
+  "quote": "Quote",
+  "gallery_first_product": "First product",
+  "gallery_second_product": "Second product",
+  "gallery_third_product": "Third product"
 }

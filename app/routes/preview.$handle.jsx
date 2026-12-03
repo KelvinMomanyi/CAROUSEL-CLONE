@@ -932,7 +932,7 @@ function sliderShoppableGallery(products) {
     <div>
       <p class="ms-section__eyebrow">Shop the scene</p>
       <h2 class="ms-section__heading">A weekend, well considered</h2>
-      <p class="ms-section__copy">Pair campaign imagery with direct paths to the products inside it.</p>
+      <p class="ms-section__copy">Discover three favorites and shop each product with a tap.</p>
     </div>
   </div>
   <div class="ms-gallery">
