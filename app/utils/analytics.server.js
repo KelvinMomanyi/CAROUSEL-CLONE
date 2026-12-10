@@ -1,4 +1,28 @@
-import prisma from "../db.server";
+import prisma from "../db.server.js";
+
+export async function getPlacementReport(shop, days, db = prisma, now = new Date()) {
+  const rows = await db.carouselEvent.groupBy({
+    by: ["placementId", "blockName", "eventType"],
+    where: {
+      shop, surface: "live", placementId: { not: null },
+      createdAt: { gte: new Date(now.getTime() - days * 86400000) },
+      eventType: { in: ["impression", "click", "cart_added"] },
+    },
+    _count: { _all: true },
+    _min: { pageUrl: true },
+  });
+  const report = new Map();
+  const fields = { impression: "impressions", click: "clicks", cart_added: "cartAdds" };
+  for (const row of rows) {
+    const item = report.get(row.placementId) || {
+      id: row.placementId, layout: row.blockName, page: null, impressions: 0, clicks: 0, cartAdds: 0,
+    };
+    item[fields[row.eventType]] += row._count._all;
+    item.page ||= row._min.pageUrl;
+    report.set(row.placementId, item);
+  }
+  return [...report.values()].sort((a, b) => b.impressions - a.impressions || a.id.localeCompare(b.id));
+}
 
 function startOfDay(value) {
   const date = new Date(value);

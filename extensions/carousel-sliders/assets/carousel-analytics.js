@@ -8,9 +8,25 @@
   var observer = null;
   var endpoint = '/apps/carousel/analytics';
   var flushDelay = 15000;
+  var consentRevision = 0;
+
+  function analyticsAllowed() {
+    return window.Shopify?.customerPrivacy?.analyticsProcessingAllowed?.() === true;
+  }
+
+  function discardPending() {
+    window.clearTimeout(timer);
+    timer = null;
+    queue.length = 0;
+  }
 
   function rootFor(el) {
     return el && el.closest ? el.closest('[data-carousel-root]') : null;
+  }
+
+  function placement(root) {
+    var block = root.dataset.carouselBlockId;
+    return { blockName: root.dataset.carouselLayout, placementId: block ? `${window.Shopify?.theme?.id || 'theme'}:${block}` : '' };
   }
 
   function eventId() {
@@ -23,9 +39,13 @@
   }
 
   function track(type, data) {
+    if (!analyticsAllowed()) return;
     queue.push({
       id: eventId(), type: type,
+      surface: window.Shopify?.theme?.role === 'main' && !window.Shopify?.previewMode &&
+        !new URLSearchParams(window.location.search || '').has('preview_theme_id') ? 'live' : 'preview',
       blockName: (data.blockName || 'unknown').slice(0, 64),
+      placementId: (data.placementId || '').slice(0, 180),
       productId: (data.productId || '').slice(0, 128),
       variantId: (data.variantId || '').slice(0, 128),
       pageUrl: window.location.pathname.slice(0, 512)
@@ -34,7 +54,8 @@
     else schedule();
   }
 
-  function deliver(batch, exiting, retried) {
+  function deliver(batch, exiting, retried, revision) {
+    if (revision !== consentRevision || !analyticsAllowed()) return;
     var body = JSON.stringify({ events: batch });
     try {
       if (exiting && navigator.sendBeacon &&
@@ -49,7 +70,7 @@
       }).catch(function () {
         // Stable IDs make one retry safe, without double-counting or retry storms.
         if (!exiting && !retried && batch.every(function (event) { return event.id; })) {
-          window.setTimeout(function () { deliver(batch, false, true); }, 5000);
+          window.setTimeout(function () { deliver(batch, false, true, revision); }, 5000);
         }
       });
     } catch (e) {
@@ -58,13 +79,17 @@
   }
 
   function flush(exiting) {
+    if (!analyticsAllowed()) {
+      discardPending();
+      return;
+    }
     window.clearTimeout(timer);
     timer = null;
-    while (queue.length) deliver(queue.splice(0, 50), exiting === true, false);
+    while (queue.length) deliver(queue.splice(0, 50), exiting === true, false, consentRevision);
   }
 
   function observe(scope) {
-    if (!observer || !scope) return;
+    if (!observer || !scope || !analyticsAllowed()) return;
     var roots = [];
     if (scope.matches && scope.matches('[data-carousel-root]')) roots.push(scope);
     if (scope.querySelectorAll) scope.querySelectorAll('[data-carousel-root]').forEach(function (root) {
@@ -76,9 +101,9 @@
   if (window.IntersectionObserver) {
     observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting || seen.has(entry.target)) return;
+        if (!analyticsAllowed() || !entry.isIntersecting || seen.has(entry.target)) return;
         seen.add(entry.target);
-        track('impression', { blockName: entry.target.dataset.carouselLayout });
+        track('impression', placement(entry.target));
         observer.unobserve(entry.target);
       });
     }, { threshold: 0.3 });
@@ -86,26 +111,43 @@
 
   document.addEventListener('click', function (event) {
     var target = event.target && event.target.closest
-      ? event.target.closest('[data-product-id],[data-product-url]') : null;
+      ? event.target.closest('a[data-product-id],a[data-product-url],a[href*="/products/"]') : null;
     var root = rootFor(target);
     if (target && root) track('click', {
-      blockName: root.dataset.carouselLayout, productId: target.dataset.productId || ''
+      ...placement(root), productId: target.closest('[data-product-id]')?.dataset.productId || ''
     });
   }, true);
-  document.addEventListener('submit', function (event) {
-    var form = event.target;
-    var root = rootFor(form);
-    if (!root || !form.matches('[data-carousel-cart-form]')) return;
-    var input = form.querySelector('input[name="id"]');
-    track('add_to_cart', { blockName: root.dataset.carouselLayout, variantId: input ? input.value : '' });
+  document.addEventListener('carousel:cart-added', function (event) {
+    var root = rootFor(event.target);
+    if (!root) return;
+    track('cart_added', { ...placement(root), ...event.detail });
   }, true);
   document.addEventListener('shopify:section:load', function (event) { observe(event.target); });
+  document.addEventListener('carousel:content-ready', function (event) { observe(event.target); });
+  document.addEventListener('visitorConsentCollected', function () {
+    if (analyticsAllowed()) {
+      observe(document);
+    } else {
+      consentRevision++;
+      discardPending();
+      observer?.disconnect();
+    }
+  });
   document.addEventListener('visibilitychange', function () {
     if (document.visibilityState === 'hidden') flush(true);
   });
   window.addEventListener('pagehide', function () { flush(true); });
   window.__carouselAnalytics = { track: track, flush: flush, observe: observe };
+  function initialize() {
+    if (window.Shopify?.customerPrivacy) {
+      observe(document);
+    } else {
+      window.Shopify?.loadFeatures?.([{ name: 'consent-tracking-api', version: '1.0' }], function (error) {
+        if (!error) observe(document);
+      });
+    }
+  }
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { observe(document); }, { once: true });
-  } else observe(document);
+    document.addEventListener('DOMContentLoaded', initialize, { once: true });
+  } else initialize();
 })();

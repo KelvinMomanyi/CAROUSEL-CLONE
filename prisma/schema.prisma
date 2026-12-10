@@ -79,13 +79,56 @@ model CarouselEvent {
   shop      String
   blockName String
   eventType String
+  surface   String   @default("unknown")
+  placementId String?
   productId String?
   variantId String?
   pageUrl   String?
   createdAt DateTime @default(now())
 
   @@index([shop, createdAt])
+  @@index([shop, surface, createdAt])
   @@index([shop, blockName, eventType])
+}
+
+model OnboardingProgress {
+  shop                String    @id
+  installationId      String    @unique @default(uuid())
+  installedAt         DateTime  @default(now())
+  layout              String    @default("carousel_slider")
+  template            String    @default("index")
+  themeId             String    @default("current")
+  previewPath         String    @default("/")
+  chosenAt            DateTime?
+  editorOpenedAt      DateTime?
+  contentConfirmedAt  DateTime?
+  savedAt             DateTime?
+  previewOpenedAt     DateTime?
+  completedAt         DateTime?
+  firstStorefrontAt   DateTime?
+  dismissedAt         DateTime?
+  uninstalledAt       DateTime?
+  updatedAt           DateTime  @updatedAt
+}
+
+model OnboardingEvent {
+  id             String   @id @default(uuid())
+  shop           String
+  installationId String
+  eventType      String
+  layout         String?
+  template       String?
+  themeId        String?
+  createdAt      DateTime @default(now())
+
+  @@unique([installationId, eventType])
+  @@index([shop, createdAt])
+  @@index([eventType, createdAt])
+}
+
+model OnboardingCohortSummary {
+  date   DateTime @id @db.Date
+  counts Json
 }
 
 model CarouselDailySummary {

@@ -21,6 +21,8 @@
     let animationTimer = null;
     let autoplayTimer = null;
     let intersectionObserver = null;
+    let gesture = null;
+    let swipeEnd = -Infinity;
 
     const initialSlides = Array.from(track.children);
     const initialThumbnails = thumbnails.querySelectorAll('.shv-slide');
@@ -105,6 +107,33 @@
 
     next.addEventListener('click', function () { show('next'); }, { signal });
     previous.addEventListener('click', function () { show('prev'); }, { signal });
+    root.addEventListener('pointerdown', function (event) {
+      swipeEnd = -Infinity;
+      if (!event.isPrimary || event.pointerType !== 'touch' || track.children.length < 2) return;
+      if (event.target.closest('input, select, textarea')) return;
+      gesture = { id: event.pointerId, x: event.clientX, y: event.clientY };
+      setPaused('gesture', true);
+    }, { signal });
+    root.addEventListener('pointerup', function (event) {
+      if (gesture?.id !== event.pointerId) return;
+      const x = event.clientX - gesture.x;
+      const y = event.clientY - gesture.y;
+      gesture = null;
+      setPaused('gesture', false);
+      if (Math.abs(x) < 45 || Math.abs(x) < Math.abs(y) * 1.3) return;
+      swipeEnd = performance.now();
+      show(x < 0 ? 'next' : 'prev');
+    }, { signal });
+    root.addEventListener('pointercancel', function (event) {
+      if (gesture?.id !== event.pointerId) return;
+      gesture = null;
+      setPaused('gesture', false);
+    }, { signal });
+    root.addEventListener('click', function (event) {
+      if (event.detail === 0 || performance.now() - swipeEnd > 500) return;
+      event.preventDefault();
+      event.stopPropagation();
+    }, { capture: true, signal });
     root.addEventListener('keydown', function (event) {
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       event.preventDefault();
@@ -169,6 +198,7 @@
   else initAll(document);
 
   document.addEventListener('shopify:section:load', function (event) { initAll(event.target); });
+  document.addEventListener('carousel:content-ready', function (event) { initAll(event.target); });
   document.addEventListener('shopify:section:unload', function (event) { destroyAll(event.target); });
   document.addEventListener('shopify:section:reorder', function (event) { roots(event.target).forEach(function (root) { root.__carouselRefresh?.(); }); });
   document.addEventListener('shopify:block:select', function (event) { callOnRoot(event, '__carouselPause'); });

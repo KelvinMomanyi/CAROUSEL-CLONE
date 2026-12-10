@@ -150,7 +150,7 @@ function sliderMain(products) {
       <div class="shv-slide-meta"><a href="#">${p.title}</a></div>
       <div class="shv-slide-title"><span class="price-span">${p.price}</span></div>
       <div class="buttons">
-        <button type="button" class="shv-add-to-cart-btn"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
+        <button type="button" class="shv-add-to-cart-btn" aria-label="Add to cart"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
       </div>
     </div>
   </article>`
@@ -207,7 +207,7 @@ function sliderModern(products) {
         <span class="price-span">${p.price}</span>
       </div>
       <div class="buttons">
-        <button type="button" class="shv-add-to-cart-btn"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
+        <button type="button" class="shv-add-to-cart-btn" aria-label="Add to cart"><span aria-hidden="true">+</span><span class="hide-on-mobile">Add to cart</span></button>
       </div>
     </div>
   </article>`
@@ -932,7 +932,7 @@ function sliderShoppableGallery(products) {
     <div>
       <p class="ms-section__eyebrow">Shop the scene</p>
       <h2 class="ms-section__heading">A weekend, well considered</h2>
-      <p class="ms-section__copy">Pair campaign imagery with direct paths to the products inside it.</p>
+      <p class="ms-section__copy">Discover three favorites and shop each product with a tap.</p>
     </div>
   </div>
   <div class="ms-gallery">
@@ -1047,6 +1047,21 @@ function sliderHoverAccordion(products) {
 // handle → { css, js, render }
 // ---------------------------------------------------------------------------
 const CONFIGS = {
+  shoppable_video: {
+    css: "merchandising.css",
+    js: null,
+    bg: "#ffffff",
+    render: (products) => {
+      const tagged = products.slice(0, 2);
+      const tags = tagged.map(product => `<li><a href="#video-${product.id}">${product.title}</a></li>`).join("");
+      const cards = tagged.map(product => `<li id="video-${product.id}"><img src="${product.image}" alt=""><strong>${product.title}</strong><p>${product.price}</p></li>`).join("");
+      return `<section class="merch" style="--merch-gap:16px;--merch-radius:12px">
+        <h2>See it in use</h2>
+        <div class="merch-video"><video controls playsinline preload="none" src="/demo-products/shoppable-video.webm" poster="${tagged[0].image}"></video></div>
+        <ul class="merch-tags">${tags}</ul><ul class="merch-track">${cards}</ul>
+      </section>`;
+    },
+  },
   carousel_slider: {
     css: "slider-main.css",
     js: "slider-main.js",

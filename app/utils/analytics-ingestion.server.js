@@ -1,5 +1,5 @@
 export const MAX_ANALYTICS_BYTES = 64 * 1024;
-const EVENT_TYPES = new Set(["impression", "click", "add_to_cart"]);
+const EVENT_TYPES = new Set(["impression", "click", "add_to_cart", "cart_added"]);
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 export async function readAnalyticsBody(request) {
@@ -45,6 +45,9 @@ export function normalizeAnalyticsEvent(event, shop) {
     shop,
     blockName: clean(event.blockName, 64) || "unknown",
     eventType: event.type,
+    surface: event.surface === "live" ? "live" : event.surface === "preview" ? "preview" : "unknown",
+    placementId: typeof event.placementId === "string" && /^[\w:-]{1,180}$/.test(event.placementId)
+      ? event.placementId : null,
     productId: clean(event.productId, 128),
     variantId: clean(event.variantId, 128),
     pageUrl: clean(event.pageUrl, 512),

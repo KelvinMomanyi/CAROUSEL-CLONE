@@ -15,7 +15,8 @@
     let animationTimer;
     let autoplayTimer;
     let animating = false;
-    let paused = false;
+    let hovering = false;
+    let editorSelected = false;
 
     const initialThumbnails = thumbnails.querySelectorAll('.shv-slide');
     if (initialThumbnails.length > 1) thumbnails.appendChild(initialThumbnails[0]);
@@ -34,7 +35,8 @@
     function stopAutoplay() { window.clearTimeout(autoplayTimer); }
     function queueAutoplay() {
       stopAutoplay();
-      if (paused || reduceMotion.matches || track.children.length < 2 || !root.isConnected) return;
+      track.setAttribute('aria-live', hovering || editorSelected || root.contains(document.activeElement) ? 'polite' : 'off');
+      if (hovering || editorSelected || root.contains(document.activeElement) || document.hidden || reduceMotion.matches || track.children.length < 2 || !root.isConnected) return;
       autoplayTimer = window.setTimeout(function () { next.click(); }, 7000);
     }
     function updateSlides() {
@@ -68,21 +70,26 @@
       }, reduceMotion.matches ? 0 : 920);
       queueAutoplay();
     }
-    function pause() { paused = true; track.setAttribute('aria-live', 'polite'); stopAutoplay(); }
-    function resume() { paused = false; track.setAttribute('aria-live', 'off'); queueAutoplay(); }
 
     next.addEventListener('click', function () { show('next'); }, { signal });
     previous.addEventListener('click', function () { show('prev'); }, { signal });
-    root.addEventListener('mouseenter', pause, { signal });
-    root.addEventListener('mouseleave', resume, { signal });
-    root.addEventListener('focusin', pause, { signal });
-    root.addEventListener('focusout', function () { if (!root.contains(document.activeElement)) resume(); }, { signal });
+    root.addEventListener('mouseenter', function () { hovering = true; queueAutoplay(); }, { signal });
+    root.addEventListener('mouseleave', function () { hovering = false; queueAutoplay(); }, { signal });
+    root.addEventListener('focusin', queueAutoplay, { signal });
+    root.addEventListener('focusout', function (event) {
+      if (!root.contains(event.relatedTarget)) {
+        window.requestAnimationFrame(function () {
+          if (!signal.aborted) queueAutoplay();
+        });
+      }
+    }, { signal });
+    document.addEventListener('visibilitychange', queueAutoplay, { signal });
     reduceMotion.addEventListener('change', queueAutoplay, { signal });
 
     next.hidden = track.children.length < 2;
     previous.hidden = track.children.length < 2;
-    root.__carouselPause = pause;
-    root.__carouselResume = resume;
+    root.__carouselPause = function () { editorSelected = true; queueAutoplay(); };
+    root.__carouselResume = function () { editorSelected = false; queueAutoplay(); };
     root.__carouselRefresh = queueAutoplay;
     root.__carouselDestroy = function () {
       stopAutoplay(); window.clearTimeout(animationTimer); controller.abort();

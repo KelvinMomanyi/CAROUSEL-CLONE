@@ -36,8 +36,8 @@ Set real values in Render's Environment page, without wrapping quotes. Credentia
 containing URL-reserved characters must be URL-encoded; the Connect dialog
 provides the correct form.
 
-`npm start` and `npm run start` automatically run the `prestart` hook, which calls
-`npm run db:deploy` before opening the HTTP server. That command applies the
+`npm start` and `npm run start` automatically run the `prestart` hook, which
+generates Prisma Client and calls `npm run db:deploy` before opening the HTTP server. That command applies the
 checked-in migrations using `DIRECT_URL` when set, otherwise `DATABASE_URL`. A
 connection or migration failure exits with a nonzero status before the app can be
 marked live by an HTTP probe. Pending migrations run during startup, so allow

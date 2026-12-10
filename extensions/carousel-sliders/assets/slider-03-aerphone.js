@@ -14,7 +14,8 @@
     const signal = controller.signal;
     let animationTimer;
     let autoplayTimer;
-    let paused = false;
+    let hovering = false;
+    let editorSelected = false;
 
     function stopAutoplay() {
       window.clearTimeout(autoplayTimer);
@@ -22,7 +23,7 @@
 
     function queueAutoplay() {
       stopAutoplay();
-      if (paused || reduceMotion.matches || list.children.length < 2 || !root.isConnected) return;
+      if (hovering || editorSelected || root.contains(document.activeElement) || document.hidden || reduceMotion.matches || list.children.length < 2 || !root.isConnected) return;
       autoplayTimer = window.setTimeout(function () { next.click(); }, 5000);
     }
 
@@ -44,8 +45,6 @@
       queueAutoplay();
     }
 
-    function pause() { paused = true; stopAutoplay(); }
-    function resume() { paused = false; queueAutoplay(); }
 
     next.addEventListener('click', function () { show('next'); }, { signal });
     previous.addEventListener('click', function () { show('prev'); }, { signal });
@@ -53,19 +52,24 @@
       const linkButton = event.target.closest('button[data-url]');
       if (linkButton && root.contains(linkButton)) window.location.assign(linkButton.dataset.url);
     }, { signal });
-    root.addEventListener('mouseenter', pause, { signal });
-    root.addEventListener('mouseleave', resume, { signal });
-    root.addEventListener('focusin', pause, { signal });
-    root.addEventListener('focusout', function () {
-      if (!root.contains(document.activeElement)) resume();
+    root.addEventListener('mouseenter', function () { hovering = true; queueAutoplay(); }, { signal });
+    root.addEventListener('mouseleave', function () { hovering = false; queueAutoplay(); }, { signal });
+    root.addEventListener('focusin', queueAutoplay, { signal });
+    root.addEventListener('focusout', function (event) {
+      if (!root.contains(event.relatedTarget)) {
+        window.requestAnimationFrame(function () {
+          if (!signal.aborted) queueAutoplay();
+        });
+      }
     }, { signal });
+    document.addEventListener('visibilitychange', queueAutoplay, { signal });
     reduceMotion.addEventListener('change', queueAutoplay, { signal });
 
     const hasMultiple = list.children.length > 1;
     next.hidden = !hasMultiple;
     previous.hidden = !hasMultiple;
-    root.__carouselPause = pause;
-    root.__carouselResume = resume;
+    root.__carouselPause = function () { editorSelected = true; queueAutoplay(); };
+    root.__carouselResume = function () { editorSelected = false; queueAutoplay(); };
     root.__carouselRefresh = queueAutoplay;
     root.__carouselDestroy = function () {
       stopAutoplay();

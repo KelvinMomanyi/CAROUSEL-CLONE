@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import test from "node:test";
+import { components } from "../app/utils/component-library.js";
 
 // This smoke test never contacts Shopify or a database.
 process.env.SHOPIFY_API_KEY = "preview-build-test";
@@ -18,8 +19,7 @@ const bundle = existsSync(join(serverRoot, "index.js")) ? join(serverRoot, "inde
   join(serverRoot, readdirSync(serverRoot).find((name) => name.startsWith("nodejs_")), "index.js");
 const build = await import(pathToFileURL(bundle));
 const loader = build.routes["routes/preview.$handle"].module.loader;
-const source = readFileSync("app/routes/app._index.jsx", "utf8");
-const handles = [...source.matchAll(/handle: "([\w-]+)"/g)].map((match) => match[1]);
+const handles = components.map((component) => component.handle);
 
 test("every library preview renders and references assets present in the production build", async () => {
   assert.ok(handles.length > 10);

@@ -18,7 +18,9 @@
     let animationTimer;
     let touchTimer;
     let animating = false;
-    let paused = false;
+    let hovering = false;
+    let editorSelected = false;
+    let touching = false;
 
     function signedOffset(index) {
       const raw = (index - active + itemCount) % itemCount;
@@ -54,7 +56,7 @@
     function stopAutoplay() { window.clearTimeout(autoplayTimer); }
     function queueAutoplay() {
       stopAutoplay();
-      if (paused || reduceMotion.matches || itemCount < 2 || !root.isConnected) return;
+      if (hovering || touching || editorSelected || root.contains(document.activeElement) || document.hidden || reduceMotion.matches || itemCount < 2 || !root.isConnected) return;
       autoplayTimer = window.setTimeout(function () { next.click(); }, speed);
     }
     function move(change) {
@@ -66,25 +68,39 @@
       animationTimer = window.setTimeout(function () { animating = false; }, reduceMotion.matches ? 0 : 580);
       queueAutoplay();
     }
-    function pause() { paused = true; stopAutoplay(); }
-    function resume() { paused = false; queueAutoplay(); }
 
     next.addEventListener('click', function () { move(1); }, { signal });
     previous.addEventListener('click', function () { move(-1); }, { signal });
-    root.addEventListener('mouseenter', pause, { signal });
-    root.addEventListener('mouseleave', resume, { signal });
-    root.addEventListener('focusin', pause, { signal });
-    root.addEventListener('focusout', function () { if (!root.contains(document.activeElement)) resume(); }, { signal });
-    root.addEventListener('touchstart', pause, { passive: true, signal });
-    root.addEventListener('touchend', function () { window.clearTimeout(touchTimer); touchTimer = window.setTimeout(resume, 1000); }, { signal });
+    root.addEventListener('mouseenter', function () { hovering = true; queueAutoplay(); }, { signal });
+    root.addEventListener('mouseleave', function () { hovering = false; queueAutoplay(); }, { signal });
+    root.addEventListener('focusin', queueAutoplay, { signal });
+    root.addEventListener('focusout', function (event) {
+      if (!root.contains(event.relatedTarget)) {
+        window.requestAnimationFrame(function () {
+          if (!signal.aborted) queueAutoplay();
+        });
+      }
+    }, { signal });
+    document.addEventListener('visibilitychange', queueAutoplay, { signal });
+    root.addEventListener('touchstart', function () {
+      window.clearTimeout(touchTimer);
+      touching = true;
+      queueAutoplay();
+    }, { passive: true, signal });
+    function releaseTouch(event) {
+      if (event.touches.length) return;
+      touchTimer = window.setTimeout(function () { touching = false; queueAutoplay(); }, 1000);
+    }
+    root.addEventListener('touchend', releaseTouch, { signal });
+    root.addEventListener('touchcancel', releaseTouch, { signal });
     reduceMotion.addEventListener('change', queueAutoplay, { signal });
     const observer = new ResizeObserver(render);
     observer.observe(slider);
 
     next.hidden = itemCount < 2;
     previous.hidden = itemCount < 2;
-    root.__carouselPause = pause;
-    root.__carouselResume = resume;
+    root.__carouselPause = function () { editorSelected = true; queueAutoplay(); };
+    root.__carouselResume = function () { editorSelected = false; queueAutoplay(); };
     root.__carouselRefresh = render;
     root.__carouselDestroy = function () {
       stopAutoplay(); window.clearTimeout(animationTimer); window.clearTimeout(touchTimer); observer.disconnect(); controller.abort();

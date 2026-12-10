@@ -2,6 +2,7 @@
   height: min(var(--section-height, 700px), 100dvh);
   min-height: 360px;
   width: 100%;
+  touch-action: pan-y pinch-zoom;
   overflow: hidden;
   position: relative;
   font-family: var(--font-body-family, inherit);
@@ -19,6 +20,13 @@
 .shv-main-slider * {
   box-sizing: border-box;
 }
+
+.shv-main-slider[data-saved-design] {
+  background: var(--theme-bg);
+  border-radius: var(--design-radius);
+}
+
+.shv-main-slider[data-saved-design] .shv-slider-thumbs { gap: var(--design-gap); }
 
 .shv-main-slider .shv-slider-track {
   overflow: hidden;

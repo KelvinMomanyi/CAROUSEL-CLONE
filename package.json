@@ -2,6 +2,8 @@
   "name": "carousel-clone",
   "private": true,
   "scripts": {
+    "onboarding:report": "node --env-file-if-exists=.env scripts/onboarding-report.mjs",
+    "test:onboarding": "node --test tests/onboarding.test.mjs tests/onboarding-availability.test.mjs",
     "tokens:audit": "node --env-file-if-exists=.env scripts/migrate-offline-tokens.mjs",
     "tokens:migrate": "node --env-file-if-exists=.env scripts/migrate-offline-tokens.mjs --apply",
     "test:tokens": "node --test tests/offline-tokens.test.mjs",
@@ -15,7 +17,7 @@
     "deploy": "shopify app deploy",
     "config:use": "shopify app config use",
     "env": "shopify app env",
-    "prestart": "npm run db:deploy",
+    "prestart": "prisma generate && npm run db:deploy",
     "start": "react-router-serve ./build/server/index.js",
     "docker-start": "prisma generate && npm run start",
     "db:deploy": "node scripts/deploy-database.mjs",

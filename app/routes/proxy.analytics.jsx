@@ -1,6 +1,7 @@
 import { authenticate } from "../shopify.server";
 import prisma from "../db.server";
 import { normalizeAnalyticsEvent, readAnalyticsBody } from "../utils/analytics-ingestion.server";
+import { optionalOnboarding, recordFirstStorefrontImpression } from "../utils/onboarding.server";
 
 const rateLimits = new Map();
 
@@ -48,6 +49,7 @@ export const action = async ({ request }) => {
     }
 
     const result = await prisma.carouselEvent.createMany({ data: events, skipDuplicates: true });
+    await optionalOnboarding("storefront_impression", () => recordFirstStorefrontImpression(session.shop, events));
     return Response.json({ ok: true, count: result.count });
   } catch (error) {
     if (error instanceof Response) return error;

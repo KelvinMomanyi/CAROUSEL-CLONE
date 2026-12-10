@@ -11,56 +11,64 @@
     "expand_panel": "Expand {{ label }}",
     "before": "Before",
     "after": "After",
-    "sample_product": "Sample product {{ number }}",
-    "story_chapter": "Story chapter {{ number }}"
+    "story_drag_hint": "Scroll or drag to browse products"
   },
-  "blocks": {
-    "product_slideshow": {
-      "aria_label": "Product slideshow",
-      "status": "Product __CURRENT__ of __TOTAL__",
-      "added": "Added to cart",
-      "add_to_cart": "Add to cart",
-      "adding": "Adding…",
-      "add_error": "Unable to add this item.",
-      "focus_product": "Focus {{ product }}",
-      "focus_sample": "Focus sample product {{ number }}",
-      "product_images": "{{ product }} images",
-      "show_image": "Show image {{ number }} for {{ product }}",
-      "sold_out": "Sold out",
-      "unavailable": "Unavailable",
-      "previous": "Previous product",
-      "next": "Next product"
-    }
+  "slideshow": {
+    "aria_label": "Product slideshow",
+    "status": "Product __CURRENT__ of __TOTAL__",
+    "added": "Added to cart",
+    "add_to_cart": "Add to cart",
+    "adding": "Adding…",
+    "add_error": "Unable to add this item.",
+    "focus_product": "Focus {{ product }}",
+    "product_images": "{{ product }} images",
+    "show_image": "Show image {{ number }} for {{ product }}",
+    "sold_out": "Sold out",
+    "unavailable": "Unavailable",
+    "previous": "Previous product",
+    "next": "Next product"
+  },
+  "add_to_cart": "Add to cart",
+  "choose_options": "Choose options",
+  "sold_out": "Sold out",
+  "view_product": "View product",
+  "controls": {
+    "auto_rotation": "Auto rotation",
+    "previous": "Previous product",
+    "next": "Next product",
+    "close": "Close product details",
+    "group": "Carousel controls"
+  },
+  "empty": {
+    "collection": "Choose a collection with products visible on the Online Store or switch to Automatic.",
+    "selected_collection": "This collection has no products visible on the Online Store. Add products or choose another collection.",
+    "catalog": "Add a product that is visible on the Online Store to display this carousel."
+  },
+  "source": {
+    "automatic_collection": "Using {{ collection }} automatically.",
+    "automatic_catalog": "Using All products automatically."
+  },
+  "product": {
+    "featured": "Featured products",
+    "details": "Details",
+    "price": "Price",
+    "vendor": "Vendor",
+    "type": "Type",
+    "default_type": "Product",
+    "status": "Status",
+    "in_stock": "In stock",
+    "link": "Link"
   },
   "carousel": {
     "billing": {
       "pro_required": "This carousel layout requires the Pro plan.",
       "upgrade_help": "Upgrade the app plan to preview and publish this layout."
-    },
-    "empty": {
-      "collection": "Choose a product source with at least one available product."
-    },
-    "actions": {
-      "add_to_cart": "Add to cart",
-      "choose_options": "Choose options",
-      "sold_out": "Sold out",
-      "view_product": "View product"
-    },
-    "controls": {
-      "previous": "Previous product",
-      "next": "Next product",
-      "close": "Close product details",
-      "group": "Carousel controls"
-    },
-    "product": {
-      "details": "Details",
-      "price": "Price",
-      "vendor": "Vendor",
-      "type": "Type",
-      "default_type": "Product",
-      "status": "Status",
-      "in_stock": "In stock",
-      "link": "Link"
     }
+  },
+  "merch": {
+    "shoppable_video": "Shoppable video",
+    "best_help": "Choose a collection sorted by Best selling.",
+    "related_help": "Add this section to a product page to show recommendations.",
+    "video_help": "Choose a Shopify-hosted video and tag at least one product."
   }
 }
