@@ -1,0 +1,6 @@
+{%doc%}@param {object} s {%enddoc%}
+{%- assign flags='text_color:text-color text_font_size:text-size button_color:button-color button_text_color:button-text-color button_font_size:button-size'|split:' ' -%}
+{%- for flag in flags -%}
+  {%- assign pair=flag|split:':' -%}
+  {%- if s[pair.first]!=blank %} has-slider-{{pair.last}}{% endif -%}
+{%- endfor -%}

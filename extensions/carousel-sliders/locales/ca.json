@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Anterior",
+    "next": "A continuació",
+    "view_product": "Veure {{ product }}",
+    "sale": "A la venda",
+    "shop_product": "Botiga {{ product }}",
+    "testimonial": "Testimoni {{ number }}",
+    "image_comparison": "Arrossegueu per comparar imatges",
+    "hover_accordion": "Galeria multimèdia ampliable",
+    "expand_panel": "Amplieu {{ label }}",
+    "before": "Abans",
+    "after": "Després",
+    "story_drag_hint": "Desplaceu-vos o arrossegueu per buscar productes"
+  },
+  "slideshow": {
+    "aria_label": "Presentació de diapositives del producte",
+    "status": "Producte __CURRENT__ de __TOTAL__",
+    "added": "Afegit al carret",
+    "add_to_cart": "Afegeix a la cistella",
+    "adding": "S'està afegint...",
+    "add_error": "No es pot afegir aquest element.",
+    "focus_product": "Seleccioneu {{ product }}",
+    "product_images": "Imatges de {{ product }}",
+    "show_image": "Mostra la imatge {{ number }} per a {{ product }}",
+    "sold_out": "Esgotat",
+    "unavailable": "No disponible",
+    "previous": "Producte anterior",
+    "next": "Producte següent"
+  },
+  "add_to_cart": "Afegeix a la cistella",
+  "choose_options": "Tria les opcions",
+  "sold_out": "Esgotat",
+  "view_product": "Mostra el producte",
+  "controls": {
+    "auto_rotation": "Rotació automàtica",
+    "previous": "Producte anterior",
+    "next": "Producte següent",
+    "close": "Tanca els detalls del producte",
+    "group": "Controls de carrusel"
+  },
+  "empty": {
+    "collection": "Trieu una col·lecció amb productes visibles a la botiga en línia o canvieu a Automàtic.",
+    "selected_collection": "Aquesta col·lecció no té cap producte visible a la botiga en línia. Afegeix productes o tria una altra col·lecció.",
+    "catalog": "Afegiu un producte que sigui visible a la botiga en línia per mostrar aquest carrusel."
+  },
+  "source": {
+    "automatic_collection": "Utilitzant {{ collection }} automàticament.",
+    "automatic_catalog": "Tots els productes s'utilitzen automàticament."
+  },
+  "product": {
+    "featured": "Productes destacats",
+    "details": "Detalls",
+    "price": "Preu",
+    "vendor": "Venedor",
+    "type": "Tipus",
+    "default_type": "Producte",
+    "status": "Estat",
+    "in_stock": "En estoc",
+    "link": "Enllaç"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Aquest disseny de carrusel requereix el pla Pro.",
+      "upgrade_help": "Actualitza el pla de l'aplicació per previsualitzar i publicar aquest disseny."
+    }
+  },
+  "merch": {
+    "shoppable_video": "V?deo amb compra",
+    "best_help": "Col·lecció ? M?s venuts. Trieu una col·lecció amb productes visibles a la botiga en línia o canvieu a Automàtic.",
+    "related_help": "Productes relacionats ? Pàgina del producte",
+    "video_help": "V?deo + Productes"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Vorige",
+    "next": "Volgende",
+    "view_product": "Bekijk {{ product }}",
+    "sale": "Te koop",
+    "shop_product": "Winkel {{ product }}",
+    "testimonial": "Getuigenis {{ number }}",
+    "image_comparison": "Sleep om afbeeldingen te vergelijken",
+    "hover_accordion": "Uitbreidbare mediagalerij",
+    "expand_panel": "Vouw {{ label }} uit",
+    "before": "Vroeger",
+    "after": "Daarna",
+    "story_drag_hint": "Scroll of sleep om door producten te bladeren"
+  },
+  "slideshow": {
+    "aria_label": "Productdiavoorstelling",
+    "status": "Product __CURRENT__ van __TOTAL__",
+    "added": "Toegevoegd aan winkelwagen",
+    "add_to_cart": "Toevoegen aan winkelwagen",
+    "adding": "Toevoegen...",
+    "add_error": "Kan dit item niet toevoegen.",
+    "focus_product": "Selecteer {{ product }}",
+    "product_images": "Afbeeldingen van {{ product }}",
+    "show_image": "Toon afbeelding {{ number }} voor {{ product }}",
+    "sold_out": "Uitverkocht",
+    "unavailable": "Niet beschikbaar",
+    "previous": "Vorig product",
+    "next": "Volgend product"
+  },
+  "add_to_cart": "Toevoegen aan winkelwagen",
+  "choose_options": "Opties kiezen",
+  "sold_out": "Uitverkocht",
+  "view_product": "Product bekijken",
+  "controls": {
+    "auto_rotation": "Automatische rotatie",
+    "previous": "Vorig product",
+    "next": "Volgend product",
+    "close": "Productdetails sluiten",
+    "group": "Carrouselbediening"
+  },
+  "empty": {
+    "collection": "Kies een collectie met producten zichtbaar in de Online Store of schakel over naar Automatisch.",
+    "selected_collection": "Deze collectie heeft geen producten zichtbaar in de Online Store. Voeg producten toe of kies een andere collectie.",
+    "catalog": "Voeg een product toe dat zichtbaar is in de Online Store om deze carrousel weer te geven."
+  },
+  "source": {
+    "automatic_collection": "Collectie {{ collection }} wordt automatisch gebruikt.",
+    "automatic_catalog": "Alle producten worden automatisch gebruikt."
+  },
+  "product": {
+    "featured": "Uitgelichte producten",
+    "details": "Details",
+    "price": "Prijs",
+    "vendor": "Verkoper",
+    "type": "Typ",
+    "default_type": "Product",
+    "status": "Staat",
+    "in_stock": "Op voorraad",
+    "link": "Verbinding"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Voor deze carrousellay-out is het Pro-abonnement vereist.",
+      "upgrade_help": "Upgrade het app-abonnement om een ​​voorbeeld van deze lay-out te bekijken en te publiceren."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Shopbare video",
+    "best_help": "Collectie ? Bestsellers. Kies een collectie met producten zichtbaar in de Online Store of schakel over naar Automatisch.",
+    "related_help": "Gerelateerde producten ? Productpagina",
+    "video_help": "Video + Producten"
+  }
+}

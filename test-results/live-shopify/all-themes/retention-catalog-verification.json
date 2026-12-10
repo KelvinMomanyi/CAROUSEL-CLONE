@@ -1,0 +1,204 @@
+{
+  "checkedAt": "2026-12-01T14:43:38.715Z",
+  "theme": 177238245679,
+  "catalog": [
+    {
+      "path": "/collections/all/products.json?limit=5",
+      "status": 200,
+      "locked": false,
+      "productCount": 5,
+      "productHandles": [
+        "amazing-aluminum-bag-collection1",
+        "amazing-aluminum-bag-collection10",
+        "amazing-aluminum-bag-collection11",
+        "amazing-aluminum-bag-collection12",
+        "amazing-aluminum-bag-collection13"
+      ]
+    },
+    {
+      "path": "/collections/automated-collection/products.json?limit=5",
+      "status": 200,
+      "locked": false,
+      "productCount": 5,
+      "productHandles": [
+        "amazing-aluminum-bag-collection1",
+        "amazing-aluminum-bag-collection20",
+        "amazing-aluminum-bag-collection2",
+        "amazing-aluminum-bag-collection3",
+        "amazing-aluminum-bag-collection4"
+      ]
+    },
+    {
+      "path": "/collections/automated-collection",
+      "status": 200,
+      "locked": false,
+      "productLinks": 32
+    },
+    {
+      "path": "/apps/carousel/billing-status",
+      "status": 200,
+      "locked": false,
+      "pro": "pro",
+      "active": true
+    }
+  ],
+  "blocks": [
+    {
+      "id": "audit_0",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_1",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_2",
+      "children": [
+        "script",
+        "section"
+      ],
+      "hasCarousel": true,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_3",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_4",
+      "children": [
+        "script",
+        "section"
+      ],
+      "hasCarousel": true,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_5",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_6",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_7",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_8",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_9",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_10",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_11",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_12",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_13",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_14",
+      "children": [
+        "script"
+      ],
+      "hasCarousel": false,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_15",
+      "children": [
+        "script",
+        "section"
+      ],
+      "hasCarousel": true,
+      "hotspots": 0,
+      "images": 0
+    },
+    {
+      "id": "audit_16",
+      "children": [
+        "script",
+        "section"
+      ],
+      "hasCarousel": true,
+      "hotspots": 0,
+      "images": 0
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Prethodno",
+    "next": "Sledeće",
+    "view_product": "Prikaži {{ product }}",
+    "sale": "Na prodaju",
+    "shop_product": "Kupi {{ product }}",
+    "testimonial": "Iskustvo kupca {{ number }}",
+    "image_comparison": "Prevucite da biste uporedili slike",
+    "hover_accordion": "Proširiva galerija medija",
+    "expand_panel": "Proširi {{ label }}",
+    "before": "Pre",
+    "after": "Posle",
+    "story_drag_hint": "Skrolujte ili prevucite da biste pregledali proizvode"
+  },
+  "slideshow": {
+    "aria_label": "Slajd šou proizvoda",
+    "status": "Proizvod __CURRENT__ od __TOTAL__",
+    "added": "Dodato u korpu",
+    "add_to_cart": "Dodaj u korpu",
+    "adding": "Dodavanje...",
+    "add_error": "Nije moguće dodati ovu stavku.",
+    "focus_product": "Izaberi {{ product }}",
+    "product_images": "Slike proizvoda {{ product }}",
+    "show_image": "Prikaži sliku {{ number }} za {{ product }}",
+    "sold_out": "Rasprodato",
+    "unavailable": "Nedostupno",
+    "previous": "Prethodni proizvod",
+    "next": "Sledeći proizvod"
+  },
+  "add_to_cart": "Dodaj u korpu",
+  "choose_options": "Izaberi opcije",
+  "sold_out": "Rasprodato",
+  "view_product": "Prikaži proizvod",
+  "controls": {
+    "auto_rotation": "Auto rotacija",
+    "previous": "Prethodni proizvod",
+    "next": "Sledeći proizvod",
+    "close": "Zatvorite detalje o proizvodu",
+    "group": "Kontrole vrteške"
+  },
+  "empty": {
+    "collection": "Izaberite kolekciju sa proizvodima vidljivim na Internet prodavnici ili pređite na Automatski.",
+    "selected_collection": "Ova kolekcija nema vidljivih proizvoda na Internet prodavnici. Dodajte proizvode ili izaberite drugu kolekciju.",
+    "catalog": "Dodajte proizvod koji je vidljiv u Online prodavnici da biste prikazali ovu vrtešku."
+  },
+  "source": {
+    "automatic_collection": "Kolekcija {{ collection }} se koristi automatski.",
+    "automatic_catalog": "Svi proizvodi se koriste automatski."
+  },
+  "product": {
+    "featured": "Istaknuti proizvodi",
+    "details": "Detalji",
+    "price": "Price",
+    "vendor": "Prodavac",
+    "type": "Vid",
+    "default_type": "Proizvod",
+    "status": "Status",
+    "in_stock": "Na zalihama",
+    "link": "Link"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Ovaj raspored vrteške zahteva Pro plan.",
+      "upgrade_help": "Nadogradite plan aplikacije da biste pregledali i objavili ovaj izgled."
+    }
+  },
+  "merch": {
+    "shoppable_video": "????? ?? ????????? ????????",
+    "best_help": "Kolekcija ? ??????????????. Izaberite kolekciju sa proizvodima vidljivim na Internet prodavnici ili pređite na Automatski.",
+    "related_help": "?????? ????????? ? Stranica proizvoda",
+    "video_help": "????? + Proizvodi"
+  }
+}

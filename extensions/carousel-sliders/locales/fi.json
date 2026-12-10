@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Edellinen",
+    "next": "Seuraava",
+    "view_product": "Katso {{ product }}",
+    "sale": "Myynnissä",
+    "shop_product": "Kauppa {{ product }}",
+    "testimonial": "Suosittelu {{ number }}",
+    "image_comparison": "Vertaa kuvia vetämällä",
+    "hover_accordion": "Laajentuva mediagalleria",
+    "expand_panel": "Laajenna {{ label }}",
+    "before": "Ennen",
+    "after": "Sen jälkeen",
+    "story_drag_hint": "Selaa tuotteita vierittämällä tai vetämällä"
+  },
+  "slideshow": {
+    "aria_label": "Tuotteen diaesitys",
+    "status": "Tuote __CURRENT__ / __TOTAL__",
+    "added": "Lisätty ostoskoriin",
+    "add_to_cart": "Lisää ostoskoriin",
+    "adding": "Lisätään...",
+    "add_error": "Tätä kohdetta ei voi lisätä.",
+    "focus_product": "Valitse {{ product }}",
+    "product_images": "Kuvia {{ product }}:sta",
+    "show_image": "Näytä kuva {{ number }} mallille {{ product }}",
+    "sold_out": "Loppuunmyyty",
+    "unavailable": "Ei saatavilla",
+    "previous": "Edellinen tuote",
+    "next": "Seuraava tuote"
+  },
+  "add_to_cart": "Lisää ostoskoriin",
+  "choose_options": "Valitse vaihtoehdot",
+  "sold_out": "Loppuunmyyty",
+  "view_product": "Näytä tuote",
+  "controls": {
+    "auto_rotation": "Automaattinen kierto",
+    "previous": "Edellinen tuote",
+    "next": "Seuraava tuote",
+    "close": "Sulje tuotetiedot",
+    "group": "Karuselliohjaimet"
+  },
+  "empty": {
+    "collection": "Valitse kokoelma, jonka tuotteet näkyvät verkkokaupassa tai vaihda Automaattiseen.",
+    "selected_collection": "Tässä kokoelmassa ei ole verkkokaupassa näkyviä tuotteita. Lisää tuotteita tai valitse toinen mallisto.",
+    "catalog": "Näytä tämä karuselli lisäämällä verkkokaupassa näkyvä tuote."
+  },
+  "source": {
+    "automatic_collection": "{{ collection }}:n automaattinen käyttö.",
+    "automatic_catalog": "Kaikki tuotteet käytetään automaattisesti."
+  },
+  "product": {
+    "featured": "Esittelyssä olevat tuotteet",
+    "details": "Yksityiskohdat",
+    "price": "Hinta",
+    "vendor": "Myyjä",
+    "type": "Tyyppi",
+    "default_type": "Tuote",
+    "status": "Tila",
+    "in_stock": "Varastossa",
+    "link": "Linkki"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Tämä karuselliasettelu vaatii Pro-suunnitelman.",
+      "upgrade_help": "Päivitä sovellussuunnitelma esikatsellaksesi ja julkaistaksesi tämän asettelun."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Ostettava video",
+    "best_help": "Kokoelma ? Myydyimm?t. Valitse kokoelma, jonka tuotteet näkyvät verkkokaupassa tai vaihda Automaattiseen.",
+    "related_help": "Samankaltaiset tuotteet ? Tuotesivu",
+    "video_help": "Video + Tuotteet"
+  }
+}

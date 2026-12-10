@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "view_product": "Ver {{ product }}",
+    "sale": "Oferta",
+    "shop_product": "Comprar {{ product }}",
+    "testimonial": "Testimonio {{ number }}",
+    "image_comparison": "Arrastra para comparar las imágenes",
+    "hover_accordion": "Galería multimedia expandible",
+    "expand_panel": "Expandir {{ label }}",
+    "before": "Antes",
+    "after": "Después",
+    "story_drag_hint": "Desplázate o arrastra para explorar los productos"
+  },
+  "slideshow": {
+    "aria_label": "Presentación de productos",
+    "status": "Producto __CURRENT__ de __TOTAL__",
+    "added": "Añadido al carrito",
+    "add_to_cart": "Añadir al carrito",
+    "adding": "Añadiendo…",
+    "add_error": "No se pudo añadir este producto.",
+    "focus_product": "Seleccionar {{ product }}",
+    "product_images": "Imágenes de {{ product }}",
+    "show_image": "Mostrar imagen {{ number }} de {{ product }}",
+    "sold_out": "Agotado",
+    "unavailable": "No disponible",
+    "previous": "Producto anterior",
+    "next": "Producto siguiente"
+  },
+  "add_to_cart": "Añadir al carrito",
+  "choose_options": "Elegir opciones",
+  "sold_out": "Agotado",
+  "view_product": "Ver producto",
+  "controls": {
+    "auto_rotation": "Rotación automática",
+    "previous": "Producto anterior",
+    "next": "Producto siguiente",
+    "close": "Cerrar los detalles del producto",
+    "group": "Controles del carrusel"
+  },
+  "empty": {
+    "collection": "Elige una colección con productos visibles en la tienda online o selecciona Automático.",
+    "selected_collection": "Esta colección no tiene productos visibles en la tienda online. Añade productos o elige otra colección.",
+    "catalog": "Añade un producto visible en la tienda online para mostrar este carrusel."
+  },
+  "source": {
+    "automatic_collection": "Se usa automáticamente la colección {{ collection }}.",
+    "automatic_catalog": "El modo automático utiliza todos los productos."
+  },
+  "product": {
+    "featured": "Productos destacados",
+    "details": "Detalles",
+    "price": "Precio",
+    "vendor": "Proveedor",
+    "type": "Tipo",
+    "default_type": "Producto",
+    "status": "Estado",
+    "in_stock": "En stock",
+    "link": "Enlace"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Este diseño de carrusel requiere el plan Pro.",
+      "upgrade_help": "Mejora el plan de la aplicación para previsualizar y publicar este diseño."
+    }
+  },
+  "merch": {
+    "shoppable_video": "V?deo con opci?n de compra",
+    "best_help": "Colección ? M?s vendidos. Elige una colección con productos visibles en la tienda online o selecciona Automático.",
+    "related_help": "Productos relacionados ? Página del producto",
+    "video_help": "V?deo + Productos"
+  }
+}

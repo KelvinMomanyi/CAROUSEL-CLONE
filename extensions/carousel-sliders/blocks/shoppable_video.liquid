@@ -1,0 +1,7 @@
+{%render 'analytics'%}
+{%if app.metafields.billing.pro_access%}
+{%if block.settings.video and block.settings.products!=blank%}
+{%render 'video-gallery',block:block%}
+{%elsif request.design_mode%}{{'merch.video_help'|t|escape}}{%endif%}
+{%endif%}
+{%schema%}{"name":"t:shoppable_video","target":"section","stylesheet":"merchandising.css","available_if":"{{app.metafields.billing.pro_access}}","settings":[{"type":"video","id":"video","label":"t:video"},{"type":"product_list","id":"products","label":"t:ew","limit":6},{"type":"text","id":"heading","label":"t:e"},{"type":"text","id":"design","label":"t:design_code"}]}{%endschema%}

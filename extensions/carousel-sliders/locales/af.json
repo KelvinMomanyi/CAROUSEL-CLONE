@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Vorige",
+    "next": "Volgende",
+    "view_product": "Kyk {{ product }}",
+    "sale": "Te koop",
+    "shop_product": "Winkel {{ product }}",
+    "testimonial": "Getuigskrif {{ number }}",
+    "image_comparison": "Sleep om beelde te vergelyk",
+    "hover_accordion": "Uitbreidbare mediagalery",
+    "expand_panel": "Brei {{ label }} uit",
+    "before": "Voorheen",
+    "after": "Na",
+    "story_drag_hint": "Blaai of sleep om deur produkte te blaai"
+  },
+  "slideshow": {
+    "aria_label": "Produk skyfievertoning",
+    "status": "Produk __CURRENT__ van __TOTAL__",
+    "added": "By kar gevoeg",
+    "add_to_cart": "Voeg by mandjie",
+    "adding": "Voeg tans by ...",
+    "add_error": "Kan nie hierdie item byvoeg nie.",
+    "focus_product": "Kies {{ product }}",
+    "product_images": "Beelde van {{ product }}",
+    "show_image": "Wys beeld {{ number }} vir {{ product }}",
+    "sold_out": "Uitverkoop",
+    "unavailable": "Onbeskikbaar",
+    "previous": "Vorige produk",
+    "next": "Volgende produk"
+  },
+  "add_to_cart": "Voeg by mandjie",
+  "choose_options": "Kies opsies",
+  "sold_out": "Uitverkoop",
+  "view_product": "Bekyk produk",
+  "controls": {
+    "auto_rotation": "Outo rotasie",
+    "previous": "Vorige produk",
+    "next": "Volgende produk",
+    "close": "Maak produkbesonderhede toe",
+    "group": "Karrousel kontroles"
+  },
+  "empty": {
+    "collection": "Kies 'n versameling met produkte wat op die aanlynwinkel sigbaar is of skakel oor na Outomaties.",
+    "selected_collection": "Hierdie versameling het geen produkte wat in die aanlynwinkel sigbaar is nie. Voeg produkte by of kies 'n ander versameling.",
+    "catalog": "Voeg 'n produk by wat op die aanlynwinkel sigbaar is om hierdie karrousel te vertoon."
+  },
+  "source": {
+    "automatic_collection": "Die gebruik van {{ collection }} outomaties.",
+    "automatic_catalog": "Alle produkte word outomaties gebruik."
+  },
+  "product": {
+    "featured": "Uitgeligte produkte",
+    "details": "Besonderhede",
+    "price": "Prys",
+    "vendor": "Verkoper",
+    "type": "Tipe",
+    "default_type": "Produk",
+    "status": "Status",
+    "in_stock": "In voorraad",
+    "link": "Skakel"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Hierdie karrouseluitleg vereis die Pro-plan.",
+      "upgrade_help": "Gradeer die toepassingplan op om hierdie uitleg voor te bekyk en te publiseer."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Inkopie-videos",
+    "best_help": "Versameling ? Topverkopers. Kies 'n versameling met produkte wat op die aanlynwinkel sigbaar is of skakel oor na Outomaties.",
+    "related_help": "Verwante produkte ? Produkblad",
+    "video_help": "Video + Produkte"
+  }
+}

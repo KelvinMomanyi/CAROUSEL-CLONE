@@ -1,0 +1,110 @@
+[
+  {
+    "name": "velour",
+    "id": "190545461551",
+    "wrapper": "Shopify default",
+    "developmentCopy": true,
+    "width": 1440,
+    "status": 200,
+    "renderedThemeId": 190545461551,
+    "version": "1.1.0",
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "main": {
+      "ready": true,
+      "width": 1440,
+      "height": 700,
+      "fits": true,
+      "nextWorks": true,
+      "prevWorks": true,
+      "keyWorks": true,
+      "slides": 8,
+      "image": true,
+      "cta": "Choose options",
+      "brokenCopy": false,
+      "pointerTarget": {
+        "hitsButton": true,
+        "x": 663.203125,
+        "y": 499.921875,
+        "tag": "BUTTON",
+        "className": "shv-nav-next"
+      },
+      "realInputWorks": true
+    },
+    "slideshow": {
+      "ready": true,
+      "width": 1440,
+      "height": 640,
+      "fits": true,
+      "moves": true,
+      "products": 6,
+      "optionCount": 8,
+      "variantChanged": true,
+      "brokenCopy": false
+    },
+    "coverflow": {
+      "ready": true,
+      "width": 1440,
+      "height": 560,
+      "fits": true,
+      "cards": 6,
+      "moves": true
+    },
+    "errors": [],
+    "assetErrors": []
+  },
+  {
+    "name": "velour",
+    "id": "190545461551",
+    "wrapper": "Shopify default",
+    "developmentCopy": true,
+    "width": 390,
+    "status": 200,
+    "renderedThemeId": 190545461551,
+    "version": "1.1.0",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "main": {
+      "ready": true,
+      "width": 390,
+      "height": 700,
+      "fits": true,
+      "nextWorks": true,
+      "prevWorks": true,
+      "keyWorks": true,
+      "slides": 8,
+      "image": true,
+      "cta": "Choose options",
+      "brokenCopy": false,
+      "pointerTarget": {
+        "hitsButton": true,
+        "x": 167.203125,
+        "y": 422.1875,
+        "tag": "BUTTON",
+        "className": "shv-nav-next"
+      },
+      "realInputWorks": true
+    },
+    "slideshow": {
+      "ready": true,
+      "width": 390,
+      "height": 640,
+      "fits": true,
+      "moves": true,
+      "products": 6,
+      "optionCount": 8,
+      "variantChanged": true,
+      "brokenCopy": false
+    },
+    "coverflow": {
+      "ready": true,
+      "width": 390,
+      "height": 560,
+      "fits": true,
+      "cards": 6,
+      "moves": true
+    },
+    "errors": [],
+    "assetErrors": []
+  }
+]

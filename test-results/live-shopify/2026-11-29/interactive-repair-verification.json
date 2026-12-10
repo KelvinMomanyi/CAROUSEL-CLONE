@@ -1,0 +1,61 @@
+[
+  {
+    "kind": "interactions",
+    "name": "Dawn",
+    "mobileActionName": "Choose options",
+    "coverflowReconnected": true,
+    "focusPause": {
+      "paused": true,
+      "focusInside": true
+    },
+    "editor": {
+      "status": 200,
+      "initialized": true,
+      "navigationWorks": true
+    }
+  },
+  {
+    "kind": "cart",
+    "name": "Dawn",
+    "found": true,
+    "variantChanged": true,
+    "success": true,
+    "cartBefore": 0,
+    "cartAfter": 1,
+    "badgeBefore": "Cart",
+    "badgeAfter": "Cart11 item",
+    "afterCleanup": 0
+  },
+  {
+    "kind": "interactions",
+    "name": "Tinker",
+    "mobileActionName": "Choose options",
+    "coverflowReconnected": true,
+    "focusPause": {
+      "paused": true,
+      "focusInside": true
+    },
+    "editor": {
+      "status": 200,
+      "initialized": true,
+      "navigationWorks": true
+    }
+  },
+  {
+    "kind": "cart",
+    "name": "Tinker",
+    "found": true,
+    "variantChanged": true,
+    "success": true,
+    "cartBefore": 0,
+    "cartAfter": 1,
+    "badgeBefore": "Total items in cart: 0\n    \n    \n0",
+    "badgeAfter": "Total items in cart: 1\n    \n    \n1",
+    "afterCleanup": 0
+  },
+  {
+    "kind": "consent",
+    "allowedSent": true,
+    "deniedSent": false
+  }
+]

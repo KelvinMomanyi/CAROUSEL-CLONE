@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Précédent",
+    "next": "Suivant",
+    "view_product": "Voir {{ product }}",
+    "sale": "Promotion",
+    "shop_product": "Acheter {{ product }}",
+    "testimonial": "Témoignage {{ number }}",
+    "image_comparison": "Faites glisser pour comparer les images",
+    "hover_accordion": "Galerie multimédia dépliable",
+    "expand_panel": "Développer {{ label }}",
+    "before": "Avant",
+    "after": "Après",
+    "story_drag_hint": "Faites défiler ou glisser pour parcourir les produits"
+  },
+  "slideshow": {
+    "aria_label": "Diaporama de produits",
+    "status": "Produit __CURRENT__ sur __TOTAL__",
+    "added": "Ajouté au panier",
+    "add_to_cart": "Ajouter au panier",
+    "adding": "Ajout en cours…",
+    "add_error": "Impossible d’ajouter ce produit.",
+    "focus_product": "Sélectionner {{ product }}",
+    "product_images": "Images de {{ product }}",
+    "show_image": "Afficher l’image {{ number }} de {{ product }}",
+    "sold_out": "Épuisé",
+    "unavailable": "Indisponible",
+    "previous": "Produit précédent",
+    "next": "Produit suivant"
+  },
+  "add_to_cart": "Ajouter au panier",
+  "choose_options": "Choisir les options",
+  "sold_out": "Épuisé",
+  "view_product": "Voir le produit",
+  "controls": {
+    "auto_rotation": "Rotation automatique",
+    "previous": "Produit précédent",
+    "next": "Produit suivant",
+    "close": "Fermer les détails du produit",
+    "group": "Commandes du carrousel"
+  },
+  "empty": {
+    "collection": "Choisissez une collection avec des produits visibles sur la boutique en ligne ou passez en mode Automatique.",
+    "selected_collection": "Cette collection ne contient aucun produit visible sur la boutique en ligne. Ajoutez des produits ou choisissez une autre collection.",
+    "catalog": "Ajoutez un produit visible sur la boutique en ligne pour afficher ce carrousel."
+  },
+  "source": {
+    "automatic_collection": "La collection {{ collection }} est utilisée automatiquement.",
+    "automatic_catalog": "Le mode automatique utilise tous les produits."
+  },
+  "product": {
+    "featured": "Produits mis en avant",
+    "details": "Détails",
+    "price": "Prix",
+    "vendor": "Fournisseur",
+    "type": "Type",
+    "default_type": "Produit",
+    "status": "Statut",
+    "in_stock": "En stock",
+    "link": "Lien"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Cette disposition de carrousel nécessite le forfait Pro.",
+      "upgrade_help": "Passez à un forfait supérieur pour prévisualiser et publier cette disposition."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Vid?o avec achat int?gr?",
+    "best_help": "Collection ? Meilleures ventes. Choisissez une collection avec des produits visibles sur la boutique en ligne ou passez en mode Automatique.",
+    "related_help": "Produits associ?s ? Page du produit",
+    "video_help": "Vid?o + Produits"
+  }
+}

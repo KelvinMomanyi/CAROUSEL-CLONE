@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Előző",
+    "next": "Következő",
+    "view_product": "Nézet {{ product }}",
+    "sale": "Eladó",
+    "shop_product": "{{ product }} megvásárlása",
+    "testimonial": "Beszámoló {{ number }}",
+    "image_comparison": "Húzza a képeket a képek összehasonlításához",
+    "hover_accordion": "Bővíthető médiagaléria",
+    "expand_panel": "Bontsa ki a {{ label }} elemet",
+    "before": "Előtte",
+    "after": "Utána",
+    "story_drag_hint": "Görgessen vagy húzzon a termékek böngészéséhez"
+  },
+  "slideshow": {
+    "aria_label": "Termék diavetítés",
+    "status": "__CURRENT__. termék a(z) __TOTAL__ közül",
+    "added": "Kosárba adom",
+    "add_to_cart": "Kosárba teszem",
+    "adding": "Hozzáadás...",
+    "add_error": "Ez az elem nem adható hozzá.",
+    "focus_product": "Válassza a {{ product }} lehetőséget",
+    "product_images": "{{ product }} képei",
+    "show_image": "{{ number }} kép megjelenítése {{ product }}-hoz",
+    "sold_out": "Elfogyott",
+    "unavailable": "Nem elérhető",
+    "previous": "Előző termék",
+    "next": "Következő termék"
+  },
+  "add_to_cart": "Kosárba teszem",
+  "choose_options": "Opciók kiválasztása",
+  "sold_out": "Elfogyott",
+  "view_product": "Termék megtekintése",
+  "controls": {
+    "auto_rotation": "Automatikus forgatás",
+    "previous": "Előző termék",
+    "next": "Következő termék",
+    "close": "Zárja be a termék részleteit",
+    "group": "Körhinta vezérlők"
+  },
+  "empty": {
+    "collection": "Válasszon olyan kollekciót, amelyben a termékek láthatók az Online Áruházban, vagy váltson Automatikusra.",
+    "selected_collection": "Ennek a kollekciónak nincs olyan terméke, amely az Online Áruházban látható. Adjon hozzá termékeket, vagy válasszon másik kollekciót.",
+    "catalog": "A körhinta megjelenítéséhez adjon hozzá egy terméket, amely látható az Online Áruházban."
+  },
+  "source": {
+    "automatic_collection": "A {{ collection }} automatikus használata.",
+    "automatic_catalog": "Minden termék automatikusan felhasználásra kerül."
+  },
+  "product": {
+    "featured": "Kiemelt termékek",
+    "details": "Részletek",
+    "price": "Ár",
+    "vendor": "Eladó",
+    "type": "Típus",
+    "default_type": "Termék",
+    "status": "Állapot",
+    "in_stock": "Raktáron",
+    "link": "Link"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Ehhez a körhinta-elrendezéshez a Pro-terv szükséges.",
+      "upgrade_help": "Frissítse az alkalmazástervet az elrendezés előnézetének megtekintéséhez és közzétételéhez."
+    }
+  },
+  "merch": {
+    "shoppable_video": "V?s?rolhat? vide?",
+    "best_help": "Kollekció ? Legn?pszer?bb term?kek. Válasszon olyan kollekciót, amelyben a termékek láthatók az Online Áruházban, vagy váltson Automatikusra.",
+    "related_help": "Kapcsol?d? term?kek ? Termékoldal",
+    "video_help": "Vide? + Termékek"
+  }
+}

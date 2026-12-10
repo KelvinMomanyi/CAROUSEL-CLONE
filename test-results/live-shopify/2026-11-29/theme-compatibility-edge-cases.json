@@ -1,0 +1,50 @@
+{
+  "productSlideshow": {
+    "configuredSeconds": "2",
+    "before": "-1",
+    "after": "-1",
+    "manualNextWorks": true
+  },
+  "touch": {
+    "beforeSwipe": "1",
+    "afterSwipe": "1",
+    "afterTap": "2",
+    "swipeChangedSlide": false,
+    "nextTapChangedSlide": true
+  },
+  "emptyCollections": {
+    "emptyRenderCount": 0,
+    "noSelectionRenderCount": 0
+  },
+  "smallScreen": {
+    "viewport": 320,
+    "width": 290,
+    "height": 700
+  },
+  "productHandoff": {
+    "status": 200,
+    "path": "/products/amazing-aluminum-bag-collection10"
+  },
+  "fragranceWithoutCarousel": {
+    "status": 200,
+    "theme": "fragrance",
+    "carousel": false,
+    "viewport": 539,
+    "pageWidth": 539,
+    "errors": [
+      "SecurityError: Failed to read a named property 'addEventListener' from 'Window': Blocked a frame with origin \"https://newsliderapp.myshopify.com\" from accessing a cross-origin frame."
+    ]
+  },
+  "fragranceCollectionWithoutCarousel": {
+    "status": 200,
+    "errors": [
+      "Identifier 'currencySymbol' has already been declared",
+      "SecurityError: Failed to read a named property 'addEventListener' from 'Window': Blocked a frame with origin \"https://newsliderapp.myshopify.com\" from accessing a cross-origin frame.",
+      "Cannot read properties of null (reading 'addEventListener')"
+    ]
+  },
+  "vintageBaseline": {
+    "status": 200,
+    "theme": "debut-vintage-theme"
+  }
+}

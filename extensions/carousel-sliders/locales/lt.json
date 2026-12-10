@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Ankstesnis",
+    "next": "Kitas",
+    "view_product": "Žiūrėti {{ product }}",
+    "sale": "Parduodama",
+    "shop_product": "Parduotuvė {{ product }}",
+    "testimonial": "Atsiliepimas {{ number }}",
+    "image_comparison": "Vilkite, kad palygintumėte vaizdus",
+    "hover_accordion": "Išplečiama žiniasklaidos galerija",
+    "expand_panel": "Išskleiskite {{ label }}",
+    "before": "Prieš",
+    "after": "Po",
+    "story_drag_hint": "Norėdami naršyti produktus, slinkite arba vilkite"
+  },
+  "slideshow": {
+    "aria_label": "Prekės skaidrių demonstracija",
+    "status": "Prekė __CURRENT__ iš __TOTAL__",
+    "added": "Į krepšelį",
+    "add_to_cart": "Į krepšelį",
+    "adding": "Pridedama...",
+    "add_error": "Nepavyko pridėti šio elemento.",
+    "focus_product": "Pasirinkite {{ product }}",
+    "product_images": "{{ product }} vaizdai",
+    "show_image": "Rodyti vaizdą {{ number }}, skirtą {{ product }}",
+    "sold_out": "Išparduota",
+    "unavailable": "Nepasiekiamas",
+    "previous": "Ankstesnė prekė",
+    "next": "Kita prekė"
+  },
+  "add_to_cart": "Į krepšelį",
+  "choose_options": "Pasirinkti parinktis",
+  "sold_out": "Išparduota",
+  "view_product": "Peržiūrėti prekę",
+  "controls": {
+    "auto_rotation": "Automatinis sukimasis",
+    "previous": "Ankstesnė prekė",
+    "next": "Kita prekė",
+    "close": "Uždarykite išsamią produkto informaciją",
+    "group": "Karuselės valdikliai"
+  },
+  "empty": {
+    "collection": "Pasirinkite kolekciją su produktais matomais Internetinėje parduotuvėje arba perjunkite į Automatinis.",
+    "selected_collection": "Šioje kolekcijoje nėra internetinėje parduotuvėje matomų prekių. Pridėkite produktų arba pasirinkite kitą kolekciją.",
+    "catalog": "Pridėkite prekę, kuri matoma Internetinėje parduotuvėje, kad būtų rodoma ši karuselė."
+  },
+  "source": {
+    "automatic_collection": "Naudojant {{ collection }} automatiškai.",
+    "automatic_catalog": "Visi produktai naudojami automatiškai."
+  },
+  "product": {
+    "featured": "Siūlomos prekės",
+    "details": "Detalės",
+    "price": "Kaina",
+    "vendor": "Pardavėjas",
+    "type": "Tipas",
+    "default_type": "Gaminys",
+    "status": "Būklė",
+    "in_stock": "Sandėlyje",
+    "link": "Nuoroda"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Šiam karuselės išdėstymui reikalingas Pro planas.",
+      "upgrade_help": "Atnaujinkite programos planą, kad peržiūrėtumėte ir paskelbtumėte šį išdėstymą."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Vaizdo ?ra?as su pirkimo nuorodomis",
+    "best_help": "Kolekcija ? Perkamiausi. Pasirinkite kolekciją su produktais matomais Internetinėje parduotuvėje arba perjunkite į Automatinis.",
+    "related_help": "Susijusios prek?s ? Prekės puslapis",
+    "video_help": "Vaizdo ?ra?as + Gaminiai"
+  }
+}

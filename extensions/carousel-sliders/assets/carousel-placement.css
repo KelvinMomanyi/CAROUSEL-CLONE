@@ -1,0 +1,11 @@
+/* Horizon's flex panel can otherwise shrink a block with positioned slides to zero width. */
+.layout-panel-flex > .shopify-block:has(
+  > [data-carousel-root],
+  > carousel-related > [data-carousel-root],
+  > link[href*="carousel-placement.css"] ~ :is(div, section)
+) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}

@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Poprzedni",
+    "next": "Dalej",
+    "view_product": "Zobacz {{ product }}",
+    "sale": "W sprzedaży",
+    "shop_product": "Kupuj {{ product }}",
+    "testimonial": "Świadectwo {{ number }}",
+    "image_comparison": "Przeciągnij, aby porównać obrazy",
+    "hover_accordion": "Rozszerzalna galeria multimediów",
+    "expand_panel": "Rozwiń {{ label }}",
+    "before": "Przed",
+    "after": "Po",
+    "story_drag_hint": "Przewiń lub przeciągnij, aby przeglądać produkty"
+  },
+  "slideshow": {
+    "aria_label": "Pokaz slajdów produktu",
+    "status": "Produkt __CURRENT__ z __TOTAL__",
+    "added": "Dodano do koszyka",
+    "add_to_cart": "Dodaj do koszyka",
+    "adding": "Dodawanie...",
+    "add_error": "Nie można dodać tego elementu.",
+    "focus_product": "Wybierz {{ product }}",
+    "product_images": "Obrazy {{ product }}",
+    "show_image": "Pokaż obraz {{ number }} dla {{ product }}",
+    "sold_out": "Wyprzedane",
+    "unavailable": "Niedostępne",
+    "previous": "Poprzedni produkt",
+    "next": "Następny produkt"
+  },
+  "add_to_cart": "Dodaj do koszyka",
+  "choose_options": "Wybierz opcje",
+  "sold_out": "Wyprzedane",
+  "view_product": "Zobacz produkt",
+  "controls": {
+    "auto_rotation": "Automatyczny obrót",
+    "previous": "Poprzedni produkt",
+    "next": "Następny produkt",
+    "close": "Zamknij szczegóły produktu",
+    "group": "Sterowanie karuzelą"
+  },
+  "empty": {
+    "collection": "Wybierz kolekcję z produktami widocznymi w Sklepie Internetowym lub przejdź na opcję Automatyczną.",
+    "selected_collection": "W tej kolekcji nie ma produktów widocznych w Sklepie Internetowym. Dodaj produkty lub wybierz inną kolekcję.",
+    "catalog": "Dodaj produkt widoczny w Sklepie Internetowym, aby wyświetlić tę karuzelę."
+  },
+  "source": {
+    "automatic_collection": "Automatyczne użycie {{ collection }}.",
+    "automatic_catalog": "Wszystkie produkty są wykorzystywane automatycznie."
+  },
+  "product": {
+    "featured": "Polecane produkty",
+    "details": "Szczegóły",
+    "price": "Cena",
+    "vendor": "Sprzedawca",
+    "type": "Typ",
+    "default_type": "Produkt",
+    "status": "Stan",
+    "in_stock": "W magazynie",
+    "link": "Link"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Ten układ karuzeli wymaga planu Pro.",
+      "upgrade_help": "Zaktualizuj plan aplikacji, aby wyświetlić podgląd i opublikować ten układ."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Wideo z mo?liwo?ci? zakupu",
+    "best_help": "Kolekcja ? Bestsellery. Wybierz kolekcję z produktami widocznymi w Sklepie Internetowym lub przejdź na opcję Automatyczną.",
+    "related_help": "Powi?zane produkty ? Strona produktu",
+    "video_help": "Wideo + Produkty"
+  }
+}

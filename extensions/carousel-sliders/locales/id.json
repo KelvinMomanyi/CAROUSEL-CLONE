@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Sebelumnya",
+    "next": "Selanjutnya",
+    "view_product": "Lihat {{ product }}",
+    "sale": "Dijual",
+    "shop_product": "Belanja {{ product }}",
+    "testimonial": "Kesaksian {{ number }}",
+    "image_comparison": "Tarik untuk membandingkan gambar",
+    "hover_accordion": "Galeri media yang dapat diperluas",
+    "expand_panel": "Perluas {{ label }}",
+    "before": "Sebelumnya",
+    "after": "Setelah",
+    "story_drag_hint": "Gulir atau seret untuk menelusuri produk"
+  },
+  "slideshow": {
+    "aria_label": "Tampilan slide produk",
+    "status": "Produk __CURRENT__ dari __TOTAL__",
+    "added": "Ditambahkan ke troli",
+    "add_to_cart": "Tambahkan ke keranjang",
+    "adding": "Menambahkan...",
+    "add_error": "Tidak dapat menambahkan item ini.",
+    "focus_product": "Pilih {{ product }}",
+    "product_images": "Gambar {{ product }}",
+    "show_image": "Tampilkan gambar {{ number }} untuk {{ product }}",
+    "sold_out": "Habis",
+    "unavailable": "Tidak tersedia",
+    "previous": "Produk sebelumnya",
+    "next": "Produk berikutnya"
+  },
+  "add_to_cart": "Tambahkan ke keranjang",
+  "choose_options": "Pilih opsi",
+  "sold_out": "Habis",
+  "view_product": "Lihat produk",
+  "controls": {
+    "auto_rotation": "Rotasi otomatis",
+    "previous": "Produk sebelumnya",
+    "next": "Produk berikutnya",
+    "close": "Tutup detail produk",
+    "group": "Kontrol korsel"
+  },
+  "empty": {
+    "collection": "Pilih koleksi dengan produk yang terlihat di Toko Online atau alihkan ke Otomatis.",
+    "selected_collection": "Koleksi ini tidak memiliki produk yang terlihat di Toko Online. Tambahkan produk atau pilih koleksi lain.",
+    "catalog": "Tambahkan produk yang terlihat di Toko Online untuk menampilkan carousel ini."
+  },
+  "source": {
+    "automatic_collection": "Menggunakan {{ collection }} secara otomatis.",
+    "automatic_catalog": "Semua produk digunakan secara otomatis."
+  },
+  "product": {
+    "featured": "Produk unggulan",
+    "details": "Detail",
+    "price": "Harga",
+    "vendor": "Penjual",
+    "type": "Tipe",
+    "default_type": "Produk",
+    "status": "Keadaan",
+    "in_stock": "Tersedia",
+    "link": "Tautan"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Tata letak carousel ini memerlukan paket Pro.",
+      "upgrade_help": "Tingkatkan rencana aplikasi untuk melihat pratinjau dan mempublikasikan tata letak ini."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Video belanja",
+    "best_help": "Koleksi ? Terlaris. Pilih koleksi dengan produk yang terlihat di Toko Online atau alihkan ke Otomatis.",
+    "related_help": "Produk terkait ? Halaman produk",
+    "video_help": "Video + Produk"
+  }
+}

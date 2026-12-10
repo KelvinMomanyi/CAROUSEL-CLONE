@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Iliyotangulia",
+    "next": "Inayofuata",
+    "view_product": "Tazama {{ product }}",
+    "sale": "Ofa",
+    "shop_product": "Nunua {{ product }}",
+    "testimonial": "Maoni ya mteja {{ number }}",
+    "image_comparison": "Buruta ili kulinganisha picha",
+    "hover_accordion": "Matunzio ya picha yanayoweza kupanuliwa",
+    "expand_panel": "Panua {{ label }}",
+    "before": "Kabla",
+    "after": "Baada",
+    "story_drag_hint": "Sogeza au buruta ili kuvinjari bidhaa"
+  },
+  "slideshow": {
+    "aria_label": "Onyesho la slaidi za bidhaa",
+    "status": "Bidhaa __CURRENT__ kati ya __TOTAL__",
+    "added": "Imeongezwa kwenye kikapu",
+    "add_to_cart": "Ongeza kwenye kikapu",
+    "adding": "Inaongezwa…",
+    "add_error": "Haikuwezekana kuongeza bidhaa hii.",
+    "focus_product": "Chagua {{ product }}",
+    "product_images": "Picha za {{ product }}",
+    "show_image": "Onyesha picha ya {{ number }} ya {{ product }}",
+    "sold_out": "Imeisha",
+    "unavailable": "Haipatikani",
+    "previous": "Bidhaa iliyotangulia",
+    "next": "Bidhaa inayofuata"
+  },
+  "add_to_cart": "Ongeza kwenye kikapu",
+  "choose_options": "Chagua chaguo",
+  "sold_out": "Imeisha",
+  "view_product": "Tazama bidhaa",
+  "controls": {
+    "auto_rotation": "Zungusha otomatiki",
+    "previous": "Bidhaa iliyotangulia",
+    "next": "Bidhaa inayofuata",
+    "close": "Funga maelezo ya bidhaa",
+    "group": "Vidhibiti vya karoseli"
+  },
+  "empty": {
+    "collection": "Chagua mkusanyiko wenye bidhaa zinazoonekana katika duka la mtandaoni au chagua Otomatiki.",
+    "selected_collection": "Mkusanyiko huu hauna bidhaa zinazoonekana katika duka la mtandaoni. Ongeza bidhaa au chagua mkusanyiko mwingine.",
+    "catalog": "Ongeza bidhaa inayoonekana katika duka la mtandaoni ili kuonyesha karoseli hii."
+  },
+  "source": {
+    "automatic_collection": "Mkusanyiko {{ collection }} unatumika otomatiki.",
+    "automatic_catalog": "Bidhaa zote zinatumika otomatiki."
+  },
+  "product": {
+    "featured": "Bidhaa zilizoangaziwa",
+    "details": "Maelezo",
+    "price": "Bei",
+    "vendor": "Muuzaji",
+    "type": "Aina",
+    "default_type": "Bidhaa",
+    "status": "Hali",
+    "in_stock": "Inapatikana",
+    "link": "Kiungo"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Mpangilio huu wa karoseli unahitaji mpango wa Pro.",
+      "upgrade_help": "Boresha mpango wa programu ili kukagua na kuchapisha mpangilio huu."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Video ya ununuzi",
+    "best_help": "Mkusanyiko ? Zinazouzwa zaidi. Chagua mkusanyiko wenye bidhaa zinazoonekana katika duka la mtandaoni au chagua Otomatiki.",
+    "related_help": "Bidhaa zinazohusiana ? Ukurasa wa bidhaa",
+    "video_help": "Video + Bidhaa"
+  }
+}

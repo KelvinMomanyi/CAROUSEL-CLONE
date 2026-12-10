@@ -1,0 +1,46 @@
+[
+  {
+    "name": "dawn",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/password",
+    "title": "NewSliderApp",
+    "text": "NewSliderApp\n\nThis store is password protected. Use the password to enter the store.\n\nEnter store password\nEnter\nAre you the store owner? Log in here",
+    "password": true,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  },
+  {
+    "name": "tinker",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/password",
+    "title": "NewSliderApp",
+    "text": "NewSliderApp\n\nThis store is password protected. Use the password to enter the store.\n\nEnter store password\nEnter\nAre you the store owner? Log in here",
+    "password": true,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  },
+  {
+    "name": "app-preview",
+    "status": 402,
+    "url": "https://carousel-clone-zeta.vercel.app/preview/carousel_slider",
+    "title": "Deployment Paused",
+    "text": "This deployment is temporarily paused\n\ncpt1::rzfxx-1795941636814-7bf94aafafd6",
+    "password": false,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  },
+  {
+    "name": "billing-proxy",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/password",
+    "title": "NewSliderApp",
+    "text": "NewSliderApp\n\nThis store is password protected. Use the password to enter the store.\n\nEnter store password\nEnter\nAre you the store owner? Log in here",
+    "password": true,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  }
+]

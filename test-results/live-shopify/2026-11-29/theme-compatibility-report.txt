@@ -1,0 +1,28 @@
+Carousel Slider compatibility and onboarding audit
+
+The live main Carousel Slider passed 28 storefront checks across five unpublished themes. The tests used real Shopify products in Chrome at 1440px and 390px.
+
+Theme                      Templates tested                     Passed
+Dawn                       Home                                 2 of 2
+Tinker                     Home                                 2 of 2
+test-data                  Home, product, collection, page      8 of 8
+fragrance                  Home, product, collection, page      8 of 8
+fragranceTheme/master      Home, product, collection, page      8 of 8
+
+Each pass verified that the correct Shopify theme rendered the app block, assets loaded, the carousel fit the viewport, and next, previous, and keyboard controls advanced the slides. A separate 320px test verified a real tap on Next and followed the product link to a real product page. The earlier repair verification also exercised Product Slideshow variant selection, quick add, and cart badge updates on Dawn and Tinker.
+
+The older fragrance draft showed page-level horizontal overflow and JavaScript errors. The same JavaScript errors appeared again without the Carousel. A narrow-screen baseline also showed a widened viewport without the app block. The slider fit and responded to navigation on every fragrance page tested.
+
+Onboarding and usability findings
+
+1. Product Slideshow exposes an autoplay setting that has no effect. The live block stayed on the same slide after 4.6 seconds with autoplay set to two seconds. Its Next arrow worked.
+2. The main Carousel ignores horizontal swipes. An emulated touch swipe held the same slide. Tapping Next immediately advanced it.
+3. An empty collection or a blank collection picker produces no carousel on the storefront. The block includes a notice in theme editor mode. This can make an added block look broken when a merchant switches to the storefront preview.
+4. Vintage Debut uses a Liquid home template. The Shopify Add to theme app-block flow requires a compatible JSON template. See https://shopify.dev/docs/storefronts/themes/architecture/blocks/app-blocks.
+5. The development shop unlocks all Pro layouts. A review of the app code shows non-development shops receive a seven-day trial and Pro layouts require an entitlement. A regular-shop install, trial expiry, and paid onboarding were outside this test.
+
+The results identify concrete friction points. They do not establish why past merchants uninstalled. They also do not establish compatibility with other Shopify themes, browsers, or every layout.
+
+The three additional themes were tested by temporarily saving the app block to draft template settings. Those fixtures were removed and cleanup was verified. The storefront checks cover what shoppers see after saving. The actual Add to theme click and Save action are still pending Shopify Admin sign-in.
+
+Evidence: theme-compatibility-results.json and theme-compatibility-edge-cases.json.

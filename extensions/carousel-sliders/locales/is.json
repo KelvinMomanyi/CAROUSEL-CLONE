@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Fyrri",
+    "next": "Næst",
+    "view_product": "Skoða {{ product }}",
+    "sale": "Til sölu",
+    "shop_product": "Verslun {{ product }}",
+    "testimonial": "Vitnisburður {{ number }}",
+    "image_comparison": "Dragðu til að bera saman myndir",
+    "hover_accordion": "Stækkanlegt fjölmiðlagallerí",
+    "expand_panel": "Stækka {{ label }}",
+    "before": "Áður",
+    "after": "Eftir",
+    "story_drag_hint": "Skrunaðu eða dragðu til að skoða vörur"
+  },
+  "slideshow": {
+    "aria_label": "Vörumyndasýning",
+    "status": "Vara __CURRENT__ af __TOTAL__",
+    "added": "Bætt í körfu",
+    "add_to_cart": "Setja í körfu",
+    "adding": "Bætir við...",
+    "add_error": "Ekki er hægt að bæta þessu atriði við.",
+    "focus_product": "Veldu {{ product }}",
+    "product_images": "Myndir af {{ product }}",
+    "show_image": "Sýna mynd {{ number }} fyrir {{ product }}",
+    "sold_out": "Uppselt",
+    "unavailable": "Ekki til",
+    "previous": "Fyrri vara",
+    "next": "Næsta vara"
+  },
+  "add_to_cart": "Setja í körfu",
+  "choose_options": "Velja valkosti",
+  "sold_out": "Uppselt",
+  "view_product": "Skoða vöru",
+  "controls": {
+    "auto_rotation": "Sjálfvirk snúningur",
+    "previous": "Fyrri vara",
+    "next": "Næsta vara",
+    "close": "Lokaðu vöruupplýsingum",
+    "group": "Hringekjastýringar"
+  },
+  "empty": {
+    "collection": "Veldu safn með vörum sem sjást í Netverslun eða skiptu yfir í Sjálfvirkt.",
+    "selected_collection": "Þetta safn hefur engar vörur sýnilegar í netversluninni. Bættu við vörum eða veldu annað safn.",
+    "catalog": "Bættu við vöru sem er sýnileg á Netverslun til að sýna þessa hringekju."
+  },
+  "source": {
+    "automatic_collection": "Notkun {{ collection }} sjálfkrafa.",
+    "automatic_catalog": "Allar vörur eru notaðar sjálfkrafa."
+  },
+  "product": {
+    "featured": "Valdar vörur",
+    "details": "Nánar",
+    "price": "Verð",
+    "vendor": "Seljandi",
+    "type": "Tegund",
+    "default_type": "Vara",
+    "status": "Staða",
+    "in_stock": "Á lager",
+    "link": "Hlekkur"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Þetta hringekjuskipulag krefst Pro áætlunarinnar.",
+      "upgrade_help": "Uppfærðu appáætlunina til að forskoða og birta þetta útlit."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Myndskei? me? kaupm?guleika",
+    "best_help": "Vörusafn ? Mest seldu v?rur. Veldu safn með vörum sem sjást í Netverslun eða skiptu yfir í Sjálfvirkt.",
+    "related_help": "Tengdar v?rur ? Vörusíða",
+    "video_help": "Myndskei? + Vörur"
+  }
+}

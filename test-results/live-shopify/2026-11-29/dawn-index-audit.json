@@ -1,0 +1,237 @@
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Browse our latest products",
+            "heading_size": "h0"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop all",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button"
+      ],
+      "settings": {
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "1747643623847ddfb7": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "174765893091d58fc2": {
+      "type": "apps",
+      "blocks": {
+        "ai_agent_ai_agent_MVKWh7": {
+          "type": "shopify://apps/aovboost/blocks/ai-agent/39269176-3a65-4d87-9aa9-6ab7fcdf60ad",
+          "settings": {
+            "modal_background_color": "#ffffff",
+            "image_section_Background_color": "#ffffff",
+            "modal_border_radius": 12,
+            "modal_title_color": "#333333",
+            "modal_title_fontSize": 16,
+            "modal_price_color": "#333333",
+            "modal_price_fontSize": 14,
+            "modal_text_color": "#555555",
+            "modal_text_fontSize": 16,
+            "modal_button_color": "#000000",
+            "modal_Button_text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "ai_agent_ai_agent_MVKWh7"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "1757215525f72dc504": {
+      "type": "apps",
+      "blocks": {
+        "carousel_slider_slider_4nTrAm": {
+          "type": "shopify://apps/carousel-slider/blocks/slider/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {
+            "selected_collection": "",
+            "text_color": "#ffffff",
+            "font_size": 20,
+            "font_weight": 400,
+            "text_color2": "#ffffff",
+            "font_size1": 20,
+            "font_weight1": 400,
+            "icon_color": "#ffffff",
+            "icon_thickness": 1.2,
+            "icon_size": 30,
+            "addToCart_size": 20,
+            "addToCart_color": "#ffffff",
+            "gradient_color_start": "#000000",
+            "gradient_color_end": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "carousel_slider_slider_4nTrAm"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "carousel_audit_20261129": {
+      "type": "apps",
+      "blocks": {
+        "audit_0": {
+          "type": "shopify://apps/carousel-slider/blocks/slider/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_1": {
+          "type": "shopify://apps/carousel-slider/blocks/slide9/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_2": {
+          "type": "shopify://apps/carousel-slider/blocks/animated_hero/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_3": {
+          "type": "shopify://apps/carousel-slider/blocks/infinite_marquee/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_4": {
+          "type": "shopify://apps/carousel-slider/blocks/testimonials/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_5": {
+          "type": "shopify://apps/carousel-slider/blocks/product-slideshow/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_6": {
+          "type": "shopify://apps/carousel-slider/blocks/product_coverflow/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_7": {
+          "type": "shopify://apps/carousel-slider/blocks/slide2/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_8": {
+          "type": "shopify://apps/carousel-slider/blocks/slide4/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_9": {
+          "type": "shopify://apps/carousel-slider/blocks/slide5/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_10": {
+          "type": "shopify://apps/carousel-slider/blocks/slide7/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_11": {
+          "type": "shopify://apps/carousel-slider/blocks/slide8/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_12": {
+          "type": "shopify://apps/carousel-slider/blocks/slide11/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_13": {
+          "type": "shopify://apps/carousel-slider/blocks/slide12/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_14": {
+          "type": "shopify://apps/carousel-slider/blocks/product_story/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_15": {
+          "type": "shopify://apps/carousel-slider/blocks/shoppable_gallery/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        },
+        "audit_16": {
+          "type": "shopify://apps/carousel-slider/blocks/image_reveal/fbbe315f-3658-4f01-a003-060ca46c0a49",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "audit_0",
+        "audit_1",
+        "audit_2",
+        "audit_3",
+        "audit_4",
+        "audit_5",
+        "audit_6",
+        "audit_7",
+        "audit_8",
+        "audit_9",
+        "audit_10",
+        "audit_11",
+        "audit_12",
+        "audit_13",
+        "audit_14",
+        "audit_15",
+        "audit_16"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "featured_collection",
+    "1747643623847ddfb7",
+    "174765893091d58fc2",
+    "1757215525f72dc504",
+    "carousel_audit_20261129"
+  ]
+}

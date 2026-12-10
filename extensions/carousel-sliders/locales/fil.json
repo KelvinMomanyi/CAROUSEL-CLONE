@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Nakaraan",
+    "next": "Susunod",
+    "view_product": "Tingnan ang {{ product }}",
+    "sale": "Sa pagbebenta",
+    "shop_product": "Mamili ng {{ product }}",
+    "testimonial": "Patotoo ng customer {{ number }}",
+    "image_comparison": "I-drag upang ihambing ang mga larawan",
+    "hover_accordion": "Napapalawak na media gallery",
+    "expand_panel": "Palawakin ang {{ label }}",
+    "before": "Noon",
+    "after": "Pagkatapos",
+    "story_drag_hint": "Mag-scroll o mag-drag para mag-browse ng mga produkto"
+  },
+  "slideshow": {
+    "aria_label": "Slideshow ng produkto",
+    "status": "Produkto __CURRENT__ sa __TOTAL__",
+    "added": "Idinagdag sa cart",
+    "add_to_cart": "Idagdag sa cart",
+    "adding": "Nagdaragdag...",
+    "add_error": "Hindi maidagdag ang item na ito.",
+    "focus_product": "Piliin ang {{ product }}",
+    "product_images": "Mga larawan ng {{ product }}",
+    "show_image": "Ipakita ang larawan {{ number }} para sa {{ product }}",
+    "sold_out": "Ubos na",
+    "unavailable": "Hindi magagamit",
+    "previous": "Nakaraang produkto",
+    "next": "Susunod na produkto"
+  },
+  "add_to_cart": "Idagdag sa cart",
+  "choose_options": "Pumili ng mga opsyon",
+  "sold_out": "Ubos na",
+  "view_product": "Tingnan ang produkto",
+  "controls": {
+    "auto_rotation": "Awtomatikong pag-ikot",
+    "previous": "Nakaraang produkto",
+    "next": "Susunod na produkto",
+    "close": "Isara ang mga detalye ng produkto",
+    "group": "Mga kontrol ng Carousel"
+  },
+  "empty": {
+    "collection": "Pumili ng koleksyon na may mga produktong makikita sa Online Store o lumipat sa Awtomatiko.",
+    "selected_collection": "Ang koleksyon na ito ay walang mga produktong makikita sa Online Store. Magdagdag ng mga produkto o pumili ng isa pang koleksyon.",
+    "catalog": "Magdagdag ng produkto na nakikita sa Online Store para ipakita ang carousel na ito."
+  },
+  "source": {
+    "automatic_collection": "Awtomatikong gumagamit ng {{ collection }}.",
+    "automatic_catalog": "Lahat ng mga produkto ay awtomatikong ginagamit."
+  },
+  "product": {
+    "featured": "Mga tampok na produkto",
+    "details": "Mga Detalye",
+    "price": "Presyo",
+    "vendor": "Nagtitinda",
+    "type": "Uri",
+    "default_type": "Produkto",
+    "status": "Katayuan",
+    "in_stock": "Sa stock",
+    "link": "Link"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Ang layout ng carousel na ito ay nangangailangan ng Pro plan.",
+      "upgrade_help": "I-upgrade ang plano ng app para i-preview at i-publish ang layout na ito."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Video na puwedeng bilhan",
+    "best_help": "Koleksyon ? Pinakamabenta. Pumili ng koleksyon na may mga produktong makikita sa Online Store o lumipat sa Awtomatiko.",
+    "related_help": "Mga kaugnay na produkto ? Pahina ng produkto",
+    "video_help": "Video + Mga Produkto"
+  }
+}

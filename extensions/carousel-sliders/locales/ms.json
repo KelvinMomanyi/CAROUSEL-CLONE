@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Sebelumnya",
+    "next": "Seterusnya",
+    "view_product": "Lihat {{ product }}",
+    "sale": "Dijual",
+    "shop_product": "Kedai {{ product }}",
+    "testimonial": "Testimoni {{ number }}",
+    "image_comparison": "Seret untuk membandingkan imej",
+    "hover_accordion": "Galeri media boleh dikembangkan",
+    "expand_panel": "Kembangkan {{ label }}",
+    "before": "Sebelum ini",
+    "after": "Selepas",
+    "story_drag_hint": "Tatal atau seret untuk menyemak imbas produk"
+  },
+  "slideshow": {
+    "aria_label": "Tayangan slaid produk",
+    "status": "Produk __CURRENT__ daripada __TOTAL__",
+    "added": "Ditambah pada troli",
+    "add_to_cart": "Tambah ke troli",
+    "adding": "Menambah...",
+    "add_error": "Tidak dapat menambah item ini.",
+    "focus_product": "Pilih {{ product }}",
+    "product_images": "Imej {{ product }}",
+    "show_image": "Tunjukkan imej {{ number }} untuk {{ product }}",
+    "sold_out": "Kehabisan stok",
+    "unavailable": "Tidak tersedia",
+    "previous": "Produk sebelumnya",
+    "next": "Produk seterusnya"
+  },
+  "add_to_cart": "Tambah ke troli",
+  "choose_options": "Pilih pilihan",
+  "sold_out": "Kehabisan stok",
+  "view_product": "Lihat produk",
+  "controls": {
+    "auto_rotation": "Putaran automatik",
+    "previous": "Produk sebelumnya",
+    "next": "Produk seterusnya",
+    "close": "Tutup butiran produk",
+    "group": "Kawalan karusel"
+  },
+  "empty": {
+    "collection": "Pilih koleksi dengan produk kelihatan di Kedai Dalam Talian atau tukar kepada Automatik.",
+    "selected_collection": "Koleksi ini tidak mempunyai produk yang kelihatan di Kedai Dalam Talian. Tambah produk atau pilih koleksi lain.",
+    "catalog": "Tambah produk yang boleh dilihat di Kedai Dalam Talian untuk memaparkan karusel ini."
+  },
+  "source": {
+    "automatic_collection": "Menggunakan {{ collection }} secara automatik.",
+    "automatic_catalog": "Semua produk digunakan secara automatik."
+  },
+  "product": {
+    "featured": "Produk pilihan",
+    "details": "Butiran",
+    "price": "Harga",
+    "vendor": "Penjual",
+    "type": "Jenis",
+    "default_type": "Produk",
+    "status": "Status",
+    "in_stock": "Dalam stok",
+    "link": "Pautan"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Susun atur karusel ini memerlukan pelan Pro.",
+      "upgrade_help": "Tingkatkan rancangan apl untuk pratonton dan terbitkan reka letak ini."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Video boleh beli",
+    "best_help": "Koleksi ? Terlaris. Pilih koleksi dengan produk kelihatan di Kedai Dalam Talian atau tukar kepada Automatik.",
+    "related_help": "Produk berkaitan ? Halaman produk",
+    "video_help": "Video + Produk"
+  }
+}

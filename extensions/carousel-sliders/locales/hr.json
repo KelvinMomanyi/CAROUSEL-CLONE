@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Prethodni",
+    "next": "Dalje",
+    "view_product": "Prikaz {{ product }}",
+    "sale": "Na prodaju",
+    "shop_product": "Dućan {{ product }}",
+    "testimonial": "Iskaz {{ number }}",
+    "image_comparison": "Povucite za usporedbu slika",
+    "hover_accordion": "Proširiva medijska galerija",
+    "expand_panel": "Proširi {{ label }}",
+    "before": "Prije",
+    "after": "Nakon",
+    "story_drag_hint": "Pomaknite se ili povucite za pregledavanje proizvoda"
+  },
+  "slideshow": {
+    "aria_label": "Prikaz proizvoda",
+    "status": "Proizvod __CURRENT__ od __TOTAL__",
+    "added": "Dodano u košaricu",
+    "add_to_cart": "Dodaj u košaricu",
+    "adding": "Dodavanje...",
+    "add_error": "Nije moguće dodati ovu stavku.",
+    "focus_product": "Odaberite {{ product }}",
+    "product_images": "Slike {{ product }}",
+    "show_image": "Prikaži sliku {{ number }} za {{ product }}",
+    "sold_out": "Rasprodano",
+    "unavailable": "Nedostupno",
+    "previous": "Prethodni proizvod",
+    "next": "Sljedeći proizvod"
+  },
+  "add_to_cart": "Dodaj u košaricu",
+  "choose_options": "Odaberi opcije",
+  "sold_out": "Rasprodano",
+  "view_product": "Prikaži proizvod",
+  "controls": {
+    "auto_rotation": "Automatska rotacija",
+    "previous": "Prethodni proizvod",
+    "next": "Sljedeći proizvod",
+    "close": "Zatvori detalje proizvoda",
+    "group": "Kontrole vrtuljka"
+  },
+  "empty": {
+    "collection": "Odaberite kolekciju s proizvodima vidljivim u Online trgovini ili se prebacite na Automatski.",
+    "selected_collection": "Ova kolekcija nema proizvoda vidljivih u Online trgovini. Dodajte proizvode ili odaberite drugu kolekciju.",
+    "catalog": "Dodajte proizvod koji je vidljiv na Internetskoj trgovini za prikaz ovog vrtuljka."
+  },
+  "source": {
+    "automatic_collection": "Kolekcija {{ collection }} koristi se automatski.",
+    "automatic_catalog": "Svi se proizvodi koriste automatski."
+  },
+  "product": {
+    "featured": "Istaknuti proizvodi",
+    "details": "Pojedinosti",
+    "price": "Cijena",
+    "vendor": "Prodavač",
+    "type": "Vrsta",
+    "default_type": "Proizvod",
+    "status": "Status",
+    "in_stock": "Na zalihi",
+    "link": "Veza"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Ovaj izgled vrtuljka zahtijeva Pro plan.",
+      "upgrade_help": "Nadogradite plan aplikacije za pregled i objavljivanje ovog izgleda."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Video s mogu?no??u kupnje",
+    "best_help": "Kolekcija ? Najprodavaniji proizvodi. Odaberite kolekciju s proizvodima vidljivim u Online trgovini ili se prebacite na Automatski.",
+    "related_help": "Povezani proizvodi ? Stranica proizvoda",
+    "video_help": "Video + Proizvodi"
+  }
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "kind": "mobile-accessibility",
+    "handle": "carousel_slider",
+    "buttons": [
+      {
+        "name": "Previous",
+        "backendDOMNodeId": 41
+      },
+      {
+        "name": "Next",
+        "backendDOMNodeId": 43
+      },
+      {
+        "name": "",
+        "backendDOMNodeId": 17
+      }
+    ]
+  },
+  {
+    "kind": "mobile-accessibility",
+    "handle": "carousel_modern",
+    "buttons": [
+      {
+        "name": "Previous",
+        "backendDOMNodeId": 210
+      },
+      {
+        "name": "Next",
+        "backendDOMNodeId": 212
+      },
+      {
+        "name": "Add to cart",
+        "backendDOMNodeId": 170
+      }
+    ]
+  },
+  {
+    "kind": "mobile-accessibility",
+    "handle": "carousel_elegance",
+    "buttons": [
+      {
+        "name": "Previous",
+        "backendDOMNodeId": 373
+      },
+      {
+        "name": "Next",
+        "backendDOMNodeId": 375
+      },
+      {
+        "name": "Wireless Headphones Pro",
+        "backendDOMNodeId": 379
+      },
+      {
+        "name": "Smart Watch Series X",
+        "backendDOMNodeId": 381
+      },
+      {
+        "name": "Running Shoes Elite",
+        "backendDOMNodeId": 383
+      },
+      {
+        "name": "Canvas Backpack",
+        "backendDOMNodeId": 385
+      },
+      {
+        "name": "Polarized Sunglasses",
+        "backendDOMNodeId": 387
+      },
+      {
+        "name": "Add to cart",
+        "backendDOMNodeId": 344
+      }
+    ]
+  },
+  {
+    "kind": "focus-pause",
+    "handle": "carousel_elegance",
+    "before": "Wireless Headphones Pro",
+    "after": "Smart Watch Series X",
+    "focusStillInCarousel": true,
+    "focusButton": "Next"
+  }
+]

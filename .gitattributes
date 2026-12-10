@@ -1,0 +1,5 @@
+/extensions/*/assets/*.js text eol=lf
+/extensions/*/assets/*.css text eol=lf
+/extensions/*/blocks/*.liquid text eol=lf
+/extensions/*/snippets/*.liquid text eol=lf
+/extensions/*/locales/*.json text eol=lf

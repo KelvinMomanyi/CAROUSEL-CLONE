@@ -1,0 +1,57 @@
+[
+  {
+    "name": "dawn",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/password",
+    "title": "NewSliderApp",
+    "text": "NewSliderApp\n\nThis store is password protected. Use the password to enter the store.\n\nEnter store password\nEnter\nAre you the store owner? Log in here",
+    "password": true,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  },
+  {
+    "name": "tinker",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/password",
+    "title": "NewSliderApp",
+    "text": "NewSliderApp\n\nThis store is password protected. Use the password to enter the store.\n\nEnter store password\nEnter\nAre you the store owner? Log in here",
+    "password": true,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  },
+  {
+    "name": "app-preview",
+    "status": 503,
+    "url": "https://carousel-slider.onrender.com/preview/carousel_slider",
+    "title": "Render - Application loading",
+    "text": "11:44:08 INCOMING HTTP REQUEST DETECTED ...\n11:44:11 SERVICE WAKING UP ...\n__| |______________________________________________________________________________________________________________________________| |__\n__   ______________________________________________________________________________________________________________________________   __\n  | |                                                                                                                              | |\n  | |                                                                                                                              | |\n  | |                                                                                                                              | |\n  | |      ___       __       _______       ___           ________      ________      _____ ______       _______                   | |\n  | |     |\\  \\     |\\  \\    |\\  ___ \\     |\\  \\         |\\   ____\\    |\\   __  \\    |\\   _ \\  _   \\    |\\  ___ \\                  | |\n  | |     \\ \\  \\    \\ \\  \\   \\ \\   __/|    \\ \\  \\        \\ \\  \\___|    \\ \\  \\|\\  \\   \\ \\  \\\\\\__\\ \\  \\   \\ \\   __/|                 | |\n  | |      \\ \\  \\  __\\ \\  \\   \\ \\  \\_|/__",
+    "password": false,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  },
+  {
+    "name": "render-home",
+    "status": 503,
+    "url": "https://carousel-slider.onrender.com/",
+    "title": "Render - Application loading",
+    "text": "11:44:09 INCOMING HTTP REQUEST DETECTED ...\n11:44:12 SERVICE WAKING UP ...\n__| |______________________________________________________________________________________________________________________________| |__\n__   ______________________________________________________________________________________________________________________________   __\n  | |                                                                                                                              | |\n  | |                                                                                                                              | |\n  | |                                                                                                                              | |\n  | |      ___       __       _______       ___           ________      ________      _____ ______       _______                   | |\n  | |     |\\  \\     |\\  \\    |\\  ___ \\     |\\  \\         |\\   ____\\    |\\   __  \\    |\\   _ \\  _   \\    |\\  ___ \\                  | |\n  | |     \\ \\  \\    \\ \\  \\   \\ \\   __/|    \\ \\  \\        \\ \\  \\___|    \\ \\  \\|\\  \\   \\ \\  \\\\\\__\\ \\  \\   \\ \\   __/|                 | |\n  | |      \\ \\  \\  __\\ \\  \\   \\ \\  \\_|/__",
+    "password": false,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  },
+  {
+    "name": "billing-proxy",
+    "status": 200,
+    "url": "https://newsliderapp.myshopify.com/password",
+    "title": "NewSliderApp",
+    "text": "NewSliderApp\n\nThis store is password protected. Use the password to enter the store.\n\nEnter store password\nEnter\nAre you the store owner? Log in here",
+    "password": true,
+    "roots": [],
+    "assets": [],
+    "errors": []
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "前へ",
+    "next": "次へ",
+    "view_product": "{{ product }}を見る",
+    "sale": "発売中",
+    "shop_product": "{{ product }} を購入する",
+    "testimonial": "お客様の声 {{ number }}",
+    "image_comparison": "ドラッグして画像を比較する",
+    "hover_accordion": "拡張可能なメディア ギャラリー",
+    "expand_panel": "{{ label }}を展開する",
+    "before": "前",
+    "after": "その後",
+    "story_drag_hint": "スクロールまたはドラッグして商品を参照する"
+  },
+  "slideshow": {
+    "aria_label": "商品スライドショー",
+    "status": "全 __TOTAL__ 件中 __CURRENT__ 件目の商品",
+    "added": "カートに追加されました",
+    "add_to_cart": "カートに入れる",
+    "adding": "追加...",
+    "add_error": "この項目を追加できません。",
+    "focus_product": "{{ product }}を選択",
+    "product_images": "{{ product }}の画像",
+    "show_image": "{{ product }}の画像{{ number }}を表示",
+    "sold_out": "売り切れ",
+    "unavailable": "利用不可",
+    "previous": "前の商品",
+    "next": "次の商品"
+  },
+  "add_to_cart": "カートに入れる",
+  "choose_options": "オプションを選択",
+  "sold_out": "売り切れ",
+  "view_product": "商品を見る",
+  "controls": {
+    "auto_rotation": "自動回転",
+    "previous": "前の商品",
+    "next": "次の商品",
+    "close": "商品詳細を閉じる",
+    "group": "カルーセルコントロール"
+  },
+  "empty": {
+    "collection": "オンラインストアに表示される商品を含むコレクションを選択するか、「自動」に切り替えてください。",
+    "selected_collection": "このコレクションにはオンライン ストアに表示される商品がありません。商品を追加するか、別のコレクションを選択してください。",
+    "catalog": "このカルーセルを表示するには、オンライン ストアに表示される商品を追加します。"
+  },
+  "source": {
+    "automatic_collection": "{{ collection }}を自動的に使用しています。",
+    "automatic_catalog": "すべての商品を自動的に使用しています。"
+  },
+  "product": {
+    "featured": "おすすめ商品",
+    "details": "詳細",
+    "price": "価格",
+    "vendor": "ベンダー",
+    "type": "タイプ",
+    "default_type": "商品",
+    "status": "ステータス",
+    "in_stock": "在庫あり",
+    "link": "リンク"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "このカルーセル レイアウトには Pro プランが必要です。",
+      "upgrade_help": "このレイアウトをプレビューして公開するには、アプリ計画をアップグレードします。"
+    }
+  },
+  "merch": {
+    "shoppable_video": "????????",
+    "best_help": "コレクション ? ??????. オンラインストアに表示される商品を含むコレクションを選択するか、「自動」に切り替えてください。",
+    "related_help": "???? ? 商品ページ",
+    "video_help": "?? + 商品"
+  }
+}

@@ -1,0 +1,559 @@
+[
+  {
+    "kind": "availability",
+    "attempt": 1,
+    "status": 200,
+    "title": "Preview — carousel_slider",
+    "durationMs": 1627
+  },
+  {
+    "kind": "preview",
+    "handle": "product-slideshow",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1903,
+    "title": "Preview — product-slideshow",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "product-slideshow",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1208,
+    "title": "Preview — product-slideshow",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "product_coverflow",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1602,
+    "title": "Preview — product_coverflow",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "product_coverflow",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1943,
+    "title": "Preview — product_coverflow",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_slider",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1470,
+    "title": "Preview — carousel_slider",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-main",
+        "width": 1440,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_slider",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1229,
+    "title": "Preview — carousel_slider",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-main",
+        "width": 390,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_aerphone",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1555,
+    "title": "Preview — carousel_aerphone",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-03",
+        "width": 1440,
+        "height": 750
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_aerphone",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1287,
+    "title": "Preview — carousel_aerphone",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-03",
+        "width": 390,
+        "height": 550
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_swift",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1205,
+    "title": "Preview — carousel_swift",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-06",
+        "width": 1440,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_swift",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1143,
+    "title": "Preview — carousel_swift",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-06",
+        "width": 390,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_orbit_ring",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1311,
+    "title": "Preview — carousel_orbit_ring",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-07",
+        "width": 1440,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_orbit_ring",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1199,
+    "title": "Preview — carousel_orbit_ring",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-07",
+        "width": 390,
+        "height": 328
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_elegance",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1310,
+    "title": "Preview — carousel_elegance",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-09",
+        "width": 1440,
+        "height": 670
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_elegance",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1197,
+    "title": "Preview — carousel_elegance",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-09",
+        "width": 390,
+        "height": 670
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_vanish",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1557,
+    "title": "Preview — carousel_vanish",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-10",
+        "width": 1440,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_vanish",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1123,
+    "title": "Preview — carousel_vanish",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-10",
+        "width": 390,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_coverflow",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1610,
+    "title": "Preview — carousel_coverflow",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-11",
+        "width": 1440,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_coverflow",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1554,
+    "title": "Preview — carousel_coverflow",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-11",
+        "width": 390,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_card_stack",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 2083,
+    "title": "Preview — carousel_card_stack",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-13",
+        "width": 1440,
+        "height": 582
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_card_stack",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1964,
+    "title": "Preview — carousel_card_stack",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-13",
+        "width": 390,
+        "height": 560
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_modern",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1705,
+    "title": "Preview — carousel_modern",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-12",
+        "width": 1440,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "carousel_modern",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1107,
+    "title": "Preview — carousel_modern",
+    "overflow": false,
+    "roots": [
+      {
+        "layout": "slider-12",
+        "width": 390,
+        "height": 700
+      }
+    ],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "animated_hero",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 930,
+    "title": "Preview — animated_hero",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "animated_hero",
+    "width": 390,
+    "status": 200,
+    "durationMs": 906,
+    "title": "Preview — animated_hero",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "infinite_marquee",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1353,
+    "title": "Preview — infinite_marquee",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "infinite_marquee",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1583,
+    "title": "Preview — infinite_marquee",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "product_story",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1302,
+    "title": "Preview — product_story",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "product_story",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1459,
+    "title": "Preview — product_story",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "shoppable_gallery",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1487,
+    "title": "Preview — shoppable_gallery",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "shoppable_gallery",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1250,
+    "title": "Preview — shoppable_gallery",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "testimonials",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 2350,
+    "title": "Preview — testimonials",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "testimonials",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1276,
+    "title": "Preview — testimonials",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "image_reveal",
+    "width": 1440,
+    "status": 200,
+    "durationMs": 1165,
+    "title": "Preview — image_reveal",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  },
+  {
+    "kind": "preview",
+    "handle": "image_reveal",
+    "width": 390,
+    "status": 200,
+    "durationMs": 1328,
+    "title": "Preview — image_reveal",
+    "overflow": false,
+    "roots": [],
+    "brokenImages": [],
+    "visibleUnnamedButtons": 0,
+    "errors": []
+  }
+]

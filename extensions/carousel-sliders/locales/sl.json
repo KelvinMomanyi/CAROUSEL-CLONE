@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Prejšnji",
+    "next": "Naprej",
+    "view_product": "Pogled {{ product }}",
+    "sale": "Naprodaj",
+    "shop_product": "Nakup {{ product }}",
+    "testimonial": "Pričevanje {{ number }}",
+    "image_comparison": "Povlecite za primerjavo slik",
+    "hover_accordion": "Razširljiva medijska galerija",
+    "expand_panel": "Razširi {{ label }}",
+    "before": "Prej",
+    "after": "Po",
+    "story_drag_hint": "Pomaknite se ali povlecite za brskanje po izdelkih"
+  },
+  "slideshow": {
+    "aria_label": "Diaprojekcija izdelka",
+    "status": "Izdelek __CURRENT__ od __TOTAL__",
+    "added": "Dodano v košarico",
+    "add_to_cart": "Dodaj v košarico",
+    "adding": "Dodajanje ...",
+    "add_error": "Tega predmeta ni mogoče dodati.",
+    "focus_product": "Izberite {{ product }}",
+    "product_images": "Slike {{ product }}",
+    "show_image": "Pokaži sliko {{ number }} za {{ product }}",
+    "sold_out": "Razprodano",
+    "unavailable": "Ni na voljo",
+    "previous": "Prejšnji izdelek",
+    "next": "Naslednji izdelek"
+  },
+  "add_to_cart": "Dodaj v košarico",
+  "choose_options": "Izberi možnosti",
+  "sold_out": "Razprodano",
+  "view_product": "Prikaži izdelek",
+  "controls": {
+    "auto_rotation": "Samodejno vrtenje",
+    "previous": "Prejšnji izdelek",
+    "next": "Naslednji izdelek",
+    "close": "Zapri podrobnosti o izdelku",
+    "group": "Kontrole vrtiljaka"
+  },
+  "empty": {
+    "collection": "Izberite zbirko z izdelki, ki so vidni v spletni trgovini ali preklopite na samodejno.",
+    "selected_collection": "Ta zbirka nima vidnih izdelkov v spletni trgovini. Dodajte izdelke ali izberite drugo zbirko.",
+    "catalog": "Za prikaz tega vrtiljaka dodajte izdelek, ki je viden v spletni trgovini."
+  },
+  "source": {
+    "automatic_collection": "Samodejna uporaba {{ collection }}.",
+    "automatic_catalog": "Vsi izdelki se uporabljajo samodejno."
+  },
+  "product": {
+    "featured": "Izpostavljeni izdelki",
+    "details": "Podrobnosti",
+    "price": "Cena",
+    "vendor": "Prodajalec",
+    "type": "Vrsta",
+    "default_type": "Izdelek",
+    "status": "Stanje",
+    "in_stock": "Na zalogi",
+    "link": "Povezava"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Ta postavitev vrtiljaka zahteva načrt Pro.",
+      "upgrade_help": "Nadgradite načrt aplikacije za predogled in objavo te postavitve."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Video z mo?nostjo nakupa",
+    "best_help": "Zbirka ? Najbolje prodajani. Izberite zbirko z izdelki, ki so vidni v spletni trgovini ali preklopite na samodejno.",
+    "related_help": "Sorodni izdelki ? Stran izdelka",
+    "video_help": "Video + Izdelki"
+  }
+}

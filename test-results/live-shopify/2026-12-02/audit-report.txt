@@ -1,0 +1,59 @@
+Carousel Slider live theme audit — 2 December 2026
+
+Outcome
+No theme-breaking regression was observed in the current live release on the four tested themes. Layouts, primary controls, sampled native styles, and the exercised shopping flows passed. This is a result for the tested store, themes, settings, and browser, not a guarantee for every merchant installation.
+
+Scope
+Store: newsliderapp.myshopify.com, a development store with Pro access.
+Extension: /extensions/01a23605-aa10-7492-8427-a951d61969f4/slide-extension-55.
+Browser: Chrome 158.0.8127.37. Desktop 1440x1000; mobile viewport 390x844.
+The tests used real Shopify storefront previews, the installed extension's Shopify CDN assets, and actual store products. The earlier public Render demo checks are supplementary and were not treated as proof of installed-theme compatibility.
+
+Themes exercised
+- Dawn 15.3.0, unpublished theme 177238245679: all 17 existing app block types and its additional main-slider instance.
+- Tinker 3.3.1, unpublished theme 183757930799: all 17 existing app block types.
+- Velour 1.1.0, existing development preview 190545461551: the main slider, Product Slideshow, and 3D Coverflow. Native controls were compared against published Velour 184701124911 without homepage Carousel blocks.
+- Horizon 4.5.0, unpublished theme 190543462703: all 17 block types in temporary Apps and _blocks sections, using actual product/image selections. The original homepage was restored afterward.
+
+Results
+- All 142 block viewport checks passed: 74 existing-block cases and 68 Horizon placement cases. No tested page developed horizontal overflow.
+- The existing-block matrix had 62 complete content/control passes. Its 12 review rows were Split Reveal Hero, Shoppable Gallery, and Hover Accordion with empty image/link/product settings, repeated across Dawn/Tinker and both widths. These are configuration gaps rather than evidence of broken themes. The configured Horizon fixture rendered these blocks at nonzero sizes; its gallery rendered three images and three product hotspots in both wrappers at both widths.
+- Horizon's earlier zero-width _blocks issue did not reproduce. All 17 layouts fit in both wrappers on desktop and mobile, and both main-slider controls worked.
+- Native style comparisons covered 75 header/navigation/footer element snapshots on six pages. Disabling only the extension stylesheets in the browser changed none of the sampled native styles or element sizes. The stylesheets were restored after each comparison.
+- Main-slider real clicks, keyboard navigation, mobile swipes, and section reconnects passed. Advancing one of Dawn's two main sliders left the other unchanged.
+- Product Slideshow, 3D Coverflow, and Testimonial Spotlight controls continued working after applicable custom-element reconnect checks.
+- Velour's native menu, search, and cart control behavior matched its published baseline at both widths across 12 independent control checks. Screenshots confirm the visible mobile menu/search/cart UI. Menu/search checks on Dawn and Tinker also worked where the native control was present; ordinary desktop navigation links were not classified as menu drawers.
+- Real quick-add requests returned HTTP 200 on Dawn, Tinker, and the Velour preview. Each added one selected variant. Dawn and Tinker updated their native cart badges. Velour used the app's supported cart-page fallback. All three isolated test carts ended with zero items. No checkout, order, subscription, or product change was made.
+- The live billing-status proxy returned HTTP 200 JSON with active Pro access for all three shopping-flow tests.
+- Product Slideshow autoplay, enabled through the saved autoplay_speed setting at two seconds in the temporary Horizon fixture, advanced and then paused correctly for keyboard focus and prefers-reduced-motion.
+- The accepted final browser checks recorded no uncaught page exceptions or failed extension asset responses. Earlier missing-translation, missing-CDN-asset, gallery-hotspot, swipe, and Horizon-placement findings from November were not reproduced in these current checks.
+
+Recheck interpretation
+An initial Velour pointer check ran while a native overlay remained open. Its first synthetic section event also targeted the app root rather than the Shopify section wrapper. The focused recheck used a fresh page before carousel input and valid section targets/details: clicks and reconnects passed without exceptions. Use theme-flow-recheck-results.json for the final Velour results. The initial artifacts are retained for transparency and are not counted as app defects.
+
+Cleanup
+Horizon templates/index.json was restored byte-for-byte, including its original comment/formatting. Its checksum before and after is c828067cbc7ea00ac09f4927419385ce. Neither temporary section remains. A final Shopify API read confirmed unchanged roles and checksums for all backed-up files across all 21 themes. Velour remains the published theme. No app source code or release was changed.
+
+Coverage limits
+- Four themes received fresh installed-block tests. The November all-theme matrix remains historical evidence; this run does not claim a fresh complete 19-theme matrix.
+- Chrome desktop and mobile viewport behavior were checked; other browsers and physical mobile devices were not tested.
+- Theme-editor events and DOM reconnects were simulated in storefront previews. The authenticated Shopify Admin Add to theme/product picker/Save workflow was not exercised.
+- Pro access on this development store was tested. Other merchants' billing, trial-expiry states, custom theme changes, and other app combinations remain outside this result.
+- This was a functional/layout compatibility audit. It does not establish Core Web Vitals, Lighthouse scores, exhaustive settings coverage, or uninstall behavior.
+
+Evidence
+audit-summary.json: machine-readable aggregate and checks.
+installed-blocks-results.json: the six existing-theme desktop/mobile block runs.
+horizon-placement-results.json: both wrappers, 17 blocks each, at both widths.
+horizon-autoplay-results.json: timed autoplay, keyboard-focus, and reduced-motion checks.
+theme-flow-initial-results.json: initial flows, including all three successful quick-add/cleanup records.
+theme-flow-recheck-results.json: final Velour pointer/reconnect results.
+native-control-results.json: independent Velour baseline/app menu, search, and cart comparisons.
+horizon-cleanup.json and all-theme-cleanup.json: restoration checksums and theme roles.
+theme-baselines.json and horizon-fixture-backup.json: original theme files used for cleanup verification.
+Screenshots: flows-*.png, native-*.png, horizon-*.png.
+The storefront password and browser cookies are not saved in these audit artifacts.
+
+References
+https://shopify.dev/docs/storefronts/themes/architecture/blocks/app-blocks
+https://shopify.dev/docs/storefronts/themes/best-practices/performance

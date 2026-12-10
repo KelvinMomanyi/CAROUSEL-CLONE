@@ -1,0 +1,27 @@
+{%doc%}
+@param {block} block
+@param {collection} [collection]
+@param {string} source
+{%enddoc%}
+{%if request.design_mode%}
+{%liquid
+assign key=''
+if collection.products_count>0
+  if source=='automatic'
+    assign key='source.automatic_collection'
+    if collection.handle=='all'
+      assign key='source.automatic_catalog'
+    endif
+  endif
+else
+  assign key='empty.catalog'
+  if source=='selected'
+    assign key='empty.selected_collection'
+    if collection==blank
+      assign key='empty.collection'
+    endif
+  endif
+endif
+%}
+{%if key!=blank%}<div class="slider-liquid-empty" role="status"{%unless collection.products_count>0%} {{block.shopify_attributes}}{%endunless%}>{{key|t:collection:collection.title|escape_once}}</div>{%endif%}
+{%endif%}

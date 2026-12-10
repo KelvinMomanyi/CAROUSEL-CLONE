@@ -1,0 +1,62 @@
+Live Carousel Slider compatibility across every NewSliderApp theme
+November 30, 2026
+
+Chrome loaded the released Carousel Slider app extension on all 19 Shopify
+themes with JSON homepages, at 1440 px and 390 px. The assets came from the
+Shopify release named carousel-storefront-cart-repair. No extension asset
+request in the full matrix returned an error. The live app proxy routed to
+the Render-backed billing-status endpoint and returned HTTP 200 with JSON.
+
+All 17 blocks rendered across the 19 themes. Sixteen passed their content,
+sizing, and primary interaction checks at both widths. This represents 608
+passing checks out of 646 on compatible themes. The five free blocks and
+11 of the 12 Pro blocks passed throughout.
+
+Shoppable Gallery displayed its images on every compatible theme. It did
+not display product hotspots in any of those 38 previews with saved test
+selections. A Dawn recheck covered product handles, product resource URLs,
+global IDs, numeric ID strings, and product paths. The merchant-facing
+product picker and Save flow remain unverified in Shopify Admin.
+
+Vintage Debut loaded at both widths. Its Liquid homepage lacks the JSON
+template support Shopify requires for the app blocks. Its 34 combinations
+are marked unsupported and excluded from the 646 compatible-theme checks.
+
+The main matrix used Shopify's Apps section, which is the section type
+targeted by the app's Add to theme link. It tested the installed blocks
+on the homepages with actual store products and images. Depending on the
+block, the check advanced the carousel, selected a card or panel, clicked
+a dot or product link, or measured live animation progress. Real browser
+clicks and taps were used for visible controls. Product links were checked
+at the click target. The Helix Spiral and Horizontal Product Story also
+passed all 38 additional mobile swipe checks across the 19 themes.
+
+In a separate Horizon placement test, several layouts collapsed to zero
+width inside the theme's _blocks wrapper. This happened with both grouped
+and single-block test sections. All 16 otherwise passing layouts worked
+on the same theme in the standard Apps section.
+
+The published Velour theme stayed live. The audit used development preview
+190545461551 for that theme. Shopify readback verified that the 20 original
+homepages and the development copy matched their pre-audit template bytes
+and roles. The expanded test sections were removed.
+
+The matrix covers the live storefront after saving block settings. The
+actual Add to theme and Save clicks, Shopify billing and trial expiry,
+other browsers, other template types, and exhaustive settings combinations
+remain outside the test. Prior spot checks on the same store found the
+main Slider did not respond to swipes and Product Slideshow did not advance
+with autoplay enabled. Those features were outside the primary checks here.
+
+Evidence files
+
+carousel-compatibility-matrix.csv          Every theme and block at both widths
+expanded-live-results.json                 First pass and released asset responses
+expanded-live-recheck-results.json         Verified rechecks of flagged controls
+expanded-live-touch-results.json           Live 390 px swipe checks
+expanded-gallery-diagnostics-results.json  Gallery checks and live proxy responses
+expanded-refined-pilot-results.json        Horizon _blocks placement check
+expanded-audit-cleanup.json                Shopify readback after cleanup
+
+Shopify app block requirements and the Apps wrapper are described at
+https://shopify.dev/docs/storefronts/themes/architecture/blocks/app-blocks

@@ -1,0 +1,146 @@
+Carousel Slider live integration audit — 29 November 2026
+
+Connected development store: newsliderapp.myshopify.com
+Verified live backend: https://carousel-slider.onrender.com/
+Shopify CLI confirmed that the registered application URL uses Render.
+
+Repair and retest
+
+Shopify released carousel-storefront-repair and then carousel-storefront-cart-repair. The corresponding GitHub main commits are 8d30997 and 4575e1a. This report preserves the findings below as the pre-repair baseline.
+
+- The new Shopify release restored the stylesheet and script responses and the default English copy on Dawn and Tinker. The main slider initializes at 700px and its Next button changes the active item. Advancing one of Dawn's two main sliders leaves the other in place.
+- The Shopify app proxy returns HTTP 200 and the development store's Pro-plan JSON from Render. Shopify's application URL, authentication redirects, webhook targets, and proxy destination now point to Render in the release configuration.
+- Both drafts passed section reload, coverflow reconnect, and focus pause checks. The section reload check used Shopify's Section Rendering API and dispatched the editor events in the storefront browser. It did not use the authenticated Shopify admin editor.
+- Mobile product actions have accessible names. A browser check with intercepted analytics showed an event sent after granting permission and no event sent while permission was denied. No synthetic impression or click was written to the production analytics store by these checks.
+- Each draft's audit slideshow now uses the Automated Collection for testing. Changing a product option, adding the selected variant, and updating the header cart count worked on both themes. The two isolated test carts were restored to zero items.
+- Render serves the updated library with a field for a draft theme editor link or ID. The current theme remains the default. The release preserves Shopify's Online Store 2.0 app block requirement.
+- Production build, lint, type check, and all 18 automated tests passed. Shopify Theme Check reports a pre-existing advisory about the number of Product Slideshow settings. The asset size error is resolved.
+
+Render's idle wake-up remains a hosting-plan dependency. Render documents that free web instances spin down and that paid compute does not spin down. The hosting plan was not changed. See https://render.com/docs/faq.
+
+Follow-up evidence: repair-verification.json and interactive-repair-verification.json.
+
+Authenticated storefront follow-up
+The supplied storefront password was accepted. The tests below used actual Shopify-rendered Dawn and Tinker drafts, real store products, and a fresh browser cart. The password and browser cookies were not saved in the audit artifacts.
+
+Highest-priority live findings
+
+A. Critical: all 26 referenced Carousel JavaScript/CSS asset URLs return HTTP 404.
+The rendered Shopify pages reference this asset base:
+https://cdn.shopify.com/extensions/01a21dee-5aef-7054-a0a6-84d906ed29c3/carousel-slider-51/assets/
+All 26 unique Carousel script and stylesheet URLs requested from that base returned Shopify's HTML 404 page. Chrome reported net::ERR_BLOCKED_BY_ORB for the failed resources. As a comparison, another installed app's script on the same Shopify CDN returned HTTP 200.
+Both Dawn main-slider instances remained uninitialized, and window.__carouselAnalytics was absent. The Dawn desktop main slider was approximately 19,597px tall instead of its configured 700px; mobile page content reached 1,840px wide in a 390px viewport. These measurements come from the combined audit page, so its total height is not a single-component performance measurement.
+The pre-existing Dawn slider section was also fetched independently with the Section Rendering API: it contained one Carousel root and eight product slides, with no added audit blocks. The same missing asset URLs are used by that original block. The missing assets are not specific to the combined audit section.
+The hosted Render demos use a different asset delivery path and remain reachable. Passing Render preview checks does not establish that Shopify's extension assets were successfully published.
+Recommended next work: inspect the active Shopify extension release and asset packaging, publish a verified extension release containing its assets, then rerun actual storefront and editor checks. No release was published during this audit.
+Evidence: cdn-audit.json; storefront-flow-audit.json, extension-asset-responses and original-section-isolation records; storefront-audit.json.
+
+B. High: customer-facing defaults display missing-translation errors on both themes.
+At least 25 text elements in the Dawn sample displayed messages such as:
+missing translation: "t:d" is not present in any of the ["en"] schema locale files
+Affected areas include hero copy and buttons, testimonials, galleries, and other default text. Tinker showed the same class of errors.
+The local en.default.schema.json contains the referenced keys, so this result does not establish that those keys are absent from local source. The released schema locale and default-value resolution need verification.
+Recommended next work: verify the schema locale included in the active extension release and test translation resolution in actual Shopify-rendered blocks, rather than only validating local JSON.
+Primary reference: https://shopify.dev/docs/storefronts/themes/architecture/locales/schema-locale-files
+Evidence: storefront-flow-audit.json, asset-inventory.translationMessages; storefront-audit.json, root text samples.
+
+C. High: the storefront billing-status app proxy returns HTTP 500 and HTML.
+Authenticated requests to https://newsliderapp.myshopify.com/apps/carousel/billing-status failed twice. The endpoint should return the app's JSON billing response. The registered application home uses Render; the current proxy destination was not established, and its failure must not be attributed to a particular backend without inspecting that configuration and logs.
+Recommended next work: inspect the installed app's proxy destination, route response, and backend logs; verify that a signed request through Shopify reaches the intended Render endpoint and returns JSON.
+Evidence: storefront-audit.json, billing-proxy; storefront-flow-audit.json, billing-proxy-recheck.
+
+Additional authenticated results
+- Dawn loaded actual Shopify Liquid blocks at desktop and mobile sizes. Eighteen Carousel roots were present, including its original slider.
+- Tinker loaded 17 Carousel roots on mobile and on a subsequent desktop recheck. Its first desktop request returned HTTP 500, but that page-level failure did not repeat; a persistent Tinker incompatibility was not established.
+- A real click on the Orbit Ring app block's native Add to cart form added the expected variant: the isolated cart count changed from 0 to 1. The added item was then removed and the count returned to 0. No checkout or order was created.
+- No JavaScript page exceptions were observed on these storefront loads. This is not a successful script check: the app's scripts failed to load at all.
+- Several blocks with unset collection settings correctly showed samples/placeholders. Those empty/default states were not classified as data-loading defects.
+- Interactive navigation, AJAX cart behavior, and actual Shopify admin editor operation remain blocked or unverified while the extension assets are unavailable. The store password grants storefront access; it does not authenticate Shopify admin.
+- The Render-demo findings below remain valid as separate component/source reproductions. They are not claims that the corresponding JavaScript ran successfully on the currently broken storefront extension.
+
+Changes made
+17 component blocks were appended in one dedicated audit section to each unpublished theme:
+- Dawn: theme 177238245679. 18 Carousel blocks total, including the pre-existing slider.
+- Tinker: theme 183757930799. 17 Carousel blocks total.
+Shopify accepted both template writes without user errors. A separate read confirmed both audit sections.
+Velour remains the published theme (184701124911). Its homepage has no audit section and was not changed.
+Original and audit templates are saved beside this report as dawn-index-before.json, tinker-index-before.json, dawn-index-audit.json, and tinker-index-audit.json.
+
+Preview links
+Dawn: https://newsliderapp.myshopify.com/?preview_theme_id=177238245679
+Tinker: https://newsliderapp.myshopify.com/?preview_theme_id=183757930799
+
+Verified results
+- All 17 Render-hosted component previews returned HTTP 200 at 1440px and 390px (34 page loads).
+- Those checks recorded no JavaScript page errors or page-level horizontal overflow.
+- Both production and local Shopify configurations passed Shopify CLI schema validation.
+- All 17 existing automated tests passed.
+- These previews use demonstration products. The authenticated follow-up above adds actual theme rendering, proxy, and native cart evidence; it does not validate every product variant or entitlement state.
+
+Findings, ordered by priority
+
+1. High: 3D product coverflow stops responding after the same element is disconnected and reconnected.
+Live reproduction: open /preview/product_coverflow, rotate using ArrowRight, remove the motion-helix-spiral element and insert it in the same place, then send ArrowRight again.
+Before reinsertion, keyboard navigation changed rotation. After reinsertion, the AbortController remained aborted, dataset.ready remained "true", and keyboard input no longer changed rotation.
+Cause: connectedCallback exits when dataset.ready is true; disconnectedCallback aborts listeners but does not reset readiness.
+Source: extensions/carousel-sliders/assets/motion-helix.js:1
+This is a DOM lifecycle failure; whether a particular Shopify editor operation reuses this element still needs a real editor test.
+Suggested fix: reset readiness during teardown and rebuild listeners/observers on reconnect.
+
+2. High: analytics does not consult Shopify's analytics-consent permission.
+An isolated execution of the actual analytics script with analyticsProcessingAllowed() returning false still sent one impression through a stubbed fetch. No real analytics request was sent in this reproduction.
+Source: extensions/carousel-sliders/assets/carousel-analytics.js:25 and :37
+Suggested fix: gate observation, queuing, and delivery on Shopify.customerPrivacy.analyticsProcessingAllowed(), react to consent changes, and discard queued events when permission is withdrawn.
+Primary reference: https://shopify.dev/docs/api/customer-privacy
+The consent reproduction used local source; consent behavior on the protected storefront has not been tested.
+
+3. Medium: the main slider's mobile Add to cart button has an empty accessible name.
+Confirmed against the live Render preview at 390px using Chrome's accessibility tree.
+The plus sign has aria-hidden=true and the descriptive text is hidden with display:none at mobile sizes.
+Source: extensions/carousel-sliders/snippets/carousel-main-content.liquid:8; extensions/carousel-sliders/assets/slider-main.css:539
+Evidence: interaction-audit.json; carousel_slider-mobile-stable.png
+Suggested fix: provide a translated aria-label or keep the label available to assistive technology when it is visually hidden.
+
+4. Medium: Elegance resumes autoplay while keyboard focus remains inside the carousel.
+Live reproduction: focus the Next button, then trigger mouseleave. After 5.5 seconds, the active product changed from Wireless Headphones Pro to Smart Watch Series X while Next retained focus.
+Cause: hover and focus share one paused boolean; mouseleave unconditionally clears it.
+Source: extensions/carousel-sliders/assets/slider-09.js:64
+The same pause/resume pattern appears in several other sliders, which need individual verification.
+Suggested fix: track hover, focus, editor selection, visibility, and reduced-motion pause conditions separately.
+
+5. Medium: local production configuration still points to the old Vercel deployment.
+shopify.app.toml contains the Vercel app URL, callback URLs, and app proxy destination. The remote Shopify application URL is correctly set to Render.
+The old Vercel preview returned HTTP 402 "Deployment Paused"; this is not the current Render application's status.
+Source: shopify.app.toml:4, :38, :44
+Risk: deploying this local configuration could replace working Render settings with stale addresses.
+Suggested fix: align the checked-in URLs with Render, validate, and review the remote configuration diff before deploying. Current proxy destination was not verified.
+
+6. Medium: Render initially returned HTTP 503 while waking.
+The first Render homepage and preview requests displayed "Render - Application loading". Later requests returned HTTP 200.
+This is an observed startup availability issue, not a persistent outage. Service logs and hosting settings were not inspected.
+Suggested fix: verify that expected production traffic does not encounter service sleep/startup responses.
+
+7. Low: Add to theme always targets the published theme.
+The app constructs /admin/themes/current/editor links and offers no draft theme selection.
+Source: app/routes/app._index.jsx:292
+Suggested fix: support selecting an installed theme for preview/testing, with an explicit published-theme choice.
+
+Compatibility and remaining work
+Dawn's apps section and Tinker's _blocks section declare @app support.
+Debut vintage uses templates/index.liquid and has no apps section in the files inspected; a compatible integration was not established there.
+The password was supplied and accepted during the follow-up. Both draft themes were tested with actual storefront access.
+Full interactive verification still requires restoring the missing Shopify extension assets. Actual admin editor add/reorder/reload operations, all variant/sold-out combinations, and billing entitlement correctness have not been verified. Native Orbit Ring cart submission passed and the billing proxy failure was reproduced.
+No app source fixes or app deployments were made. The added audit sections remain on the two unpublished themes for continued testing.
+
+Evidence files
+render-audit.json — 34 hosted preview checks
+interaction-audit.json — accessibility and autoplay reproductions
+reconnect-consent-audit.json — lifecycle and isolated consent reproductions
+initial-probe.json and render-probe.json — initial password/loading responses
+*-mobile-stable.png — screenshots after initial animations settled
+probe-live.mjs, audit-render.mjs, audit-interactions.mjs, audit-reconnect.mjs — audit scripts
+storefront-audit.json — authenticated theme rendering and initial proxy response
+storefront-flow-audit.json — all extension asset responses, isolated original section, real cart submission and cleanup, page and proxy rechecks
+cdn-audit.json — direct public CDN checks of representative deployed assets
+audit-storefront.mjs, audit-storefront-flows.mjs, audit-cdn.mjs — authenticated follow-up scripts; password supplied only through the process environment
+

@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "view_product": "{{ product }} ürününü görüntüle",
+    "sale": "Satışta",
+    "shop_product": "{{ product }}'yu satın alın",
+    "testimonial": "Referans {{ number }}",
+    "image_comparison": "Resimleri karşılaştırmak için sürükleyin",
+    "hover_accordion": "Genişletilebilir medya galerisi",
+    "expand_panel": "{{ label }}'yu genişletin",
+    "before": "Önce",
+    "after": "Sonra",
+    "story_drag_hint": "Ürünlere göz atmak için kaydırın veya sürükleyin"
+  },
+  "slideshow": {
+    "aria_label": "Ürün slayt gösterisi",
+    "status": "Ürün __CURRENT__ / __TOTAL__",
+    "added": "Sepete eklendi",
+    "add_to_cart": "Sepete ekle",
+    "adding": "Ekleniyor...",
+    "add_error": "Bu öğe eklenemiyor.",
+    "focus_product": "{{ product }}'yu seçin",
+    "product_images": "{{ product }}'nun görüntüleri",
+    "show_image": "{{ product }} için {{ number }} resmini göster",
+    "sold_out": "Tükendi",
+    "unavailable": "Kullanılamaz",
+    "previous": "Önceki ürün",
+    "next": "Sonraki ürün"
+  },
+  "add_to_cart": "Sepete ekle",
+  "choose_options": "Seçenekleri belirle",
+  "sold_out": "Tükendi",
+  "view_product": "Ürünü görüntüle",
+  "controls": {
+    "auto_rotation": "Otomatik döndürme",
+    "previous": "Önceki ürün",
+    "next": "Sonraki ürün",
+    "close": "Ürün ayrıntılarını kapat",
+    "group": "Atlıkarınca kontrolleri"
+  },
+  "empty": {
+    "collection": "Çevrimiçi Mağazada görünen ürünleri içeren bir koleksiyon seçin veya Otomatik'e geçin.",
+    "selected_collection": "Bu koleksiyonun Çevrimiçi Mağazada görünen hiçbir ürünü yok. Ürün ekleyin veya başka bir koleksiyon seçin.",
+    "catalog": "Bu döngüyü görüntülemek için Çevrimiçi Mağazada görünen bir ürün ekleyin."
+  },
+  "source": {
+    "automatic_collection": "Otomatik olarak {{ collection }} kullanılıyor.",
+    "automatic_catalog": "Tüm ürünler otomatik olarak kullanılıyor."
+  },
+  "product": {
+    "featured": "Öne çıkan ürünler",
+    "details": "Ayrıntılar",
+    "price": "Fiyat",
+    "vendor": "Satıcı",
+    "type": "Tip",
+    "default_type": "Ürün",
+    "status": "Durum",
+    "in_stock": "Stokta var",
+    "link": "Bağlantı"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Bu atlıkarınca düzeni Pro planını gerektiriyor.",
+      "upgrade_help": "Bu düzeni önizlemek ve yayınlamak için uygulama planını yükseltin."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Al??veri? yap?labilir video",
+    "best_help": "Koleksiyon ? ?ok satanlar. Çevrimiçi Mağazada görünen ürünleri içeren bir koleksiyon seçin veya Otomatik'e geçin.",
+    "related_help": "?lgili ?r?nler ? Ürün sayfası",
+    "video_help": "Video + Ürünler"
+  }
+}

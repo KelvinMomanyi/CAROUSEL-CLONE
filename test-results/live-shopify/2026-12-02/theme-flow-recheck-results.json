@@ -1,0 +1,158 @@
+{
+  "at": "2026-12-02T09:48:00.548Z",
+  "results": [
+    {
+      "kind": "theme-flows",
+      "theme": "Velour development preview",
+      "id": "190545461551",
+      "width": 1440,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 6,
+        "nativeElementsCompared": 13,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "search": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 1
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "2",
+        "keyboard": "3",
+        "nextWorks": true,
+        "keyboardWorks": true,
+        "instanceIsolation": {
+          "instances": 1,
+          "applicable": false
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 1440,
+        "pageWidth": 1440,
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "kind": "theme-flows",
+      "theme": "Velour development preview",
+      "id": "190545461551",
+      "width": 390,
+      "status": 200,
+      "cssIsolation": {
+        "disabledAppStylesheets": 6,
+        "nativeElementsCompared": 9,
+        "differences": [],
+        "restored": true,
+        "method": "browser-only stylesheet toggle; no theme files changed"
+      },
+      "menu": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "controls": null,
+        "expanded": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "search": {
+        "found": true,
+        "tag": "BUTTON",
+        "label": "Search",
+        "controls": null,
+        "detailsOpen": false,
+        "dialogOpen": false,
+        "targetVisible": false,
+        "visibleSearchInputs": 0
+      },
+      "main": {
+        "present": true,
+        "before": "1",
+        "next": "2",
+        "keyboard": "3",
+        "nextWorks": true,
+        "keyboardWorks": true,
+        "afterSwipe": "4",
+        "swipeWorks": true,
+        "instanceIsolation": {
+          "instances": 1,
+          "applicable": false
+        },
+        "reconnect": {
+          "initialized": true,
+          "navigationWorks": true
+        }
+      },
+      "reconnect": [
+        {
+          "selector": "motion-helix-spiral",
+          "before": 0,
+          "after": -60,
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        },
+        {
+          "selector": "carousel-product-slideshow",
+          "before": "-1",
+          "after": "3",
+          "controlWorks": true,
+          "oldControllerAborted": true,
+          "newControllerActive": true
+        }
+      ],
+      "layout": {
+        "viewport": 390,
+        "pageWidth": 390,
+        "overflow": false
+      },
+      "errors": []
+    }
+  ]
+}

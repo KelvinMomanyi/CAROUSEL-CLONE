@@ -1,0 +1,5 @@
+query AuditThemeInventory { themes(first: 50) { nodes { id name role updatedAt } } }
+query AuditThemeHomeFiles { themes(first: 50) { nodes { id name role files(first: 4, filenames: ["templates/index.json", "templates/index.liquid", "sections/apps.liquid", "sections/_blocks.liquid"]) { nodes { filename checksumMd5 body { ... on OnlineStoreThemeFileBodyText { content } } } } } } }
+query AuditThemeBaseStyles { themes(first: 50) { nodes { id name files(first: 1, filenames: ["assets/base.css"]) { nodes { filename body { ... on OnlineStoreThemeFileBodyText { content } } } } } } }
+query AuditHorizonSnapshot { theme(id: "gid://shopify/OnlineStoreTheme/190543462703") { id name role files(first: 3, filenames: ["templates/index.json", "sections/_blocks.liquid", "sections/apps.liquid"]) { nodes { filename checksumMd5 body { ... on OnlineStoreThemeFileBodyText { content } } } } } }
+query AuditAllThemeRestoration { themes(first: 50) { nodes { id name role files(first: 4, filenames: ["templates/index.json", "templates/index.liquid", "sections/apps.liquid", "sections/_blocks.liquid"]) { nodes { filename checksumMd5 } } } } }

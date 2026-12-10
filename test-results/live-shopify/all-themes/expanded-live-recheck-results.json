@@ -1,0 +1,2069 @@
+[
+  {
+    "id": "177238245679",
+    "previewId": "177238245679",
+    "name": "Dawn",
+    "legacy": false,
+    "width": 1440,
+    "blocks": [
+      {
+        "handle": "infinite_marquee",
+        "label": "Infinite Product Marquee",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 4,
+          "dimensions": {
+            "width": 1100,
+            "height": 686,
+            "left": 170,
+            "right": 1270
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "animationName": "ms-marquee",
+          "first": "matrix(1, 0, 0, 1, 0, 0)",
+          "second": "matrix(1, 0, 0, 1, -30.6239, 0)",
+          "playState": "running"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 177238245679
+  },
+  {
+    "id": "177238245679",
+    "previewId": "177238245679",
+    "name": "Dawn",
+    "legacy": false,
+    "width": 390,
+    "blocks": [
+      {
+        "handle": "slide7",
+        "label": "Elegance",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 360,
+            "height": 670,
+            "left": 15,
+            "right": 375
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-09.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 177238245679
+  },
+  {
+    "id": "180996407599",
+    "previewId": "180996407599",
+    "name": "fragrance",
+    "legacy": false,
+    "width": 1440,
+    "blocks": [
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 1,
+          "imageSources": 1,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 1440,
+            "height": 720,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 1,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 5,
+          "loadedImages": 4,
+          "dimensions": {
+            "width": 1440,
+            "height": 925,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 5,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 543,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      }
+    ],
+    "errors": [
+      "SecurityError: Failed to read a named property 'addEventListener' from 'Window': Blocked a frame with origin \"https://newsliderapp.myshopify.com\" from accessing a cross-origin frame."
+    ],
+    "status": 200,
+    "renderedThemeId": 180996407599
+  },
+  {
+    "id": "180996407599",
+    "previewId": "180996407599",
+    "name": "fragrance",
+    "legacy": false,
+    "width": 390,
+    "blocks": [
+      {
+        "handle": "slide11",
+        "label": "Card Stack",
+        "outcome": "pass",
+        "before": {
+          "state": 3,
+          "ready": true,
+          "items": 8,
+          "imageSources": 8,
+          "loadedImages": 8,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 3,
+          "after": 4,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-13.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide12",
+        "label": "Modern",
+        "outcome": "pass",
+        "before": {
+          "state": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj.jpg?v=1770990081&width=1800",
+          "after": "//newsliderapp.myshopify.com/cdn/shop/files/AAUvwnj0ICORVuxs41ODOvnhvedArLiSV20df7r8XBjEUQ_s900-c-k-c0x00ffffff-no-rj_147ad8db-b4f4-40a5-b751-c0a8428b8ae7.jpg?v=1770990058&width=1800",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-12.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 1,
+          "imageSources": 1,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 390,
+            "height": 720,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 1,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 5,
+          "loadedImages": 5,
+          "dimensions": {
+            "width": 390,
+            "height": 965,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 5,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 593,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      }
+    ],
+    "errors": [
+      "SecurityError: Failed to read a named property 'addEventListener' from 'Window': Blocked a frame with origin \"https://newsliderapp.myshopify.com\" from accessing a cross-origin frame."
+    ],
+    "status": 200,
+    "renderedThemeId": 180996407599
+  },
+  {
+    "id": "181007581487",
+    "previewId": "181007581487",
+    "name": "fragranceTheme/master",
+    "legacy": false,
+    "width": 1440,
+    "blocks": [
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 1,
+          "imageSources": 1,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 1440,
+            "height": 720,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 1,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 5,
+          "loadedImages": 5,
+          "dimensions": {
+            "width": 1440,
+            "height": 925,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 5,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 562,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      }
+    ],
+    "errors": [
+      "SecurityError: Failed to read a named property 'addEventListener' from 'Window': Blocked a frame with origin \"https://newsliderapp.myshopify.com\" from accessing a cross-origin frame."
+    ],
+    "status": 200,
+    "renderedThemeId": 181007581487
+  },
+  {
+    "id": "181007581487",
+    "previewId": "181007581487",
+    "name": "fragranceTheme/master",
+    "legacy": false,
+    "width": 390,
+    "blocks": [
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 1,
+          "imageSources": 1,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 390,
+            "height": 720,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 1,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 5,
+          "loadedImages": 5,
+          "dimensions": {
+            "width": 390,
+            "height": 965,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 5,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 612,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a226c9-c0c6-722b-9be9-9a6967a504c5/carousel-storefront-cart-repair",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 181007581487
+  }
+]

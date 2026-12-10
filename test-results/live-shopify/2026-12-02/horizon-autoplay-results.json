@@ -1,0 +1,41 @@
+{
+  "before": {
+    "index": "-1",
+    "seconds": "2",
+    "focused": false,
+    "hidden": false
+  },
+  "advanced": {
+    "index": "3",
+    "seconds": "2",
+    "focused": false,
+    "hidden": false
+  },
+  "focusBefore": {
+    "index": "3",
+    "seconds": "2",
+    "focused": true,
+    "hidden": false
+  },
+  "focusAfter": {
+    "index": "3",
+    "seconds": "2",
+    "focused": true,
+    "hidden": false
+  },
+  "reducedBefore": {
+    "index": "3",
+    "seconds": "2",
+    "focused": false,
+    "hidden": false
+  },
+  "reducedAfter": {
+    "index": "3",
+    "seconds": "2",
+    "focused": false,
+    "hidden": false
+  },
+  "advances": true,
+  "pausesForKeyboardFocus": true,
+  "pausesForReducedMotion": true
+}

@@ -1,0 +1,74 @@
+{
+  "motion": {
+    "previous": "Iepriekšējais",
+    "next": "Tālāk",
+    "view_product": "Skatīt {{ product }}",
+    "sale": "Pārdošanā",
+    "shop_product": "Veikals {{ product }}",
+    "testimonial": "Atsauksme {{ number }}",
+    "image_comparison": "Velciet, lai salīdzinātu attēlus",
+    "hover_accordion": "Paplašināma mediju galerija",
+    "expand_panel": "Izvērsiet {{ label }}",
+    "before": "Pirms",
+    "after": "Pēc",
+    "story_drag_hint": "Ritiniet vai velciet, lai pārlūkotu produktus"
+  },
+  "slideshow": {
+    "aria_label": "Produktu slaidrāde",
+    "status": "Produkts __CURRENT__ no __TOTAL__",
+    "added": "Pievienots grozam",
+    "add_to_cart": "Pievienot grozam",
+    "adding": "Pievieno...",
+    "add_error": "Nevar pievienot šo vienumu.",
+    "focus_product": "Izvēlieties {{ product }}",
+    "product_images": "{{ product }} attēli",
+    "show_image": "Rādīt attēlu {{ number }} priekš {{ product }}",
+    "sold_out": "Izpārdots",
+    "unavailable": "Nav pieejams",
+    "previous": "Iepriekšējais produkts",
+    "next": "Nākamais produkts"
+  },
+  "add_to_cart": "Pievienot grozam",
+  "choose_options": "Izvēlēties opcijas",
+  "sold_out": "Izpārdots",
+  "view_product": "Apskatīt produktu",
+  "controls": {
+    "auto_rotation": "Auto rotācija",
+    "previous": "Iepriekšējais produkts",
+    "next": "Nākamais produkts",
+    "close": "Aizveriet produkta informāciju",
+    "group": "Karuseļa vadības ierīces"
+  },
+  "empty": {
+    "collection": "Izvēlieties kolekciju ar Interneta veikalā redzamām precēm vai pārslēdzieties uz Automātiski.",
+    "selected_collection": "Šai kolekcijai nav interneta veikalā redzamu preču. Pievienojiet produktus vai izvēlieties citu kolekciju.",
+    "catalog": "Pievienojiet produktu, kas ir redzams Interneta veikalā, lai parādītu šo karuseli."
+  },
+  "source": {
+    "automatic_collection": "Izmantojot {{ collection }} automātiski.",
+    "automatic_catalog": "Visas preces tiek lietotas automātiski."
+  },
+  "product": {
+    "featured": "Izceltie produkti",
+    "details": "Sīkāka informācija",
+    "price": "Cena",
+    "vendor": "Pārdevējs",
+    "type": "Tips",
+    "default_type": "Prece",
+    "status": "Statuss",
+    "in_stock": "Ir noliktavā",
+    "link": "Saite"
+  },
+  "carousel": {
+    "billing": {
+      "pro_required": "Šim karuseļa izkārtojumam ir nepieciešams Pro plāns.",
+      "upgrade_help": "Jauniniet lietotnes plānu, lai priekšskatītu un publicētu šo izkārtojumu."
+    }
+  },
+  "merch": {
+    "shoppable_video": "Video ar pirk?anas iesp?j?m",
+    "best_help": "Kolekcija ? Visvair?k p?rdotie. Izvēlieties kolekciju ar Interneta veikalā redzamām precēm vai pārslēdzieties uz Automātiski.",
+    "related_help": "Saist?tie produkti ? Produkta lapa",
+    "video_help": "Video + Produkti"
+  }
+}
