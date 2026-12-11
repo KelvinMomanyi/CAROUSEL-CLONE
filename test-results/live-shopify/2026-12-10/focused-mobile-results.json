@@ -1,0 +1,144 @@
+{
+  "taps": [
+    {
+      "before": "-1",
+      "after": "2",
+      "hit": true
+    },
+    {
+      "before": "2",
+      "after": "3",
+      "hit": true
+    },
+    {
+      "before": "3",
+      "after": "4",
+      "hit": true
+    }
+  ],
+  "trace": [
+    {
+      "type": "pointerdown",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "touchstart",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "touchend",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "click",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "touchstart",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "touchend",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "click",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "touchstart",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "touchend",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    },
+    {
+      "type": "click",
+      "target": "SPAN",
+      "isNext": true,
+      "block": "product-slideshow",
+      "trusted": true
+    }
+  ],
+  "videoCart": {
+    "status": 200,
+    "variantMatched": true,
+    "cartWentUpByOne": true
+  },
+  "testCartCleared": true,
+  "slideshowCart": {
+    "status": 200,
+    "variantMatched": true,
+    "cartWentUpByOne": true
+  },
+  "slideshowTestCartCleared": true,
+  "collections": {
+    "showcaseautomatic": 4,
+    "showcaseselected": 4,
+    "showcasebest": 4
+  },
+  "relatedProducts": 4
+}

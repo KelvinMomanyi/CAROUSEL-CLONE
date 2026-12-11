@@ -9,15 +9,23 @@ class MotionHoverAccordion extends HTMLElement {
     const requestedIndex = Number.parseInt(this.dataset.startIndex || "0", 10);
     this.activeIndex = Math.min(Math.max(Number.isNaN(requestedIndex) ? 0 : requestedIndex, 0), this.panels.length - 1);
     this.canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+    this.triggers = this.panels.map(panel => panel.querySelector("[data-accordion-trigger]") || panel);
 
     this.panels.forEach((panel, index) => {
+      const trigger = this.triggers[index];
       panel.addEventListener("pointerenter", () => {
-        if (this.canHover.matches) this.setActive(index);
+        const purchase = document.activeElement?.closest(".ms-hover-accordion__purchase");
+        if (this.canHover.matches && !this.contains(purchase)) this.setActive(index);
       }, { signal });
-      panel.addEventListener("focus", () => this.setActive(index), { signal });
-      panel.addEventListener("click", () => this.setActive(index), { signal });
-      panel.addEventListener("keydown", (event) => this.handleKeydown(event, index), { signal });
+      trigger.addEventListener("focus", () => this.setActive(index), { signal });
+      trigger.addEventListener("click", () => this.setActive(index), { signal });
+      trigger.addEventListener("keydown", (event) => this.handleKeydown(event, index), { signal });
     });
+    this.addEventListener("change", event => {
+      const price = event.target.selectedOptions?.[0]?.dataset.price;
+      const display = event.target.closest(".ms-hover-accordion__purchase")?.querySelector("[data-accordion-price]");
+      if (price && display) display.textContent = price;
+    }, { signal });
 
     this.update();
   }
@@ -32,7 +40,7 @@ class MotionHoverAccordion extends HTMLElement {
     if (nextIndex === this.activeIndex && !moveFocus) return;
     this.activeIndex = nextIndex;
     this.update();
-    if (moveFocus) this.panels[nextIndex].focus({ preventScroll: true });
+    if (moveFocus) this.triggers[nextIndex].focus({ preventScroll: true });
   }
 
   handleKeydown(event, index) {
@@ -48,7 +56,9 @@ class MotionHoverAccordion extends HTMLElement {
 
   update() {
     this.panels.forEach((panel, index) => {
-      panel.setAttribute("aria-expanded", String(index === this.activeIndex));
+      const active = index === this.activeIndex;
+      panel.toggleAttribute("data-accordion-active", active);
+      this.triggers[index].setAttribute("aria-expanded", String(active));
     });
   }
 }

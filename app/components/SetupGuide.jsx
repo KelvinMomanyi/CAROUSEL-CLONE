@@ -11,6 +11,7 @@ function Fields({ intent, children = null }) {
 
 function contentInstructions(component) {
   if (component?.handle === "shoppable_video") return "Choose a video from Shopify Files and tag products. Preview playback and check the product links.";
+  if (component?.handle === "image_reveal") return "Choose up to five products for the accordion. Use their product images or choose campaign images for each panel.";
   if (component?.handle === "shoppable_gallery") return "Select up to three products and sort them in the order you want. Each product supplies an image and a hotspot link. You can choose a campaign image for each position.";
   if (component?.handle === "testimonials") return "Replace the example quotes, names, and ratings with your own customer testimonials.";
   if (component?.handle === "carousel_slider") return "Automatic finds a collection for you. Use Selected collection to override it, Best sellers for a collection sorted by Best selling, or Related products on a product page.";

@@ -5,8 +5,7 @@ data-carousel-block-id="{{block.id}}"
 class="ms-section"
 style="--ms-bg:{{s.background_color}};--ms-text:{{s.text_color}};--ms-accent:{{s.accent_color}};--ms-padding:{{s.vertical_padding}}px;--ms-gap:{{s.gap}}px;--ms-radius:{{s.card_radius}}px;"
 {{block.shopify_attributes}}
-><div class="ms-section__header"><div>{%if s.eyebrow!=blank%}<p class="ms-section__eyebrow">{{s.eyebrow}}</p>{%endif%}<h2 class="ms-section__heading">{{s.heading}}</h2>{%if s.description!=blank%}<p class="ms-section__copy">{{s.description}}</p>{%endif%}
-</div></div><div class="ms-gallery">{%for index in (1..3)%}{%liquid
+>{%render 'motion-header',s:s%}<div class="ms-gallery">{%for index in (1..3)%}{%liquid
 assign slot=forloop.index0
 assign product_key='product_'|append:index
 assign image_key='image_'|append:index

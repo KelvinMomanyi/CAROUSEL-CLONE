@@ -1,0 +1,10 @@
+{%doc%}
+@param {product} p
+@param {boolean} [price]
+{%enddoc%}
+{%assign v=p.variants|where:'available',true|where:'requires_selling_plan',false|first%}
+{%if price%}<span data-accordion-price aria-live="polite">{{v.price|default:p.price|money}}</span>{%endif%}
+{%if v and p.variants_count<=50%}
+{%render 'carousel-cart-form',variant:v,p:p%}
+{%elsif p.available%}<a href="{{p.url}}" data-product-id="{{p.id}}">{{'choose_options'|t}}</a>
+{%else%}{{'sold_out'|t}}{%endif%}

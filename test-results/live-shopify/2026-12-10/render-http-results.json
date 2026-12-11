@@ -1,0 +1,264 @@
+[
+  {
+    "handle": "product-slideshow",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/product-slideshow.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/product-slideshow.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "product_coverflow",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-helix.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_slider",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-main.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-main.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_aerphone",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-03-aerphone.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-03-aerphone.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_swift",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-06.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-06.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_orbit_ring",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-07.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-07.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_elegance",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-09.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-09.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_vanish",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-10.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-10.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_coverflow",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-11-cards.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-11-cards.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_card_stack",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-13.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-13.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "carousel_modern",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-12.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/slider-12.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "animated_hero",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.css",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "infinite_marquee",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "product_story",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-depth-story.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "shoppable_gallery",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "shoppable_video",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/merchandising.css",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "testimonials",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  },
+  {
+    "handle": "image_reveal",
+    "status": 200,
+    "assets": [
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-sections.css",
+        "status": 200
+      },
+      {
+        "path": "/preview-assets/f8215495e4901153303a/motion-hover-accordion.js",
+        "status": 200
+      }
+    ],
+    "pass": true
+  }
+]

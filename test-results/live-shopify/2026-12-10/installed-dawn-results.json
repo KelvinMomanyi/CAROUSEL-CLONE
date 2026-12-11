@@ -1,0 +1,1770 @@
+[
+  {
+    "id": "177238245679",
+    "previewId": "177238245679",
+    "name": "Dawn",
+    "legacy": false,
+    "width": 1440,
+    "blocks": [
+      {
+        "handle": "shoppable_video",
+        "label": "Shoppable Video",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 2,
+          "imageSources": 3,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 1440,
+            "height": 1089,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "playback": {
+            "played": true,
+            "time": 0.460137,
+            "readyState": 4
+          },
+          "tagged": true
+        },
+        "asset": {
+          "file": "merchandising.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "1",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "1",
+          "after": "2",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "pass",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 5,
+          "imageSources": 9,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 1440,
+            "height": 640,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 1,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "-1",
+          "after": "2",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 560,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": -60
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide2",
+        "label": "Aerphone",
+        "outcome": "pass",
+        "before": {
+          "state": "/products/amazing-aluminum-bag-collection1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 1440,
+            "height": 750,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "/products/amazing-aluminum-bag-collection1",
+          "after": "/products/amazing-aluminum-bag-collection20",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-03-aerphone.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide4",
+        "label": "Swift",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-06.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide5",
+        "label": "Orbit Ring",
+        "outcome": "pass",
+        "before": {
+          "state": null,
+          "ready": true,
+          "items": 10,
+          "imageSources": 11,
+          "loadedImages": 11,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": null,
+          "after": "Amazing Aluminum Bag Collection1",
+          "label": "Amazing Aluminum Bag Collection1"
+        },
+        "asset": {
+          "file": "slider-07.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide7",
+        "label": "Elegance",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 670,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-09.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide8",
+        "label": "Vanish",
+        "outcome": "pass",
+        "before": {
+          "state": "Amazing Aluminum Bag Collection1\nChoose options\n\nView product ›››\nDetailsPriceKSh20.14VendorShopifyTypeMovies",
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "Amazing Aluminum Bag Collection1\nChoose options\n\nView product ›››\nDetailsPriceKSh20.14VendorShopifyTypeMovies",
+          "after": "Amazing Aluminum Bag Collection20\nChoose options\n\nView product ›››\nDetailsPriceKSh102.19VendorShopifyTypeMovies",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-10.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide9",
+        "label": "Coverflow",
+        "outcome": "pass",
+        "before": {
+          "state": "/products/amazing-aluminum-bag-collection1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "/products/amazing-aluminum-bag-collection1",
+          "after": "/products/amazing-aluminum-bag-collection20",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-11-cards.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide11",
+        "label": "Card Stack",
+        "outcome": "pass",
+        "before": {
+          "state": 3,
+          "ready": true,
+          "items": 8,
+          "imageSources": 8,
+          "loadedImages": 8,
+          "dimensions": {
+            "width": 1440,
+            "height": 582,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 3,
+          "after": 4,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-13.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide12",
+        "label": "Modern",
+        "outcome": "pass",
+        "before": {
+          "state": "/products/amazing-aluminum-bag-collection1",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 1440,
+            "height": 700,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": "/products/amazing-aluminum-bag-collection1",
+          "after": "/products/amazing-aluminum-bag-collection20",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-12.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_story",
+        "label": "Horizontal Product Story",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 12,
+          "loadedImages": 5,
+          "dimensions": {
+            "width": 1440,
+            "height": 560,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "keyboard",
+          "before": 0,
+          "after": 1
+        },
+        "asset": {
+          "file": "motion-depth-story.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "infinite_marquee",
+        "label": "Infinite Product Marquee",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 7,
+          "dimensions": {
+            "width": 1440,
+            "height": 686,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 7,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "animationName": "ms-marquee",
+          "first": "matrix(1, 0, 0, 1, -2.92077, 0)",
+          "second": "matrix(1, 0, 0, 1, -40.8334, 0)",
+          "playState": "running"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 2,
+          "imageSources": 1,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 1440,
+            "height": 720,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 1,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "shoppable_gallery",
+        "label": "Shoppable Gallery",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 1440,
+            "height": 1298,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 5,
+          "loadedImages": 5,
+          "dimensions": {
+            "width": 1440,
+            "height": 926,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 5,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 1440,
+            "height": 552,
+            "left": 0,
+            "right": 1440
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "click",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "merchandising.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-cart.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow-cart.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow-autoplay.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 177238245679,
+    "autoplay": true,
+    "layout": {
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "overflow": false,
+      "headerVisible": true,
+      "footerVisible": true,
+      "gallery": [
+        {
+          "images": 3,
+          "hotspots": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "177238245679",
+    "previewId": "177238245679",
+    "name": "Dawn",
+    "legacy": false,
+    "width": 390,
+    "blocks": [
+      {
+        "handle": "shoppable_video",
+        "label": "Shoppable Video",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 2,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 861,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "playback": {
+            "played": true,
+            "time": 0.471909,
+            "readyState": 4
+          },
+          "tagged": true
+        },
+        "asset": {
+          "file": "merchandising.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slider",
+        "label": "Carousel Slider",
+        "outcome": "pass",
+        "before": {
+          "state": "1",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "1",
+          "after": "2",
+          "label": "Next product",
+          "swipe": true
+        },
+        "asset": {
+          "file": "slider-main.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product-slideshow",
+        "label": "Product Slideshow",
+        "outcome": "review",
+        "before": {
+          "state": "-1",
+          "ready": true,
+          "items": 5,
+          "imageSources": 9,
+          "loadedImages": 9,
+          "dimensions": {
+            "width": 390,
+            "height": 640,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 9,
+        "imageVerified": true,
+        "interaction": {
+          "works": false,
+          "input": "tap",
+          "before": "-1",
+          "after": "-1",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "product-slideshow.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": [
+          "expected state did not change"
+        ]
+      },
+      {
+        "handle": "product_coverflow",
+        "label": "Product Helix Spiral",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "touch swipe",
+          "before": 0,
+          "after": -139.3589090171679
+        },
+        "asset": {
+          "file": "motion-helix.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide2",
+        "label": "Aerphone",
+        "outcome": "pass",
+        "before": {
+          "state": "/products/amazing-aluminum-bag-collection1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 6,
+          "loadedImages": 6,
+          "dimensions": {
+            "width": 390,
+            "height": 550,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 6,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "/products/amazing-aluminum-bag-collection1",
+          "after": "/products/amazing-aluminum-bag-collection20",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-03-aerphone.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide4",
+        "label": "Swift",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-06.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide5",
+        "label": "Orbit Ring",
+        "outcome": "pass",
+        "before": {
+          "state": null,
+          "ready": true,
+          "items": 10,
+          "imageSources": 11,
+          "loadedImages": 11,
+          "dimensions": {
+            "width": 390,
+            "height": 328,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 11,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": null,
+          "after": "Amazing Aluminum Bag Collection1",
+          "label": "Amazing Aluminum Bag Collection1"
+        },
+        "asset": {
+          "file": "slider-07.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide7",
+        "label": "Elegance",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 670,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-09.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide8",
+        "label": "Vanish",
+        "outcome": "pass",
+        "before": {
+          "state": "Amazing Aluminum Bag Collection1\nChoose options\n\nView product ›››\nDetailsPriceKSh20.14VendorShopifyTypeMovies",
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "Amazing Aluminum Bag Collection1\nChoose options\n\nView product ›››\nDetailsPriceKSh20.14VendorShopifyTypeMovies",
+          "after": "Amazing Aluminum Bag Collection20\nChoose options\n\nView product ›››\nDetailsPriceKSh102.19VendorShopifyTypeMovies",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-10.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide9",
+        "label": "Coverflow",
+        "outcome": "pass",
+        "before": {
+          "state": "/products/amazing-aluminum-bag-collection1",
+          "ready": true,
+          "items": 6,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "/products/amazing-aluminum-bag-collection1",
+          "after": "/products/amazing-aluminum-bag-collection20",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-11-cards.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide11",
+        "label": "Card Stack",
+        "outcome": "pass",
+        "before": {
+          "state": 3,
+          "ready": true,
+          "items": 8,
+          "imageSources": 8,
+          "loadedImages": 8,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 8,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 3,
+          "after": 4,
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-13.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "slide12",
+        "label": "Modern",
+        "outcome": "pass",
+        "before": {
+          "state": "/products/amazing-aluminum-bag-collection1",
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 700,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": "/products/amazing-aluminum-bag-collection1",
+          "after": "/products/amazing-aluminum-bag-collection20",
+          "label": "Next product"
+        },
+        "asset": {
+          "file": "slider-12.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "product_story",
+        "label": "Horizontal Product Story",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 6,
+          "imageSources": 12,
+          "loadedImages": 12,
+          "dimensions": {
+            "width": 390,
+            "height": 560,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 12,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "touch swipe",
+          "before": 0,
+          "after": 1
+        },
+        "asset": {
+          "file": "motion-depth-story.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "infinite_marquee",
+        "label": "Infinite Product Marquee",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 8,
+          "imageSources": 16,
+          "loadedImages": 16,
+          "dimensions": {
+            "width": 390,
+            "height": 572,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 16,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "animationName": "ms-marquee",
+          "first": "matrix(1, 0, 0, 1, -3.7029, 0)",
+          "second": "matrix(1, 0, 0, 1, -26.8243, 0)",
+          "playState": "running"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "animated_hero",
+        "label": "Split Reveal Hero",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 2,
+          "imageSources": 1,
+          "loadedImages": 1,
+          "dimensions": {
+            "width": 390,
+            "height": 720,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 1,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "shoppable_gallery",
+        "label": "Shoppable Gallery",
+        "outcome": "pass",
+        "before": {
+          "ready": true,
+          "items": 3,
+          "imageSources": 3,
+          "loadedImages": 3,
+          "dimensions": {
+            "width": 390,
+            "height": 1893,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 3,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "path": "/products/amazing-aluminum-bag-collection1"
+        },
+        "asset": {
+          "file": "motion-sections.css",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "image_reveal",
+        "label": "Hover Accordion",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 5,
+          "imageSources": 5,
+          "loadedImages": 5,
+          "dimensions": {
+            "width": 390,
+            "height": 966,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 5,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Expand Material"
+        },
+        "asset": {
+          "file": "motion-hover-accordion.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      },
+      {
+        "handle": "testimonials",
+        "label": "Testimonial Spotlight",
+        "outcome": "pass",
+        "before": {
+          "state": 0,
+          "ready": true,
+          "items": 3,
+          "imageSources": 0,
+          "loadedImages": 0,
+          "dimensions": {
+            "width": 390,
+            "height": 595,
+            "left": 0,
+            "right": 390
+          },
+          "fits": true,
+          "invalidCopy": false
+        },
+        "imagesAfter": 0,
+        "imageVerified": true,
+        "interaction": {
+          "works": true,
+          "input": "tap",
+          "before": 0,
+          "after": 1,
+          "label": "Testimonial 2"
+        },
+        "asset": {
+          "file": "motion-sections.js",
+          "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+          "status": 200
+        },
+        "findings": []
+      }
+    ],
+    "assetResponses": [
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "merchandising.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-cart.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow-cart.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow-autoplay.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-07.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-10.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-13.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-12.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-main.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-07.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-sections.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-10.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-13.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-12.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-helix.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-03-aerphone.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-main.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-hover-accordion.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "motion-depth-story.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-11-cards.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-06.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-06.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "merchandising.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-09.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "slider-09.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-placement.css",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-analytics.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "carousel-cart.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow-cart.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      },
+      {
+        "file": "product-slideshow-autoplay.js",
+        "release": "/extensions/01a25b4b-8581-7da6-b034-cdfa1c690fcd/slide-extension-57",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "status": 200,
+    "renderedThemeId": 177238245679,
+    "autoplay": true,
+    "layout": {
+      "viewport": 390,
+      "pageWidth": 390,
+      "overflow": false,
+      "headerVisible": true,
+      "footerVisible": true,
+      "gallery": [
+        {
+          "images": 3,
+          "hotspots": 3
+        }
+      ]
+    }
+  }
+]

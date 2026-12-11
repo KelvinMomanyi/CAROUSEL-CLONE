@@ -1,0 +1,570 @@
+[
+  {
+    "handle": "animated_hero",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 720
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "animated_hero",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 720
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_aerphone",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 550
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_aerphone",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 750
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_card_stack",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 560
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_card_stack",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 582
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_coverflow",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_coverflow",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_elegance",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 670
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_elegance",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 670
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_modern",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_modern",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_orbit_ring",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 328
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_orbit_ring",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_slider",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_slider",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_swift",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_swift",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_vanish",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "carousel_vanish",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 700
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "image_reveal",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 986
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "image_reveal",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 946
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "infinite_marquee",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 539
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "infinite_marquee",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 672
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "product_coverflow",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 560
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "product_coverflow",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 560
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "product_story",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 560
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "product_story",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 560
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "product-slideshow",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "product-slideshow",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "shoppable_gallery",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 1887
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "shoppable_gallery",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 965
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "shoppable_video",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 730
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "shoppable_video",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 1010
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "testimonials",
+    "width": 390,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 390,
+    "imageErrors": 0,
+    "root": {
+      "width": 390,
+      "height": 588
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  },
+  {
+    "handle": "testimonials",
+    "width": 1440,
+    "pass": true,
+    "status": 200,
+    "hasContent": true,
+    "viewport": 1440,
+    "imageErrors": 0,
+    "root": {
+      "width": 1440,
+      "height": 598
+    },
+    "invalidCopy": false,
+    "failedAssets": [],
+    "errors": []
+  }
+]

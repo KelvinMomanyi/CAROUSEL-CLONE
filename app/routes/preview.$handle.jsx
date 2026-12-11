@@ -998,25 +998,28 @@ function sliderTestimonials() {
 
 /** image_reveal — motion-sections.css / motion-hover-accordion.js */
 function sliderHoverAccordion(products) {
-  const labels = ["Silhouette", "Material", "Details", "In motion", "Finish"];
   const panels = products
     .slice(0, 5)
     .map(
       (product, index) => `
-    <button
+    <article
       class="ms-hover-accordion__panel"
-      type="button"
-      data-accordion-panel
-      aria-expanded="${index === 0 ? "true" : "false"}"
-      aria-label="Expand ${labels[index]}"
+      data-accordion-panel${index === 0 ? " data-accordion-active" : ""}
     >
-      <img src="${product.image}" class="ms-hover-accordion__image" loading="${index === 0 ? "eager" : "lazy"}" width="1100" height="900" alt="${product.title}">
-      <span class="ms-hover-accordion__scrim" aria-hidden="true"></span>
-      <span class="ms-hover-accordion__meta">
+      <button type="button" data-accordion-trigger aria-expanded="${index === 0}" aria-label="Expand ${product.title}">
+        <img src="${product.image}" class="ms-hover-accordion__image" loading="${index === 0 ? "eager" : "lazy"}" width="1100" height="900" alt="${product.title}">
+        <span class="ms-hover-accordion__scrim" aria-hidden="true"></span>
+      </button>
+      <div class="ms-hover-accordion__meta">
         <span class="ms-hover-accordion__index">${String(index + 1).padStart(2, "0")}</span>
-        <span class="ms-hover-accordion__label">${labels[index]}</span>
-      </span>
-    </button>`
+        <div>
+          <span class="ms-hover-accordion__label">${product.title}</span>
+          <div class="ms-hover-accordion__purchase">
+            <span>${product.price}</span><button type="button" disabled>Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </article>`
     )
     .join("");
 

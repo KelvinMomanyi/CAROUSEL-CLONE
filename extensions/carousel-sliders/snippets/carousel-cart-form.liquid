@@ -1,32 +1,28 @@
-{% doc %}
-  @param {variant} variant
-  @param {string} [button_class]
-  @param {string} [form_class]
-  @param {boolean} [multipart]
-  @param {boolean} [elegance]
-  @param {boolean} [main]
-  @param {product} [p]
-{% enddoc %}
-{%- assign label = 'sold_out' -%}
-{%- if variant.available -%}
-  {%- assign label = 'add_to_cart' -%}
-{%- endif -%}
-<form action="{{ routes.cart_add_url }}" method="post" data-carousel-cart-form{% if multipart or elegance %} enctype="multipart/form-data"{% endif %}{% if form_class %} class="{{ form_class }}"{% endif %}{% if elegance %} data-slider-09-cart-form{% endif %}>
-{%if p%}
+{%doc%}
+@param {variant} variant
+@param {string} [button_class]
+@param {string} [form_class]
+@param {boolean} [multipart]
+@param {boolean} [elegance]
+@param {boolean} [main]
+@param {product} [p]
+{%enddoc%}{%liquid
+assign label='sold_out'
+if variant.available
+  assign label='add_to_cart'
+endif
+%}<form action="{{routes.cart_add_url}}" method="post" data-carousel-cart-form{%if multipart or elegance%} enctype="multipart/form-data"{%endif%}{%if form_class%} class="{{form_class}}"{%endif%}{%if elegance%} data-slider-09-cart-form{%endif%}>
+{%if p.has_only_default_variant==false%}
 <select name="id" aria-label="{{'choose_options'|t|escape}}">
-{%for v in p.variants%}{%if v.available and v.requires_selling_plan==false%}<option value="{{v.id}}">{{v.title|escape}}</option>{%endif%}{%endfor%}
+{%for v in p.variants%}{%if v.available and v.requires_selling_plan==false%}<option value="{{v.id}}" data-price="{{v.price|money|escape}}">{{v.title|escape}}</option>{%endif%}{%endfor%}
 </select>
 {%else%}
-  <input type="hidden" name="id" value="{{ variant.id }}">
+<input type="hidden" name="id" value="{{variant.id}}">
 {%endif%}
-  <input type="hidden" name="quantity" value="1">
-  <button type="submit"{%if main%} aria-label="{{label|t|escape}}"{%endif%}{% if button_class %} class="{{ button_class }}"{% endif %}{% unless variant.available %} disabled{% endunless %}>
-    {%- if elegance -%}
-      <span data-slider-09-cart-label>{{ label | t }}</span>
-    {%- elsif main -%}
-      <span aria-hidden="true">+</span><span class="hide-on-mobile">{{label|t}}</span>
-    {%- else -%}
-      {{ label | t }}
-    {%- endif -%}
-  </button>
-</form>
+<input type="hidden" name="quantity" value="1">
+<button type="submit"{%if main%} aria-label="{{label|t|escape}}"{%endif%}{%if button_class%} class="{{button_class}}"{%endif%}{%unless variant.available%} disabled{%endunless%}>
+{%-if elegance-%}<span data-slider-09-cart-label>{{label|t}}</span>
+{%-elsif main-%}<span aria-hidden="true">+</span><span class="hide-on-mobile">{{label|t}}</span>
+{%-else-%}{{label|t}}
+{%-endif-%}
+</button></form>

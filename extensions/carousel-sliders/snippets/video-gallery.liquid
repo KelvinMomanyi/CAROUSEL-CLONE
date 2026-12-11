@@ -15,9 +15,5 @@ style="--merch-bg:{{d.background|default:"#fff"}};--merch-text:{{d.text|default:
 <ul class="merch-tags">{%for p in s.products%}<li><a href="#Video-{{block.id}}-{{p.id}}" data-product-id="{{p.id}}">{{p.title|escape}}</a></li>{%endfor%}</ul>
 <ul class="merch-track">{%for p in s.products%}<li id="Video-{{block.id}}-{{p.id}}">
 {%render 'motion-product-card',product:p%}
-{%if p.available and p.requires_selling_plan==false and p.variants_count<=50%}
-{%assign choices=p%}{%if p.has_only_default_variant%}{%assign choices=nil%}{%endif%}
-{%render 'carousel-cart-form',variant:p.selected_or_first_available_variant,p:choices%}
-{%elsif p.available%}<a href="{{p.url}}" data-product-id="{{p.id}}">{{'choose_options'|t}}</a>
-{%else%}{{'sold_out'|t}}{%endif%}
+{%render 'product-quick-add',p:p%}
 </li>{%endfor%}</ul></section>
